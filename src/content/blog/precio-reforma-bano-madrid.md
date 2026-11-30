@@ -4,7 +4,7 @@ tituloCorto: 'Precio de reformar un baño'
 tituloSeo: 'Precio de reformar un baño en Madrid'
 descripcion: 'Cuánto cuesta reformar un baño en Madrid, partida por partida, qué dispara el presupuesto y cuándo compensa añadir un segundo baño al piso.'
 fecha: 2026-11-30T09:40:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -205,6 +205,8 @@ Puede aplicarse el IVA reducido del 10 % si la vivienda tiene más de dos años,
 ## ¿Vas a reformar el baño? Hablemos de lo que no se ve
 
 Un buen baño empieza por las instalaciones y termina en los detalles. Cuéntanos cómo es el tuyo, o el que te falta, y te ayudamos a diseñarlo para que funcione durante años y te guste cada mañana.
+
+Si el baño es parte de una reforma de toda la casa, lo explicamos en la página de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una primera valoración de tu baño</a></p>
 

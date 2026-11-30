@@ -4,7 +4,7 @@ tituloCorto: 'Reformar para alquilar por habitaciones'
 tituloSeo: 'Reformar un piso para alquilar por habitaciones'
 descripcion: 'Qué cambia el Real Decreto-ley 29/2026 en el alquiler de temporada y por habitaciones, y cómo reformar un piso en Madrid para alquilarlo con sentido.'
 fecha: 2026-11-30T09:00:00Z
-categoria: 'Guía'
+categoria: 'Normativa'
 lang: es
 ---
 
@@ -147,7 +147,7 @@ No podemos decirte cuánto vas a ganar con una reforma: eso depende de la compra
 
 - Corrige un problema que ahuyenta inquilinos: dormitorios sin luz, un baño para demasiadas personas, una cocina inservible, ruido o frío.
 - Reduce el mantenimiento y las incidencias, que en un piso alquilado son coste y tiempo.
-- Mejora la eficiencia energética. Además del confort, puede abrir la puerta a deducciones fiscales, como explicamos en nuestro artículo sobre la [deducción en el IRPF por obras de eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda-2026/).
+- Mejora la eficiencia energética. Además del confort, puede abrir la puerta a deducciones fiscales, como explicamos en nuestro artículo sobre la [deducción en el IRPF por obras de eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 - Hace el piso versátil: que funcione para temporada hoy y como vivienda habitual o para venderlo mañana.
 
 **Hay que pensárselo dos veces cuando:**
@@ -204,6 +204,8 @@ Depende del piso. Un piso exterior con varias ventanas y dos baños puede funcio
 ## ¿Vas a reformar un piso para alquilar? Hablemos antes de tirar un tabique
 
 Las reglas del alquiler han cambiado y lo que funcionaba hace un año puede no funcionar hoy. Si tienes un piso, o estás a punto de comprarlo, te ayudamos a decidir qué reforma tiene sentido y a diseñarla para que funcione durante años.
+
+Aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/), también cuando el piso es para alquilar.
 
 <p class="entrada-cta"><a href="/#contact">Cuéntale a Nando-Go qué piso quieres reformar</a></p>
 

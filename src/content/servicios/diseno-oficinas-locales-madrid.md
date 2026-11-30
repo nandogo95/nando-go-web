@@ -20,7 +20,7 @@ Diseñamos y reformamos oficinas, estudios y locales en Madrid. Nos interesan es
 
 ## Un ejemplo: Oficina en Amparo
 
-En la calle del Amparo, en Lavapiés, transformamos un local de 36 m² en una oficina completa. El espacio, estrecho y profundo, se organiza en línea: la zona de trabajo se abre a la calle y al fondo quedan la cocina y el baño. Mesas en ángulo, estantes con luz integrada y muebles bajos recorren los muros, un techo metálico suspendido reparte la luz y un suelo de terrazo azul da unidad a todo. Puedes verlo en la [ficha del proyecto](/oficina-en-amparo/).
+En la calle del Amparo, en Lavapiés, transformamos un local de 36 m² en una oficina completa. El espacio, estrecho y profundo, se organiza en línea: la zona de trabajo se abre a la calle y al fondo quedan la cocina y el baño. Mesas en ángulo, estantes con luz integrada y muebles bajos recorren los muros, un techo metálico suspendido reparte la luz y un suelo de terrazo azul da unidad a todo. Puedes verlo en la [ficha del proyecto](/oficina-en-amparo/), y en el blog contamos cómo [reformar una oficina en Madrid](/blog/reforma-oficinas-madrid/) para competir con los edificios nuevos.
 
 ## Antes de alquilar o comprar un local
 

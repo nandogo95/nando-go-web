@@ -28,6 +28,6 @@ Y, por último, el montaje. Un stand se diseña también para transportarse, mon
 
 ## Para quién
 
-Marcas que presentan un producto, organizadores de ferias y festivales, agencias de eventos y espacios culturales que necesitan un espacio temporal con carácter. Trabajamos desde Madrid y también hemos construido fuera, como en Barcelona.
+Marcas que presentan un producto, organizadores de ferias y festivales, agencias de eventos y espacios culturales que necesitan un espacio temporal con carácter. Trabajamos desde Madrid y también hemos construido fuera, como en Barcelona. Si preparas una feria, te puede servir nuestra guía de [arquitectura efímera en Madrid](/blog/arquitectura-efimera-madrid/).
 
 <p lang="en">Ephemeral architecture in Madrid. NANDO-GO designs stands, pavilions and stages for brands, fairs and events, from the first concept to the build, with materials chosen for what they express and for what happens to them once the event is over.</p>

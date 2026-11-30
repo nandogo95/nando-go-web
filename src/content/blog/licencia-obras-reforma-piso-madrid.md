@@ -4,7 +4,7 @@ tituloCorto: 'Licencia para reformar un piso'
 tituloSeo: 'Licencia de obras para reformar un piso en Madrid'
 descripcion: 'Qué obras de un piso en Madrid necesitan licencia, cuáles declaración responsable y cuáles ningún trámite: tabla por tipo de obra y errores a evitar.'
 fecha: 2026-11-30T09:10:00Z
-categoria: 'Guía'
+categoria: 'Normativa'
 lang: es
 ---
 
@@ -194,6 +194,8 @@ Por lo que se conoce hasta ahora, su objetivo principal es acelerar el planeamie
 ## ¿No sabes qué trámite necesita tu reforma? Empecemos por ahí
 
 Saber qué trámite necesita tu obra te ahorra meses y disgustos. Cuéntanos qué quieres hacer en tu piso y te ayudamos a encontrar el camino correcto y a convertir la reforma en un espacio que no esperabas.
+
+Si tu obra es una reforma completa, aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pregunta a Nando-Go por tu reforma</a></p>
 

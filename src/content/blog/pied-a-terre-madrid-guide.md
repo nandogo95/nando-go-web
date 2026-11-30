@@ -4,7 +4,7 @@ tituloCorto: 'Pied-à-terre in Madrid'
 tituloSeo: 'Pied-à-terre in Madrid: buying and renovating'
 descripcion: 'A guide for foreigners to buying and renovating a pied-à-terre in Madrid: NIE, arras, notary, taxes, neighbourhoods and the renovation, with Nando-Go.'
 fecha: 2026-11-30T10:30:00Z
-categoria: 'Guide'
+categoria: 'Renovations'
 lang: en
 ---
 

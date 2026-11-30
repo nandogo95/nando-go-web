@@ -4,7 +4,7 @@ tituloCorto: 'Reforma de oficinas en Madrid'
 tituloSeo: 'Reforma de oficinas en Madrid: cómo competir'
 descripcion: 'Cómo reformar una oficina en Madrid para que compita con los edificios nuevos: luz, instalaciones, acústica y trabajo híbrido. Con datos del mercado.'
 fecha: 2026-11-30T09:50:00Z
-categoria: 'Guía'
+categoria: 'Oficinas'
 portada: ../../assets/proyectos/oficina-en-amparo/08.jpg
 lang: es
 ---
@@ -204,6 +204,8 @@ Claro. Una oficina pequeña necesita aún más precisión: cada metro cuenta. En
 ## ¿Tu oficina se ha quedado pequeña, grande o anticuada?
 
 Cuéntanos cómo trabaja tu equipo y qué espacio tienes, o cuál estás pensando alquilar. Te ayudamos a convertirlo en una oficina que funcione y que tenga carácter.
+
+Aquí puedes ver cómo trabajamos el [diseño de oficinas y locales en Madrid](/servicios/diseno-oficinas-locales-madrid/), con proyectos como la Oficina en Amparo.
 
 <p class="entrada-cta"><a href="/#contact">Habla con Nando-Go sobre tu oficina</a></p>
 

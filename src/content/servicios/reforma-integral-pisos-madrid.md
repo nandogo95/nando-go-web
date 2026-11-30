@@ -26,10 +26,12 @@ Muchos pisos de Madrid están en edificios con décadas de historia, con estruct
 ## Antes de empezar
 
 - [Cuánto cuesta una reforma integral en Madrid](/blog/precio-reforma-integral-piso-madrid/) y qué dispara el presupuesto.
+- [Si tu obra necesita licencia o declaración responsable](/blog/licencia-obras-reforma-piso-madrid/).
+- [Cuánto cuesta reformar un baño](/blog/precio-reforma-bano-madrid/) y cuándo compensa añadir otro.
 - [La revisión técnica antes de comprar](/blog/revisar-piso-antes-de-comprar-madrid/) un piso para reformar.
 - [La deducción del IRPF por obras de eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 - [Qué hacer si aparece amianto](/blog/amianto-en-vivienda-reforma/) al reformar.
 - [Cómo adaptar la vivienda para personas mayores](/blog/adaptar-vivienda-personas-mayores-madrid/).
 - [Comprar y reformar un pied-à-terre en Madrid](/blog/pied-a-terre-madrid-comprar-reformar-extranjeros/) si vives fuera de España.
 
-<p lang="en">Full renovations of flats and houses in Madrid: layout, interior design, services and permits in a single project. We work in Spanish and English, also with buyers who live abroad.</p>
+<p lang="en">Full renovations of flats and houses in Madrid: layout, interior design, services and permits in a single project. We work in Spanish and English, also with buyers who live abroad: see our <a href="/blog/english-speaking-architect-madrid/">guide for English speakers</a>.</p>

@@ -12,8 +12,11 @@ export async function getStaticPaths() {
 const { e } = Astro.props;
 const { Content } = await render(e);
 const d = e.data;
+// La marca va detrás del título solo si cabe en los 60 caracteres que muestra Google.
+const base = d.tituloSeo ?? d.titulo;
+const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base;
 ---
-<Base title={d.tituloSeo ?? d.titulo} description={d.descripcion} image={d.portada?.src} lang={d.lang}>
+<Base title={titulo} description={d.descripcion} image={d.portada?.src} lang={d.lang}>
   <article class="entrada">
     <header class="entrada-cabecera">
       <p class="entrada-meta">

@@ -4,7 +4,7 @@ tituloCorto: 'Abrir la cocina al salón'
 tituloSeo: 'Abrir la cocina al salón: qué paredes tirar'
 descripcion: 'Cómo abrir la cocina al salón en un piso de Madrid: tabique o muro de carga, qué trámite necesita, humos y ruido, y cuándo es mejor no tirar la pared.'
 fecha: 2026-11-30T10:10:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -125,7 +125,7 @@ Entre la cocina cerrada y la cocina totalmente abierta hay muchas soluciones int
 - **Una ventana interior** entre cocina y salón, que da luz a la cocina sin abrirla del todo.
 - **Una península** que hace de barrera visual y de superficie de trabajo.
 
-Muchas de estas ideas están entre las [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo-2027/): espacios que se conectan sin perder su identidad.
+Muchas de estas ideas están entre las [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/): espacios que se conectan sin perder su identidad.
 
 ## Abrir la cocina en un piso antiguo de Madrid
 
@@ -200,6 +200,8 @@ Si es un tabique, poco: el coste está sobre todo en rehacer instalaciones y aca
 ## ¿Quieres abrir tu cocina? Primero, veamos esa pared
 
 Cada pared tiene su historia. Cuéntanos cómo es tu piso y te ayudamos a saber qué se puede tirar, qué conviene conservar y cómo convertir cocina y salón en un espacio que se viva de otra manera.
+
+Si abrir la cocina forma parte de una obra mayor, aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go que revise tu cocina</a></p>
 
