@@ -4,7 +4,7 @@ tituloCorto: 'Precio de una reforma integral'
 tituloSeo: 'Precio de una reforma integral en Madrid en 2027'
 descripcion: 'Cuánto cuesta una reforma integral de un piso en Madrid en 2027: precio por m² según calidades, qué incluye, qué no y qué hace subir el presupuesto.'
 fecha: 2026-11-26T17:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -144,7 +144,7 @@ Ahorrar en una reforma no es elegir lo más barato en cada partida. Es tomar las
 - **Mantén las zonas húmedas donde están**, si la distribución lo permite.
 - **Recupera lo que merece la pena.** Un suelo hidráulico, una tarima maciza o unas puertas antiguas restauradas cuestan menos que muchos acabados nuevos y aportan más carácter.
 - **Invierte donde no se puede volver atrás.** Instalaciones, aislamiento y ventanas son difíciles de cambiar después. La pintura o una lámpara se cambian en una tarde.
-- **Aprovecha las deducciones.** Si la obra mejora la eficiencia energética de la vivienda, puede dar derecho a deducciones en el IRPF. Las del 20% y el 40% exigen obras hechas antes del 31 de diciembre de 2026; la del 60%, para edificios, llega hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)). Te lo explicamos en nuestro artículo sobre esas deducciones.
+- **Aprovecha las deducciones.** Si la obra mejora la eficiencia energética de la vivienda, puede dar derecho a deducciones en el IRPF. Las del 20% y el 40% exigen obras hechas antes del 31 de diciembre de 2026; la del 60%, para edificios, llega hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)). Te lo explicamos en nuestro [artículo sobre esas deducciones](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 - **Cuida el IVA.** Comprueba que la obra cumple los requisitos del tipo reducido del 10%.
 - **Decide antes de empezar.** Los cambios a mitad de obra son la forma más rápida de que un presupuesto se dispare.
 
@@ -154,9 +154,9 @@ Ahorrar en una reforma no es elegir lo más barato en cada partida. Es tomar las
 
 Aplicando los rangos de idealista, entre 56.000 y 68.000 euros con calidades básicas, entre 68.000 y 80.000 euros con calidades medias y entre 80.000 y 104.000 euros con calidades altas. Son cifras orientativas: el estado de partida del piso puede moverlas mucho.
 
-### ¿Cuál es el precio por metro cuadrado de una reforma integral en 2026?
+### ¿Cuál es el precio por metro cuadrado de una reforma integral en Madrid?
 
-Entre 700 y 850 €/m² con calidades básicas, entre 850 y 1.000 €/m² con calidades medias y entre 1.000 y 1.300 €/m² con calidades altas, según idealista.
+Entre 700 y 850 €/m² con calidades básicas, entre 850 y 1.000 €/m² con calidades medias y entre 1.000 y 1.300 €/m² con calidades altas, según los datos de idealista de 2026.
 
 ### ¿Por qué ha subido tanto el precio de las reformas?
 
@@ -183,6 +183,8 @@ En una reforma integral, sí: si se cambia la distribución o se toca la estruct
 Un precio por metro cuadrado sirve para orientarse. Un presupuesto fiable necesita ver el piso, medirlo y decidir qué se quiere hacer.
 
 En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, diseñamos tu reforma con un presupuesto detallado por partidas, para que sepas qué pagas y puedas comparar ofertas. Y lo hacemos sin renunciar a lo que nos gusta: espacios rompedores que aprovechan cada metro. Si aún estás buscando piso, trabajamos con colaboradores inmobiliarios que te pueden ayudar a encontrarlo.
+
+Si quieres saber qué incluye nuestro trabajo, lo explicamos en la página de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una primera valoración de tu reforma</a></p>
 

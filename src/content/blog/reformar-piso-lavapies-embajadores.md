@@ -4,7 +4,7 @@ tituloCorto: 'Reformar en Lavapiés y Embajadores'
 tituloSeo: 'Arquitecto en Lavapiés: comprar y reformar'
 descripcion: 'Corralas, fincas del XIX y calles estrechas: qué saber antes de comprar y reformar un piso en Lavapiés y Embajadores, contado por un estudio del barrio.'
 fecha: 2026-11-30T10:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -139,7 +139,7 @@ En cualquier caso, la orientación importa más que la planta. Un piso intermedi
 
 Muchas fincas del barrio necesitan algo más que reformar pisos: fachadas que reparar, cubiertas que impermeabilizar, instalaciones comunes que renovar o un ascensor que instalar. Son obras que decide y paga la comunidad, pero que cambian el valor y la calidad de vida de todas las viviendas.
 
-Hay ayudas públicas para rehabilitar edificios, sobre todo cuando las obras mejoran la eficiencia energética o la accesibilidad. Las repasamos en nuestra guía de [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid-2027/). Si vas a comprar, pregunta si la comunidad tiene previstas obras de este tipo: pueden suponer una derrama, pero también una mejora importante del edificio.
+Hay ayudas públicas para rehabilitar edificios, sobre todo cuando las obras mejoran la eficiencia energética o la accesibilidad. Las repasamos en nuestra guía de [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid/). Si vas a comprar, pregunta si la comunidad tiene previstas obras de este tipo: pueden suponer una derrama, pero también una mejora importante del edificio.
 
 ## Lo que hay que valorar del barrio, además del piso
 
@@ -188,6 +188,8 @@ La protección del edificio, la ITE, la estructura, la luz, las instalaciones, e
 ## ¿Buscas arquitecto en Lavapiés? Estamos a la vuelta de la esquina
 
 Si tienes un piso en el barrio, o estás pensando en comprarlo, pásate por el estudio o escríbenos. Te ayudamos a entender su edificio, a ver su potencial y a convertirlo en un espacio que no esperabas.
+
+Y aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Escribe a Nando-Go, tu estudio en Lavapiés</a></p>
 

@@ -4,7 +4,7 @@ tituloCorto: '¿Adiós a la caldera de gas?'
 tituloSeo: '¿Prohíbe Europa las calderas de gas? Qué cambia en 2026'
 descripcion: 'No hay prohibición, pero sí cambios: qué dice la directiva europea de edificios y cuándo compensa pasar de la caldera de gas a la aerotermia en un piso.'
 fecha: 2026-11-26T10:00:00Z
-categoria: 'Guía'
+categoria: 'Normativa'
 lang: es
 ---
 
@@ -134,7 +134,7 @@ Las opciones habituales son:
 
 ### 5. Primero, reducir la demanda
 
-Una bomba de calor en una casa que pierde calor por todas partes es dinero mal invertido. El orden lógico es mejorar ventanas y aislamiento y después dimensionar la instalación para una demanda menor. Así el equipo es más pequeño y el consumo, más bajo. Es también la combinación que más ayuda a alcanzar las deducciones del IRPF, que te explicamos en nuestro artículo sobre ellas.
+Una bomba de calor en una casa que pierde calor por todas partes es dinero mal invertido. El orden lógico es mejorar ventanas y aislamiento y después dimensionar la instalación para una demanda menor. Así el equipo es más pequeño y el consumo, más bajo. Es también la combinación que más ayuda a alcanzar las deducciones del IRPF, que te explicamos en nuestro [artículo sobre esas deducciones](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
 ### Si tu edificio tiene calefacción central
 
@@ -182,6 +182,8 @@ Puede cambiar cuando España adapte la escala a la directiva, en la que la A cor
 La calefacción no es un aparato que se elige al final de la obra. Depende de cómo está aislada la casa, de dónde se puede colocar cada equipo, de lo que permite la comunidad y de hacia dónde va la normativa.
 
 En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, integramos la climatización en el proyecto desde el principio, para que tu casa sea eficiente, cómoda y siga siendo un espacio rompedor, sin máquinas a la vista ni sorpresas en la factura.
+
+Si el cambio de caldera forma parte de una obra mayor, aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go que estudie la climatización de tu reforma</a></p>
 

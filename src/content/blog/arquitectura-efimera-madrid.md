@@ -4,7 +4,7 @@ tituloCorto: 'Arquitectura efímera en Madrid'
 tituloSeo: 'Arquitectura efímera en Madrid: diseño de stands'
 descripcion: 'Cómo se diseña un stand o un pabellón efímero en Madrid: fases, normas de los recintos, materiales reutilizables y FITUR 2027. Con proyectos de Nando-Go.'
 fecha: 2026-11-30T09:20:00Z
-categoria: 'Guía'
+categoria: 'Arquitectura efímera'
 portada: ../../assets/proyectos/scrapworld-house/03.jpg
 lang: es
 ---
@@ -170,7 +170,7 @@ Las instalaciones y escenografías para presentaciones, desfiles o fiestas añad
 
 ## Lo efímero también enseña a diseñar lo permanente
 
-Diseñar arquitectura efímera obliga a ser preciso: a resolver mucho con poco espacio, a pensar en cómo se construye cada pieza y a comunicar con claridad. Es un aprendizaje que trasladamos a nuestros proyectos de vivienda, oficinas y locales. Muchas de las ideas que cuentan como [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo-2027/), como el color con intención, los materiales honestos o los espacios con carácter, se prueban antes en un stand.
+Diseñar arquitectura efímera obliga a ser preciso: a resolver mucho con poco espacio, a pensar en cómo se construye cada pieza y a comunicar con claridad. Es un aprendizaje que trasladamos a nuestros proyectos de vivienda, oficinas y locales. Muchas de las ideas que cuentan como [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/), como el color con intención, los materiales honestos o los espacios con carácter, se prueban antes en un stand.
 
 Y al revés: si tu empresa necesita también una oficina o un local que transmita lo mismo que su stand, lo contamos en nuestra guía sobre la [reforma de oficinas en Madrid](/blog/reforma-oficinas-madrid/).
 
@@ -213,6 +213,8 @@ Depende de la superficie, la ubicación, la complejidad, los materiales, las ins
 ## ¿Tienes una feria o un evento a la vista?
 
 Si vas a estar en FITUR o en cualquier otra feria o evento, cuéntanos qué quieres conseguir. Diseñamos espacios efímeros que se recuerdan, pensados para montarse rápido, funcionar bien y tener una segunda vida.
+
+Aquí puedes ver cómo trabajamos la [arquitectura efímera, los stands y los pabellones](/servicios/arquitectura-efimera-stands-madrid/), con proyectos como Scrapworld House.
 
 <p class="entrada-cta"><a href="/#contact">Cuéntale a Nando-Go tu próximo evento</a></p>
 

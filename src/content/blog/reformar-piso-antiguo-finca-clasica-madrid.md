@@ -4,7 +4,7 @@ tituloCorto: 'Reformar en una finca clásica'
 tituloSeo: 'Reformar un piso antiguo en Madrid: guía de finca clásica'
 descripcion: 'Cómo reformar un piso en una finca clásica de Madrid: estructura de madera, niveles de protección, licencia y qué conservar para no perder su valor.'
 fecha: 2026-11-26T12:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -21,7 +21,7 @@ Lo que la hace especial es precisamente lo que la hace distinta de un piso de lo
 
 Por eso reformar una finca clásica no es solo una cuestión de gusto. Es un proyecto que tiene que resolver a la vez la estructura, la normativa de protección, la licencia, la comunidad de propietarios y el confort de una vivienda del siglo XXI, sin perder lo que la hace única.
 
-En este artículo repasamos esos cinco frentes desde la experiencia de un estudio de arquitectura e interiorismo que trabaja en Madrid: cómo leer la estructura, cómo saber si tu edificio está protegido y qué implica, qué trámite necesitarás, qué conservar y qué cambiar, y cómo llevar al presente un piso que se pensó hace más de cien años. Si aún no lo has comprado, te recomendamos leer antes nuestro artículo sobre la revisión técnica antes de firmar las arras.
+En este artículo repasamos esos cinco frentes desde la experiencia de un estudio de arquitectura e interiorismo que trabaja en Madrid: cómo leer la estructura, cómo saber si tu edificio está protegido y qué implica, qué trámite necesitarás, qué conservar y qué cambiar, y cómo llevar al presente un piso que se pensó hace más de cien años. Si aún no lo has comprado, te recomendamos leer antes nuestro artículo sobre la [revisión técnica antes de firmar las arras](/blog/revisar-piso-antes-de-comprar-madrid/).
 
 ## La estructura: lo primero que hay que entender
 
@@ -52,7 +52,7 @@ Un detalle legal importante: la estructura del edificio es un elemento común. L
 
 ### Otras herencias de la época
 
-- **Patios de luces** con humedades, bajantes antiguas y a veces fibrocemento con amianto (lo explicamos en nuestro artículo sobre amianto en la vivienda).
+- **Patios de luces** con humedades, bajantes antiguas y a veces fibrocemento con amianto (lo explicamos en nuestro artículo sobre [amianto en la vivienda](/blog/amianto-en-vivienda-reforma/)).
 - **Instalaciones de varias generaciones**: tramos de plomo en la fontanería, cableado sin toma de tierra, chimeneas y conductos en desuso.
 - **Escaleras y huecos** que condicionan la instalación o mejora del ascensor.
 
@@ -117,7 +117,7 @@ Aunque la obra sea solo dentro de tu piso, hay que comunicarla a la comunidad an
 
 Una declaración responsable permite planificar con más certeza; una licencia, y más aún si pasa por patrimonio, añade semanas o meses. Por eso, en una finca protegida, el calendario realista es: diagnóstico y anteproyecto, consulta del trámite, proyecto, tramitación y, después, obra. Comprar, firmar y querer entrar a vivir en tres meses rara vez encaja con una reforma integral en un edificio catalogado.
 
-Y un aviso para compradores: si el piso tiene obras antiguas sin licencia (un baño en un tendedero, una terraza cerrada), la ordenanza prevé que las actuaciones en inmuebles con infracciones prescritas necesiten licencia y no simple declaración responsable, salvo que la prescripción esté declarada e inscrita ([idealista/news](https://www.idealista.com/news/node/796809)). Lo contamos en nuestro artículo sobre la revisión técnica antes de comprar.
+Y un aviso para compradores: si el piso tiene obras antiguas sin licencia (un baño en un tendedero, una terraza cerrada), la ordenanza prevé que las actuaciones en inmuebles con infracciones prescritas necesiten licencia y no simple declaración responsable, salvo que la prescripción esté declarada e inscrita ([idealista/news](https://www.idealista.com/news/node/796809)). Lo contamos en nuestro artículo sobre la [revisión técnica antes de comprar](/blog/revisar-piso-antes-de-comprar-madrid/).
 
 ## Qué conservar, qué cambiar y cómo llevar el confort al siglo XXI
 
@@ -140,12 +140,12 @@ El reto de una finca clásica no es elegir entre lo antiguo y lo nuevo, sino hac
 
 - **Ruido.** Los forjados de madera transmiten mucho el ruido de impacto entre plantas. Un suelo flotante ligero con una lámina adecuada, compatible con la capacidad del forjado, mejora mucho la convivencia.
 - **Aislamiento térmico.** Si la fachada no se puede aislar por fuera, se puede aislar por dentro en los paramentos que no tienen molduras ni elementos de valor, cuidando las condensaciones y los puentes térmicos.
-- **Climatización.** Sin máquinas en la fachada ni en los patios protegidos, la solución suele pasar por sistemas por conductos desde el falso techo del pasillo o del baño, por aerotermia con la unidad exterior en una ubicación autorizada o por radiadores de baja temperatura que respeten el ambiente original. Si tu piso tiene caldera de gas, te interesa nuestro artículo sobre calderas de gas y aerotermia.
+- **Climatización.** Sin máquinas en la fachada ni en los patios protegidos, la solución suele pasar por sistemas por conductos desde el falso techo del pasillo o del baño, por aerotermia con la unidad exterior en una ubicación autorizada o por radiadores de baja temperatura que respeten el ambiente original. Si tu piso tiene caldera de gas, te interesa nuestro artículo sobre [calderas de gas y aerotermia](/blog/prohibicion-calderas-gas-directiva-europea/).
 - **Luz.** Abrir visualmente las estancias hacia la fachada principal, usar vidrio en las particiones interiores o recuperar puertas acristaladas permite que la luz de los balcones llegue al fondo del piso, que suele ser la parte más oscura.
 
 ### El diseño: donde una finca clásica se vuelve única
 
-Con la estructura entendida, la protección respetada y las instalaciones resueltas, queda lo mejor: el diseño. Mezclar el suelo hidráulico original con una cocina contemporánea, enmarcar las molduras con un color profundo o convertir un antiguo cuarto interior en un vestidor de madera son decisiones que hacen que una finca clásica deje de ser solo bonita y pase a ser tuya. Muchas de esas ideas están en nuestro artículo sobre tendencias de interiorismo para 2027 y, si buscas un piso así como segunda residencia en Madrid, en nuestra guía del pied-à-terre.
+Con la estructura entendida, la protección respetada y las instalaciones resueltas, queda lo mejor: el diseño. Mezclar el suelo hidráulico original con una cocina contemporánea, enmarcar las molduras con un color profundo o convertir un antiguo cuarto interior en un vestidor de madera son decisiones que hacen que una finca clásica deje de ser solo bonita y pase a ser tuya. Muchas de esas ideas están en nuestro artículo sobre [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/) y, si buscas un piso así como segunda residencia en Madrid, en nuestra [guía del pied-à-terre](/blog/pied-a-terre-madrid-comprar-reformar-extranjeros/).
 
 ## Preguntas frecuentes
 
@@ -186,6 +186,8 @@ Casi siempre. Es uno de los elementos que más carácter da a una finca clásica
 En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris en Madrid, las fincas clásicas son el tipo de proyecto que más disfrutamos: exigen entender la estructura, respetar la historia del edificio y, a la vez, atreverse a diseñar. Trabajamos con partners inmobiliarios que nos permiten acompañar a nuestros clientes desde la búsqueda del piso, y nos ocupamos del diagnóstico, del proyecto, de la tramitación y de la obra.
 
 Nuestro objetivo es siempre el mismo: que los techos altos, los suelos originales y la luz de los balcones convivan con una vivienda cómoda y actual, y que el resultado sea uno de esos espacios rompedores que solo una finca clásica puede ofrecer.
+
+Aquí tienes cómo planteamos una [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/), de la toma de datos a la obra.
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una visita a tu piso en finca clásica</a></p>
 

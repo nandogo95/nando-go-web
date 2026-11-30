@@ -2,6 +2,7 @@
 // src/assets/proyectos/<slug>/ (01.jpg, 02.jpg…) y añade una entrada aquí.
 // El orden de esta lista es el orden de la portada (el primero, arriba).
 // La dirección de cada proyecto es nando-go.com/<slug>/ (las mismas que en WordPress).
+// `servicio` (opcional) es el servicio al que enlaza la ficha: el nombre de su archivo en src/content/servicios/.
 
 const fotos = import.meta.glob('../assets/proyectos/*/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default' });
 
@@ -40,6 +41,7 @@ const lista = [
       ['Photographs', 'Guillermo Guisasola'],
     ],
     mapa: 'Calle del Amparo, Madrid',
+    servicio: 'diseno-oficinas-locales-madrid',
   },
   {
     slug: 'chivas-scraworld-barcelona-pavilion',
@@ -72,6 +74,7 @@ const lista = [
       ['Photographs', 'Guillermo Guisasola'],
     ],
     mapa: 'Fira Barcelona Montjuïc',
+    servicio: 'arquitectura-efimera-stands-madrid',
   },
   {
     slug: 'house-in-bale',
@@ -101,6 +104,7 @@ const lista = [
       ['Photographs', 'Self-photographed'],
     ],
     mapa: 'Bale, Croatia',
+    servicio: 'reforma-integral-pisos-madrid',
   },
   {
     slug: 'scrapworld-house',
@@ -128,6 +132,7 @@ const lista = [
       ['Photographs', 'Self-photographed'],
     ],
     mapa: 'Pabellón de Cristal, Madrid',
+    servicio: 'arquitectura-efimera-stands-madrid',
   },
 ];
 

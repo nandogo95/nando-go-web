@@ -11,9 +11,10 @@ const { fotos, alt, enlace, primeraEager = false } = Astro.props;
         <Image
           src={f}
           alt={`${alt}, image ${i + 1} of ${fotos.length}`}
-          widths={[600, 1000, 1600]}
+          widths={[400, 550, 800, 1100, 1600]}
           sizes="(max-width: 800px) 100vw, 50vw"
           loading={primeraEager && i === 0 ? 'eager' : 'lazy'}
+          fetchpriority={primeraEager && i === 0 ? 'high' : undefined}
         />
       );
       return <figure class="carrusel-foto">{enlace ? <a href={enlace} tabindex="-1">{img}</a> : img}</figure>;

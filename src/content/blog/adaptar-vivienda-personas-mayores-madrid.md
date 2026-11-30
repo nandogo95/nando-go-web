@@ -4,7 +4,7 @@ tituloCorto: 'Casa adaptada para mayores'
 tituloSeo: 'Adaptar la vivienda para personas mayores en Madrid'
 descripcion: 'Cómo adaptar el baño, los accesos y la casa para personas mayores o con movilidad reducida en Madrid, y qué ayudas hay: Plan Adapta y Plan Estatal.'
 fecha: 2026-11-26T14:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -60,7 +60,7 @@ Una vivienda accesible empieza en la calle. De poco sirve un baño perfecto si p
 ### El portal y la escalera
 
 - **Escalones en el portal.** Se resuelven con una rampa si hay espacio o con una plataforma elevadora o un salvaescaleras si no lo hay. En Madrid, el Plan Adapta 2026 incluía una línea para portales de edificios residenciales con una ayuda del 75 % y un máximo de 20.000 euros, que exigía el Informe de Evaluación del Edificio y el acuerdo de la junta ([Ayuntamiento de Madrid, Plan Adapta 2026](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLAN%20ADAPTA%202026/Ficheros/Triptico%20viviendas%20ADAPTA%202026.pdf)).
-- **Ascensor.** Si el edificio no lo tiene, o se queda a media planta, la comunidad puede instalarlo o llevarlo a cota cero. La Ley de Propiedad Horizontal convierte en obligatorias las obras de accesibilidad que pidan propietarios mayores de setenta años o con discapacidad, cuando el coste anual repercutido, descontadas las ayudas, no supera doce mensualidades de gastos comunes ([Ley de Propiedad Horizontal, artículo 10](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)). Lo explicamos con más detalle en nuestro artículo sobre ayudas para rehabilitar edificios en Madrid.
+- **Ascensor.** Si el edificio no lo tiene, o se queda a media planta, la comunidad puede instalarlo o llevarlo a cota cero. La Ley de Propiedad Horizontal convierte en obligatorias las obras de accesibilidad que pidan propietarios mayores de setenta años o con discapacidad, cuando el coste anual repercutido, descontadas las ayudas, no supera doce mensualidades de gastos comunes ([Ley de Propiedad Horizontal, artículo 10](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)). Lo explicamos con más detalle en nuestro artículo sobre [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid/).
 - **Pasamanos** a ambos lados de la escalera y bandas antideslizantes en los peldaños, como recomienda Sanidad para las viviendas con escaleras.
 
 ### Dentro de casa: puertas, pasillos y suelos
@@ -98,7 +98,7 @@ La idea es sencilla: diseñar espacios que funcionen igual de bien para una pers
 - **Luz en capas.** Luz general cálida, luz de tarea en la cocina y el lavabo, y tiras LED a la altura del zócalo que se encienden con el movimiento por la noche.
 - **Muebles a la medida de la persona.** Un sillón con la altura y los brazos adecuados para levantarse sin esfuerzo, una mesa sin travesaños que estorben a las rodillas, un armario que se alcanza sin escalera.
 
-Muchas de estas soluciones coinciden con lo que ya se ve en las tendencias de interiorismo: materiales naturales, iluminación cálida, espacios más abiertos y menos objetos. Lo contamos en nuestro artículo sobre tendencias de interiorismo para 2027.
+Muchas de estas soluciones coinciden con lo que ya se ve en las tendencias de interiorismo: materiales naturales, iluminación cálida, espacios más abiertos y menos objetos. Lo contamos en nuestro artículo sobre [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/).
 
 ### Pensar en hoy y en mañana
 
@@ -157,7 +157,7 @@ No siempre hay que hacerlo todo a la vez. Un orden razonable es:
 2. Lo que permite moverse con autonomía: puertas, pasillos, acceso al edificio.
 3. Lo que mejora la vida diaria: cocina, dormitorio, domótica.
 
-Si se está pensando en una reforma integral, es el mejor momento para hacerlo todo de una vez y dejar la casa preparada para muchos años. Nuestro artículo sobre el precio de una reforma integral en Madrid en 2027 te ayudará a hacerte una idea del presupuesto.
+Si se está pensando en una reforma integral, es el mejor momento para hacerlo todo de una vez y dejar la casa preparada para muchos años. Nuestro artículo sobre el [precio de una reforma integral en Madrid en 2027](/blog/precio-reforma-integral-piso-madrid/) te ayudará a hacerte una idea del presupuesto.
 
 ### 4. Presupuestos y ayudas
 
@@ -215,6 +215,8 @@ Con diseño: barras que funcionan como toalleros, materiales cálidos y antidesl
 En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris en Madrid, creemos que una vivienda accesible es, sobre todo, una vivienda bien diseñada. Podemos ayudarte a entender qué necesita la persona que vive en ella, a ordenar las prioridades, a preparar la documentación para las ayudas y a llevar la obra con el menor trastorno posible para quien sigue viviendo en casa.
 
 Y lo hacemos sin renunciar a lo que nos define: espacios rompedores, cálidos y llenos de luz, donde la seguridad forma parte del diseño y no se nota.
+
+Si quieres ver cómo planteamos una obra completa, aquí tienes nuestro servicio de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una visita para adaptar tu vivienda</a></p>
 

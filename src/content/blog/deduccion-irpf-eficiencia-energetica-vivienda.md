@@ -4,7 +4,7 @@ tituloCorto: 'Desgravar tu reforma en 2026'
 tituloSeo: 'Deducción IRPF por eficiencia energética: plazo 2026'
 descripcion: 'Las deducciones del 20% y 40% por obras de eficiencia energética en casa acaban el 31/12/2026. Requisitos, certificados y qué hacer si ya estás en obra.'
 fecha: 2026-11-26T19:00:00Z
-categoria: 'Guía'
+categoria: 'Ayudas'
 lang: es
 ---
 
@@ -211,6 +211,8 @@ Con las normas actuales, ya no tendría derecho a la deducción del 20% ni a la 
 Las deducciones por eficiencia energética premian a quien planifica. La obra que desgrava no es necesariamente la más cara, sino la que se ha pensado con el certificado delante desde el primer día.
 
 Si estás reformando, acabas de terminar o tienes una obra en la cabeza, cuéntanos en qué punto estás. En Nando-Go, el estudio del arquitecto Fernando González Piris, revisamos tu caso, emitimos los certificados y planteamos la reforma para que tu casa sea más eficiente sin renunciar a un espacio rompedor.
+
+Y si la obra va más allá de las ventanas o la calefacción, aquí tienes cómo planteamos una [reforma integral en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go tu certificado energético y una revisión de tu reforma</a></p>
 

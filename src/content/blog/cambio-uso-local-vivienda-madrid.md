@@ -4,7 +4,7 @@ tituloCorto: 'Local a vivienda en Madrid'
 tituloSeo: 'Cambio de uso de local a vivienda en Madrid: ¿es viable?'
 descripcion: '¿Se puede convertir tu local en vivienda? Requisitos, trámites, costes y plazos del cambio de uso en Madrid, y cómo saberlo antes de invertir.'
 fecha: 2026-11-25T18:00:00Z
-categoria: 'Guía'
+categoria: 'Normativa'
 lang: es
 ---
 
@@ -263,6 +263,8 @@ Con un estudio de viabilidad hecho por un arquitecto, que revise el planeamiento
 Convertir un local en vivienda en Madrid puede ser una gran operación o un problema caro, y la diferencia casi siempre está en lo que se comprueba antes de empezar. No hace falta que sepas de normas urbanísticas ni de Código Técnico: para eso estamos nosotros.
 
 Si tienes un local, lo has heredado o estás pensando en comprar uno, cuéntanos dónde está y qué te gustaría hacer con él. En Nando-Go analizamos su viabilidad y te damos una respuesta clara antes de que tomes ninguna decisión. Y si se puede, te acompañamos hasta que tengas las llaves de tu nueva casa.
+
+Aquí puedes ver en qué consiste nuestro [estudio de viabilidad para el cambio de uso de local a vivienda](/servicios/cambio-uso-local-vivienda/).
 
 <p class="entrada-cta"><a href="/#contact">Pide tu estudio de viabilidad</a></p>
 

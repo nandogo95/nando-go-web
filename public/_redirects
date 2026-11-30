@@ -7,3 +7,8 @@
 /author/* / 301
 /wp-admin/* / 301
 /wp-login.php / 301
+
+# Entradas del blog que llevaban el año en la dirección (noviembre de 2026)
+/blog/deduccion-irpf-eficiencia-energetica-vivienda-2026/ /blog/deduccion-irpf-eficiencia-energetica-vivienda/ 301
+/blog/ayudas-rehabilitacion-edificios-madrid-2027/ /blog/ayudas-rehabilitacion-edificios-madrid/ 301
+/blog/tendencias-interiorismo-2027/ /blog/tendencias-interiorismo/ 301

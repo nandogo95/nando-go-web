@@ -4,7 +4,7 @@ tituloCorto: 'Aislar un piso antiguo por dentro'
 tituloSeo: 'Aislar un piso antiguo por dentro en Madrid'
 descripcion: 'Cómo aislar un piso antiguo de Madrid sin tocar la fachada: trasdosados, ventanas, cajas de persiana y puentes térmicos, y cuándo compensa hacerlo.'
 fecha: 2026-11-30T09:30:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -33,7 +33,7 @@ Aislar por fuera, con un sistema de aislamiento térmico por el exterior (lo que
 - **Necesita el acuerdo de la comunidad.** La fachada es un elemento común. No puedes aislar solo tu parte por fuera.
 - **No siempre está permitido.** En edificios protegidos, o con fachadas de ladrillo visto, piedra o revocos que hay que conservar, cambiar el aspecto exterior no es una opción.
 
-Si tu comunidad está pensando en rehabilitar el edificio, hay ayudas importantes para hacerlo: las repasamos en nuestra guía de [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid-2027/). Pero si no es el caso, puedes actuar dentro de tu piso, sin esperar a nadie.
+Si tu comunidad está pensando en rehabilitar el edificio, hay ayudas importantes para hacerlo: las repasamos en nuestra guía de [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid/). Pero si no es el caso, puedes actuar dentro de tu piso, sin esperar a nadie.
 
 ## Cómo se aísla un muro por dentro: el trasdosado
 
@@ -136,7 +136,7 @@ Si estás pensando en cambiar la caldera, lo explicamos en nuestro artículo sob
 
 ### Las deducciones fiscales
 
-Las obras que mejoran la eficiencia energética de la vivienda pueden dar derecho a una deducción en el IRPF, siempre que se acredite la mejora con certificados energéticos antes y después de la obra. Para las obras en la vivienda, el plazo que contamos en nuestro artículo sobre la [deducción en el IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda-2026/) termina el 31 de diciembre de 2026. Con tan poco margen, solo tiene sentido intentarlo con obras muy pequeñas y muy bien preparadas. Para una reforma de aislamiento completa, lo sensato es planificarla con calma.
+Las obras que mejoran la eficiencia energética de la vivienda pueden dar derecho a una deducción en el IRPF, siempre que se acredite la mejora con certificados energéticos antes y después de la obra. Para las obras en la vivienda, el plazo que contamos en nuestro artículo sobre la [deducción en el IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/) termina el 31 de diciembre de 2026. Con tan poco margen, solo tiene sentido intentarlo con obras muy pequeñas y muy bien preparadas. Para una reforma de aislamiento completa, lo sensato es planificarla con calma.
 
 ## Ruido de la calle y ruido de los vecinos
 
@@ -203,6 +203,8 @@ Sí, sobre todo si se cambian las ventanas y las cajas de persiana y si el trasd
 ## ¿Pasas frío en casa? Veamos por dónde se escapa
 
 Cada piso pierde calor por sitios distintos. Cuéntanos cómo es el tuyo y te ayudamos a decidir qué obra tiene más sentido, cómo hacerla bien y cómo aprovecharla para que tu casa sea, además de más confortable, mucho más bonita.
+
+Y si el aislamiento llega con una reforma de toda la casa, te contamos cómo trabajamos en nuestro servicio de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go que revise tu piso</a></p>
 

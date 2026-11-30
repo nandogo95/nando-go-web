@@ -4,7 +4,7 @@ tituloCorto: 'Ayudas para rehabilitar edificios'
 tituloSeo: 'Ayudas para rehabilitar edificios en Madrid: guía 2027'
 descripcion: 'Qué ayudas hay para rehabilitar tu edificio en Madrid en 2027 y cómo preparar a la comunidad: Plan Rehabilita, Plan Estatal y deducción del 60 %.'
 fecha: 2026-11-26T13:00:00Z
-categoria: 'Guía'
+categoria: 'Ayudas'
 lang: es
 ---
 
@@ -49,7 +49,7 @@ Aunque sus plazos han terminado, los programas Next Generation de la Comunidad s
 
 ### Hacienda: la deducción del 60 %
 
-Cada propietario puede deducirse hasta el 60 % de lo que pague por obras de rehabilitación energética del edificio que reduzcan al menos un 30 % el consumo de energía primaria no renovable o lo lleven a una calificación A o B, con una base máxima de 5.000 euros al año y 15.000 euros en total; lo que exceda en un año puede aplicarse en los cuatro siguientes. Hay que descontar de la base las subvenciones recibidas y pagar por medios distintos del efectivo ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html)). Lo explicamos con detalle en nuestro artículo sobre la deducción del IRPF por eficiencia energética.
+Cada propietario puede deducirse hasta el 60 % de lo que pague por obras de rehabilitación energética del edificio que reduzcan al menos un 30 % el consumo de energía primaria no renovable o lo lleven a una calificación A o B, con una base máxima de 5.000 euros al año y 15.000 euros en total; lo que exceda en un año puede aplicarse en los cuatro siguientes. Hay que descontar de la base las subvenciones recibidas y pagar por medios distintos del efectivo ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html)). Lo explicamos con detalle en nuestro artículo sobre la [deducción del IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
 ## Qué obras se suelen financiar
 
@@ -65,7 +65,7 @@ Un consejo desde el estudio: si la fachada necesita andamio por conservación, e
 
 Instalar un ascensor donde no lo hay, bajar el ascensor a cota cero, eliminar los escalones del portal con rampas o plataformas, ensanchar puertas o automatizarlas. Es probablemente la obra que más cambia la vida de los vecinos mayores y la que más revaloriza las viviendas de los pisos altos. El Plan Estatal prevé hasta 13.000 euros por vivienda para accesibilidad ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)).
 
-En las fincas antiguas del centro, el reto es técnico: encontrar dónde cabe el ascensor (en el hueco de la escalera, en un patio o adosado a la fachada interior) sin comprometer la evacuación ni la estructura, y con el trámite que corresponda si el edificio está protegido. Si en tu casa el problema está dentro de la vivienda, te interesa nuestro artículo sobre cómo adaptar la vivienda para personas mayores.
+En las fincas antiguas del centro, el reto es técnico: encontrar dónde cabe el ascensor (en el hueco de la escalera, en un patio o adosado a la fachada interior) sin comprometer la evacuación ni la estructura, y con el trámite que corresponda si el edificio está protegido. Si en tu casa el problema está dentro de la vivienda, te interesa nuestro artículo sobre [cómo adaptar la vivienda para personas mayores](/blog/adaptar-vivienda-personas-mayores-madrid/).
 
 ### 3. Eficiencia energética
 
@@ -77,7 +77,7 @@ Es donde están las ayudas más altas y la deducción del 60 %. Las actuaciones 
 - **Renovación de la calefacción central**, por ejemplo con aerotermia o sistemas híbridos, y repartidores de costes para pagar por consumo.
 - **Autoconsumo fotovoltaico** en cubierta para las zonas comunes o compartido entre vecinos.
 
-Lo que define la ayuda no es la obra en sí, sino el ahorro que consigue, medido con un certificado de eficiencia energética antes y otro después. Por eso el proyecto tiene que diseñarse para alcanzar el umbral que exige la convocatoria (por ejemplo, un 30 % de reducción de energía primaria no renovable) y no quedarse a las puertas. Si tu edificio tiene caldera central de gasoil o gas, lee también nuestro artículo sobre calderas de gas y aerotermia.
+Lo que define la ayuda no es la obra en sí, sino el ahorro que consigue, medido con un certificado de eficiencia energética antes y otro después. Por eso el proyecto tiene que diseñarse para alcanzar el umbral que exige la convocatoria (por ejemplo, un 30 % de reducción de energía primaria no renovable) y no quedarse a las puertas. Si tu edificio tiene caldera central de gasoil o gas, lee también nuestro artículo sobre [calderas de gas y aerotermia](/blog/prohibicion-calderas-gas-directiva-europea/).
 
 ### 4. Salubridad: amianto, instalaciones y humedades
 
