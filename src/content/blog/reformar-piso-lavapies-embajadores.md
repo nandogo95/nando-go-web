@@ -34,7 +34,7 @@ Son el edificio más característico del barrio. Una corrala es un edificio de v
 
 ![Esquema de la sección de una corrala madrileña: viviendas a ambos lados de un patio central con corredores de acceso](../../assets/blog/reformar-piso-lavapies-embajadores/diagrama-corrala.svg)
 
-<p class="pie">Esquema: Nando-Go, a partir de la descripción de la <a href="https://www.ifema.es/visita-madrid/historia/corralas-de-madrid-guia-historia-visitas">guía de IFEMA</a>.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de la descripción de la <a href="https://www.ifema.es/visita-madrid/historia/corralas-de-madrid-guia-historia-visitas">guía de IFEMA</a>.</p>
 
 Un ejemplo conocido es La Corrala de la calle Carlos Arniches, 3 y 5, una antigua vivienda de corredor de en torno a 1860 que estuvo habitada hasta los años noventa. Rehabilitada después, hoy es un centro cultural de la Universidad Autónoma de Madrid ([UAM](https://www.uam.es/uam/lacorrala/centro-cultural)).
 
@@ -51,7 +51,7 @@ El resto del barrio está formado en buena parte por edificios de vecinos de cua
 
 ![Fachada del local de Oficina en Amparo, en un edificio tradicional de la calle del Amparo](../../assets/proyectos/oficina-en-amparo/02.jpg)
 
-<p class="pie">Oficina en Amparo, en un edificio tradicional de la calle del Amparo. Se conservó el hueco original de fachada con una carpintería nueva. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
+<p class="pie-foto">Oficina en Amparo, en un edificio tradicional de la calle del Amparo. Se conservó el hueco original de fachada con una carpintería nueva. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
 
 ### Las casas bajas y los edificios singulares
 

@@ -21,7 +21,7 @@ La buena noticia es que una oficina antigua bien reformada puede competir de tú
 
 ![Tres datos del mercado de oficinas de Madrid en el tercer trimestre de 2026: contratación, renta máxima y disponibilidad](../../assets/blog/reforma-oficinas-madrid/diagrama-mercado.svg)
 
-<p class="pie">Gráfico: Nando-Go, con datos de BNP Paribas Real Estate publicados por <a href="https://brainsre.news/contratacion-oficinas-madrid-tercer-trimestre-34/">Brainsre</a>.</p>
+<p class="pie-foto">Gráfico: Nando-Go, con datos de BNP Paribas Real Estate publicados por <a href="https://brainsre.news/contratacion-oficinas-madrid-tercer-trimestre-34/">Brainsre</a>.</p>
 
 Los datos de BNP Paribas Real Estate para el tercer trimestre de 2026, publicados por [Brainsre](https://brainsre.news/contratacion-oficinas-madrid-tercer-trimestre-34/), dibujan un mercado muy activo:
 
@@ -73,7 +73,7 @@ En [Oficina en Amparo](/oficina-en-amparo/), un proyecto de Nando-Go terminado e
 
 ![Interior de Oficina en Amparo, con mesas a medida, techo metálico suspendido y suelo de terrazo azul](../../assets/proyectos/oficina-en-amparo/04.jpg)
 
-<p class="pie">Oficina en Amparo, Madrid. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
+<p class="pie-foto">Oficina en Amparo, Madrid. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
 
 Las claves del proyecto se pueden aplicar a muchas oficinas pequeñas:
 
@@ -85,7 +85,7 @@ Las claves del proyecto se pueden aplicar a muchas oficinas pequeñas:
 
 ![Planta de Oficina en Amparo con el suelo de terrazo azul y el mobiliario a medida](../../assets/proyectos/oficina-en-amparo/09.jpg)
 
-<p class="pie">Planta de Oficina en Amparo. Proyecto de Nando-Go.</p>
+<p class="pie-foto">Planta de Oficina en Amparo. Proyecto de Nando-Go.</p>
 
 ## Cómo se plantea la reforma de una oficina
 

@@ -26,13 +26,13 @@ Yet finding a professional who works comfortably in English is not always easy. 
 
 ![Crowd walking through the centre of Madrid between tall buildings](https://images.unsplash.com/photo-1713988653932-ef9909a7962a?w=1400&q=80&auto=format&fit=crop)
 
-<p class="pie">Photo: <a href="https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-waUKwHZ2qQY">Dmitrii E</a> / Unsplash</p>
+<p class="pie-foto">Photo: <a href="https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-waUKwHZ2qQY">Dmitrii E</a> / Unsplash</p>
 
 ## How buying and renovating works, step by step
 
 ![Diagram of the eight steps of buying and renovating a flat in Madrid](../../assets/blog/english-speaking-architect-madrid/diagram-process.svg)
 
-<p class="pie">Diagram: Nando-Go.</p>
+<p class="pie-foto">Diagram: Nando-Go.</p>
 
 ### 1. Find the flat, and have it checked before you commit
 
@@ -112,7 +112,7 @@ We know what it's like to work across languages and borders. In [House in Bale](
 
 ![Interior of House in Bale, a historic house in Croatia renovated with a new steel staircase](../../assets/proyectos/house-in-bale/01.jpg)
 
-<p class="pie">House in Bale, Croatia. A project by Nando-Go with Casa Domani.</p>
+<p class="pie-foto">House in Bale, Croatia. A project by Nando-Go with Casa Domani.</p>
 
 ## Working with us from abroad
 

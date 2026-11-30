@@ -24,7 +24,7 @@ Son precios medios para una reforma estándar. La horquilla es amplia porque dep
 
 ![Gráfico de barras con los rangos de precio de cada partida de la reforma de un baño en Madrid](../../assets/blog/precio-reforma-bano-madrid/diagrama-partidas.svg)
 
-<p class="pie">Gráfico: Nando-Go, con datos de <a href="https://www.cronoshare.com/cuanto-cuesta/reformar-bano/madrid">Cronoshare</a> (mayo de 2026).</p>
+<p class="pie-foto">Gráfico: Nando-Go, con datos de <a href="https://www.cronoshare.com/cuanto-cuesta/reformar-bano/madrid">Cronoshare</a> (mayo de 2026).</p>
 
 Cronoshare desglosa así las partidas de un baño de unos 5,5 m²:
 
@@ -44,7 +44,7 @@ Fíjate en una cosa: las partidas que más pesan no son las que se ven. Fontaner
 
 ![Baño moderno con ducha de obra con mampara de vidrio y paredes de mármol](https://images.unsplash.com/photo-1771929662486-f793e08f0f16?w=1400&q=80&auto=format&fit=crop)
 
-<p class="pie">Foto: <a href="https://unsplash.com/photos/modern-bathroom-with-glass-enclosed-shower-and-marble-walls-Ies-rhvusTs">Smart Renovations</a> / Unsplash</p>
+<p class="pie-foto">Foto: <a href="https://unsplash.com/photos/modern-bathroom-with-glass-enclosed-shower-and-marble-walls-Ies-rhvusTs">Smart Renovations</a> / Unsplash</p>
 
 ## Qué dispara el precio de un baño
 

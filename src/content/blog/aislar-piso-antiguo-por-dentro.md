@@ -39,7 +39,7 @@ Si tu comunidad está pensando en rehabilitar el edificio, hay ayudas importante
 
 ![Sección de un muro de fachada aislado por dentro con un trasdosado: muro existente, aislante y placa de yeso](../../assets/blog/aislar-piso-antiguo-por-dentro/diagrama-trasdosado.svg)
 
-<p class="pie">Esquema: Nando-Go.</p>
+<p class="pie-foto">Esquema: Nando-Go.</p>
 
 La técnica más habitual se llama trasdosado: una hoja nueva que se construye por la cara interior del muro de fachada, con aislante entre el muro y el acabado. Hay varias formas de hacerlo.
 
@@ -75,7 +75,7 @@ Lo que sí hay que vigilar son los detalles: radiadores que hay que mover, enchu
 
 ![Ventana con cortinas y alféizar en un piso antiguo](https://images.unsplash.com/photo-1688732324812-9c67f0a35b4b?w=1400&q=80&auto=format&fit=crop)
 
-<p class="pie">Foto: <a href="https://unsplash.com/photos/a-window-with-sheer-curtains-and-a-window-sill-Z2Vleqk-AhI">Nellie Adamyan</a> / Unsplash</p>
+<p class="pie-foto">Foto: <a href="https://unsplash.com/photos/a-window-with-sheer-curtains-and-a-window-sill-Z2Vleqk-AhI">Nellie Adamyan</a> / Unsplash</p>
 
 Un muro sin aislar pierde calor, pero una ventana de vidrio sencillo con una carpintería antigua que no cierra bien pierde mucho más por metro cuadrado. En muchos pisos antiguos, cambiar las ventanas es la primera mejora y la más notable.
 
@@ -126,7 +126,7 @@ Lo desarrollamos en nuestra guía para [reformar un piso en una finca clásica d
 
 ![Interior de una casa antigua reformada, con muros de piedra conservados y vigas](../../assets/proyectos/house-in-bale/03.jpg)
 
-<p class="pie">House in Bale, Croacia. Las normas de conservación obligaban a mantener el exterior histórico, así que todo el proyecto se resolvió por dentro. Proyecto de Nando-Go.</p>
+<p class="pie-foto">House in Bale, Croacia. Las normas de conservación obligaban a mantener el exterior histórico, así que todo el proyecto se resolvió por dentro. Proyecto de Nando-Go.</p>
 
 ## Aislar primero, cambiar la calefacción después
 

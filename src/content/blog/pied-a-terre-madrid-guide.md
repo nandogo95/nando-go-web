@@ -39,7 +39,7 @@ There's no perfect neighbourhood, only the right one for the way you want to liv
 
 ![Facade of a residential building in Madrid with balconies and tall windows](https://images.unsplash.com/photo-1658922185367-88ced54b6561?w=1400&q=80&auto=format&fit=crop)
 
-<p class="pie">Photo: <a href="https://unsplash.com/es/fotos/un-edificio-con-balcones-y-ventanas-Td92lWbfNUk">Kristijan Arsov</a> / Unsplash</p>
+<p class="pie-foto">Photo: <a href="https://unsplash.com/es/fotos/un-edificio-con-balcones-y-ventanas-Td92lWbfNUk">Kristijan Arsov</a> / Unsplash</p>
 
 ### Recoletos and Castellana (Salamanca district)
 
@@ -118,7 +118,7 @@ The *Impuesto sobre Bienes Inmuebles*, the annual municipal property tax.
 
 ![Diagram of the taxes and costs of buying a home in Madrid, resale versus new build](../../assets/blog/pied-a-terre-madrid-guide/diagram-costs.svg)
 
-<p class="pie">Diagram: Nando-Go, with data from <a href="https://www.ingezarespana.com/blog/como-comprar-un-piso-en-madrid-siendo-extranjero-guia-paso-a-paso/">Ingezar España</a>.</p>
+<p class="pie-foto">Diagram: Nando-Go, with data from <a href="https://www.ingezarespana.com/blog/como-comprar-un-piso-en-madrid-siendo-extranjero-guia-paso-a-paso/">Ingezar España</a>.</p>
 
 | Item | Amount | When it applies |
 | --- | --- | --- |
@@ -179,7 +179,7 @@ We explain how this works for overseas owners in our guide on [working with an E
 
 ![Contemporary flat with an open-plan kitchen and living area](https://images.pexels.com/photos/7031214/pexels-photo-7031214.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
-<p class="pie">Photo: <a href="https://www.pexels.com/photo/contemporary-apartment-with-open-space-kitchen-7031214/">Max Vakhtbovych</a> / Pexels</p>
+<p class="pie-foto">Photo: <a href="https://www.pexels.com/photo/contemporary-apartment-with-open-space-kitchen-7031214/">Max Vakhtbovych</a> / Pexels</p>
 
 - **Every metre counts.** Built-in storage, custom furniture and spaces that change use: a study that becomes a guest room, a desk that disappears when not in use.
 - **Designed to lock up and leave.** Durable, low-maintenance materials; heating, cooling, lighting and security you can control remotely; installations that cope with weeks without use.

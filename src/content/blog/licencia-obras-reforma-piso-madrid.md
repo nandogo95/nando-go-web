@@ -42,7 +42,7 @@ Que sea más rápida no significa que sea más flexible. Quien firma la declarac
 
 ![Esquema de decisión: licencia, declaración responsable o ningún trámite para una obra en un piso de Madrid](../../assets/blog/licencia-obras-reforma-piso-madrid/diagrama-tramites.svg)
 
-<p class="pie">Esquema: Nando-Go, a partir de la <a href="https://www.madrid.es/UnidadesDescentralizadas/UrbanismoyVivienda/Urbanismo/TR%C3%81MITES/Ficheros/INSTRUCCION%201_2020%20APLICACION%20LEY%20SUELO%201_20.pdf">Instrucción 1/2020</a> del Ayuntamiento de Madrid.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de la <a href="https://www.madrid.es/UnidadesDescentralizadas/UrbanismoyVivienda/Urbanismo/TR%C3%81MITES/Ficheros/INSTRUCCION%201_2020%20APLICACION%20LEY%20SUELO%201_20.pdf">Instrucción 1/2020</a> del Ayuntamiento de Madrid.</p>
 
 Esta tabla resume los casos más habituales en un piso. Es orientativa: lo que decide es la obra concreta y el edificio.
 
@@ -73,7 +73,7 @@ Y si el edificio está protegido, la carpintería de fachada puede ser uno de lo
 
 ![Fachada de un edificio de viviendas de Madrid con balcones y ventanas](https://images.unsplash.com/photo-1658922185367-88ced54b6561?w=1400&q=80&auto=format&fit=crop)
 
-<p class="pie">Foto: <a href="https://unsplash.com/es/fotos/un-edificio-con-balcones-y-ventanas-Td92lWbfNUk">Kristijan Arsov</a> / Unsplash</p>
+<p class="pie-foto">Foto: <a href="https://unsplash.com/es/fotos/un-edificio-con-balcones-y-ventanas-Td92lWbfNUk">Kristijan Arsov</a> / Unsplash</p>
 
 ### Declaración responsable: la mayoría de las reformas interiores
 
@@ -93,7 +93,7 @@ Cualquier intervención en la estructura necesita un técnico que la calcule y l
 
 ![Piso en obras con paredes abiertas y material de construcción](https://images.pexels.com/photos/9908376/pexels-photo-9908376.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
-<p class="pie">Foto: <a href="https://www.pexels.com/photo/renovation-of-an-apartmetn-flat-9908376/">Pietro Greco</a> / Pexels</p>
+<p class="pie-foto">Foto: <a href="https://www.pexels.com/photo/renovation-of-an-apartmetn-flat-9908376/">Pietro Greco</a> / Pexels</p>
 
 ### Fachada y cambios de uso: licencia
 

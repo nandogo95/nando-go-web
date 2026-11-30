@@ -22,7 +22,7 @@ En esta guía repasamos qué exige la norma, cómo se traduce en decisiones de p
 
 ![Esquema con lo que exige el Real Decreto-ley 29/2026 al alquiler de temporada y al alquiler por habitaciones](../../assets/blog/reformar-piso-alquiler-temporada-habitaciones/diagrama-decreto.svg)
 
-<p class="pie">Esquema: Nando-Go, con datos de <a href="https://housfy.com/blog/aprobado-real-decreto-ley-29-2026-alquiler/">Housfy</a> y de la <a href="https://sede.agenciatributaria.gob.es/Sede/iva/novedades-iva/novedades-normativa-2026/real-decreto-ley-29-2026-octubre.html">Agencia Tributaria</a>.</p>
+<p class="pie-foto">Esquema: Nando-Go, con datos de <a href="https://housfy.com/blog/aprobado-real-decreto-ley-29-2026-alquiler/">Housfy</a> y de la <a href="https://sede.agenciatributaria.gob.es/Sede/iva/novedades-iva/novedades-normativa-2026/real-decreto-ley-29-2026-octubre.html">Agencia Tributaria</a>.</p>
 
 ### Alquiler de temporada: tiene que haber una causa real
 
@@ -73,7 +73,7 @@ Alquilar por habitaciones es convivir. La reforma tiene que hacer que esa conviv
 
 ![Dormitorio luminoso con cama junto a la ventana](https://images.pexels.com/photos/6782439/pexels-photo-6782439.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
-<p class="pie">Foto: <a href="https://www.pexels.com/photo/apartment-interior-with-bed-near-windows-6782439/">Max Vakhtbovych</a> / Pexels</p>
+<p class="pie-foto">Foto: <a href="https://www.pexels.com/photo/apartment-interior-with-bed-near-windows-6782439/">Max Vakhtbovych</a> / Pexels</p>
 
 ### Cada dormitorio tiene que ser habitable de verdad
 
@@ -131,7 +131,7 @@ La tentación es decorar mucho para que las fotos del anuncio luzcan. Funciona m
 
 ![Piso vacío y luminoso preparado para reformar](https://images.pexels.com/photos/7031599/pexels-photo-7031599.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
-<p class="pie">Foto: <a href="https://www.pexels.com/photo/7031599/">Max Vakhtbovych</a> / Pexels</p>
+<p class="pie-foto">Foto: <a href="https://www.pexels.com/photo/7031599/">Max Vakhtbovych</a> / Pexels</p>
 
 ## ¿Y los pisos turísticos?
 

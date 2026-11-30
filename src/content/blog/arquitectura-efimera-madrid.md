@@ -38,13 +38,13 @@ Todos comparten tres rasgos: tienen fecha de caducidad, tienen que montarse y de
 
 ![Axonometría de Scrapworld House, stand inspirado en la casa unifamiliar americana](../../assets/proyectos/scrapworld-house/06.jpg)
 
-<p class="pie">Scrapworld House, Pabellón de Cristal, Madrid. Axonometría del stand. Proyecto de Nando-Go.</p>
+<p class="pie-foto">Scrapworld House, Pabellón de Cristal, Madrid. Axonometría del stand. Proyecto de Nando-Go.</p>
 
 ## Las fases de un proyecto de arquitectura efímera
 
 ![Esquema de las siete fases de un proyecto de arquitectura efímera, del encargo al desmontaje](../../assets/blog/arquitectura-efimera-madrid/diagrama-fases.svg)
 
-<p class="pie">Esquema: Nando-Go.</p>
+<p class="pie-foto">Esquema: Nando-Go.</p>
 
 ### 1. El encargo
 
@@ -99,7 +99,7 @@ Hemos aprendido algunas cosas diseñando espacios efímeros que siguen funcionan
 
 ![Barra del pabellón de Chivas para Scrapworld Barcelona, con exterior facetado y cortinas rojas](../../assets/proyectos/chivas-barcelona-pavilion/01.jpg)
 
-<p class="pie">Chivas / Scrapworld Barcelona Pavilion, Fira de Barcelona. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
+<p class="pie-foto">Chivas / Scrapworld Barcelona Pavilion, Fira de Barcelona. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
 
 **El material cuenta la historia.** En Scrapworld House usamos una paleta suave de verde y rosa en contraste con la superficie rugosa del tablero OSB. Esa mezcla de suavidad y aspereza hablaba de la cultura *streetwear*, que se apropia de elementos que no nacieron para la moda y los reinterpreta. El material no era un acabado: era el mensaje.
 
@@ -176,7 +176,7 @@ Y al revés: si tu empresa necesita también una oficina o un local que transmit
 
 ![Vista aérea del pabellón de Chivas en la Fira de Barcelona](../../assets/proyectos/chivas-barcelona-pavilion/09.jpg)
 
-<p class="pie">El pabellón de Chivas visto desde arriba, durante el evento. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
+<p class="pie-foto">El pabellón de Chivas visto desde arriba, durante el evento. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
 
 ## Cómo trabajamos la arquitectura efímera en Nando-Go
 

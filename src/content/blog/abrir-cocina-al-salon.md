@@ -22,7 +22,7 @@ En esta guía te explicamos cómo saber qué tipo de pared tienes, qué trámite
 
 ![Esquema de decisión para saber si una pared se puede tirar: tabique o muro de carga](../../assets/blog/abrir-cocina-al-salon/diagrama-pared.svg)
 
-<p class="pie">Esquema: Nando-Go.</p>
+<p class="pie-foto">Esquema: Nando-Go.</p>
 
 Todo depende de esta pregunta. Un **tabique** es una pared que solo separa espacios: no sostiene nada más que su propio peso. Un **muro de carga** forma parte de la estructura del edificio: recibe el peso de los forjados y lo transmite hacia abajo. Quitar un tabique es una obra de distribución. Quitar un muro de carga es una obra de estructura. Como explica [Xataka](https://www.xatakahome.com/a-fondo/tirar-tabique-puede-ser-ilegal-linea-roja-obra-menor-mayor-que-te-puede-costar-multa-reforma), la diferencia entre una y otra es la línea roja entre una obra menor y una que te puede costar una multa.
 
@@ -73,7 +73,7 @@ Tirar la pared es la parte fácil. Lo que decide si una cocina abierta funciona 
 
 ![Piso contemporáneo con cocina abierta al salón](https://images.pexels.com/photos/7031214/pexels-photo-7031214.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
-<p class="pie">Foto: <a href="https://www.pexels.com/photo/contemporary-apartment-with-open-space-kitchen-7031214/">Max Vakhtbovych</a> / Pexels</p>
+<p class="pie-foto">Foto: <a href="https://www.pexels.com/photo/contemporary-apartment-with-open-space-kitchen-7031214/">Max Vakhtbovych</a> / Pexels</p>
 
 ### Humos y olores
 
