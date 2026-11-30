@@ -4,7 +4,7 @@ tituloCorto: 'Revisar un piso antes de comprar'
 tituloSeo: 'Revisar un piso antes de comprar en Madrid: guía técnica'
 descripcion: 'Qué revisar en un piso antes de firmar las arras en Madrid: edificio, ITE, estructura, instalaciones y papeles. Guía de un estudio de arquitectura.'
 fecha: 2026-11-26T11:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -20,7 +20,7 @@ Por eso la revisión técnica tiene sentido **antes** de firmar, o como muy tard
 - **¿Qué esconde la vivienda?** Estructura, humedades, instalaciones y todo lo que habrá que rehacer sí o sí.
 - **¿Se puede hacer la reforma que imaginas?** Tirar tabiques, mover la cocina, abrir huecos, cambiar ventanas, y con qué trámite municipal.
 
-En este artículo te contamos, desde la experiencia de un estudio de arquitectura e interiorismo que trabaja en Madrid, qué se revisa en cada una de esas tres capas, qué papeles conviene pedir y cómo encajar la visita técnica en el calendario de la compra. Si aún estás buscando zona o tipo de piso, quizá te interese antes nuestra guía para comprar un pied-à-terre en Madrid.
+En este artículo te contamos, desde la experiencia de un estudio de arquitectura e interiorismo que trabaja en Madrid, qué se revisa en cada una de esas tres capas, qué papeles conviene pedir y cómo encajar la visita técnica en el calendario de la compra. Si aún estás buscando zona o tipo de piso, quizá te interese antes nuestra guía para [comprar un pied-à-terre en Madrid](/blog/pied-a-terre-madrid-comprar-reformar-extranjeros/).
 
 ## Primera capa: el edificio, donde están las sorpresas más caras
 
@@ -46,11 +46,11 @@ Con una mirada técnica, el exterior ya da mucha información:
 
 - **Fachada:** fisuras en diagonal en las esquinas de los huecos, desconchones, cornisas con redes de protección, frentes de balcón con el hierro oxidado y la piedra o el ladrillo empujados por él.
 - **Cubierta:** manchas en el techo de la escalera bajo cubierta, tejas desplazadas visibles desde patios o edificios vecinos, canalones rotos.
-- **Bajantes y saneamiento:** bajantes de fibrocemento en patios (posible amianto, del que hablamos en otro artículo de esta serie), olores en el portal o en el sótano, manchas en la base de los patios.
+- **Bajantes y saneamiento:** bajantes de fibrocemento en patios (posible amianto, del que hablamos en [nuestro artículo sobre el amianto](/blog/amianto-en-vivienda-reforma/)), olores en el portal o en el sótano, manchas en la base de los patios.
 - **Ascensor y accesibilidad:** si no hay ascensor, ¿cabe uno en el hueco de la escalera, en un patio o por fachada? Si hay escalones en el portal, ¿se puede salvar con una rampa o una plataforma? Ambas cosas afectan al valor futuro del piso.
 - **Estructura común:** grietas en la caja de escalera, peldaños que se han hundido, puertas de los rellanos que no cierran bien.
 
-En las fincas antiguas del centro de Madrid hay que añadir una pregunta más: si el edificio está catalogado. La protección no impide reformar el interior de un piso, pero cambia el trámite y lo que se puede tocar en fachada, patios y elementos comunes. Lo explicamos con detalle en nuestro artículo sobre cómo reformar un piso en una finca clásica de Madrid.
+En las fincas antiguas del centro de Madrid hay que añadir una pregunta más: si el edificio está catalogado. La protección no impide reformar el interior de un piso, pero cambia el trámite y lo que se puede tocar en fachada, patios y elementos comunes. Lo explicamos con detalle en nuestro artículo sobre [cómo reformar un piso en una finca clásica de Madrid](/blog/reformar-piso-antiguo-finca-clasica-madrid/).
 
 ## Segunda capa: la vivienda por dentro
 
@@ -82,7 +82,7 @@ Cuidado con las paredes recién pintadas en un piso que se vende: a veces es sol
 
 - **Electricidad.** El reglamento vigente es el [Reglamento Electrotécnico de Baja Tensión de 2002](https://www.boe.es/buscar/act.php?id=BOE-A-2002-18099). Una instalación anterior, sin toma de tierra, sin diferencial o con un cuadro de fusibles de porcelana, habrá que renovarla entera. En una reforma integral se da por hecho; en una reforma parcial, es una partida que hay que sumar.
 - **Fontanería.** En edificios antiguos todavía aparecen tramos de **plomo**. El [Real Decreto 3/2023](https://www.boe.es/eli/es/rd/2023/01/10/3) sobre calidad del agua de consumo fija para el plomo un valor paramétrico de 5 µg/L que deberá cumplirse en 2035 y prevé sustituir las tuberías con plomo siempre que se hagan obras de reparación o reconstrucción de la instalación ([análisis en Interempresas](https://www.interempresas.net/Climatizacion/543147-Nuevas-obligaciones-instalaciones-hidraulicas-para-mejora-calidad-del-agua-consumo.html)). Mira también el montante común del edificio, que no se cambia con tu reforma.
-- **Gas y calefacción.** Pide el último certificado de inspección periódica del gas y comprueba si la calefacción es central o individual. Si piensas pasarte a la aerotermia, el espacio para la unidad exterior y el permiso de la comunidad son parte de la ecuación (lo contamos en nuestro artículo sobre calderas de gas y aerotermia).
+- **Gas y calefacción.** Pide el último certificado de inspección periódica del gas y comprueba si la calefacción es central o individual. Si piensas pasarte a la aerotermia, el espacio para la unidad exterior y el permiso de la comunidad son parte de la ecuación (lo contamos en nuestro artículo sobre [calderas de gas y aerotermia](/blog/prohibicion-calderas-gas-directiva-europea/)).
 - **Saneamiento.** Por dónde pasan las bajantes y a qué altura están los desagües define dónde podrán ir el baño y la cocina nuevos.
 
 ### Carpinterías, aislamiento y certificado energético
@@ -104,7 +104,7 @@ Si la superficie del anuncio, la de la nota simple, la del Catastro y la que mid
 
 ### El uso: ¿es realmente una vivienda?
 
-En Madrid se venden bajos, buhardillas y antiguos locales anunciados como «loft» o «estudio» que en el Registro y en el Catastro siguen siendo locales o trasteros. Comprarlos no es ilegal, pero vivir en ellos o alquilarlos como vivienda exige un cambio de uso que no siempre es posible. Lo explicamos en nuestro artículo sobre el cambio de uso de local a vivienda en Madrid. Si el piso es una vivienda protegida, consulta también si sigue sujeta a limitaciones de precio o de uso.
+En Madrid se venden bajos, buhardillas y antiguos locales anunciados como «loft» o «estudio» que en el Registro y en el Catastro siguen siendo locales o trasteros. Comprarlos no es ilegal, pero vivir en ellos o alquilarlos como vivienda exige un cambio de uso que no siempre es posible. Lo explicamos en nuestro artículo sobre el [cambio de uso de local a vivienda en Madrid](/blog/cambio-uso-local-vivienda-madrid/). Si el piso es una vivienda protegida, consulta también si sigue sujeta a limitaciones de precio o de uso.
 
 ### Obras hechas sin licencia
 
@@ -113,7 +113,7 @@ El ático con la terraza acristalada, el tendedero convertido en cocina o el pat
 ### Comunidad: estatutos, certificado de deudas y limitaciones
 
 - **Certificado de deudas** con la comunidad, del que hablamos antes.
-- **Estatutos y acuerdos de la junta** que limiten usos: por ejemplo, la prohibición o limitación de los pisos turísticos, o normas sobre máquinas de aire acondicionado y cerramientos en fachada. Si piensas en alquiler de corta estancia, lee antes nuestro artículo sobre los pisos turísticos en Madrid tras el Plan Reside.
+- **Estatutos y acuerdos de la junta** que limiten usos: por ejemplo, la prohibición o limitación de los pisos turísticos, o normas sobre máquinas de aire acondicionado y cerramientos en fachada. Si piensas en alquiler de corta estancia, lee antes nuestro artículo sobre los [pisos turísticos en Madrid tras el Plan Reside](/blog/plan-reside-madrid-pisos-turisticos/).
 - **Derramas aprobadas o en estudio**, que deben quedar resueltas por escrito.
 
 ### Lo que conviene tener antes de la visita técnica
@@ -161,7 +161,7 @@ Cada caso tiene matices, y por eso el arquitecto debe confirmar el trámite conc
 
 ### Y el presupuesto
 
-Con la visita hecha, un estudio puede darte una primera horquilla de lo que costará la reforma que quieres en ese piso concreto, no en un piso medio. Esa cifra, sumada al precio de compra, a los impuestos y a los gastos de notaría y registro, es la que te dice si el piso es una oportunidad o una trampa. Si quieres hacerte una idea antes de la visita, lee nuestro artículo sobre cuánto cuesta una reforma integral en Madrid en 2027 y qué dispara el presupuesto.
+Con la visita hecha, un estudio puede darte una primera horquilla de lo que costará la reforma que quieres en ese piso concreto, no en un piso medio. Esa cifra, sumada al precio de compra, a los impuestos y a los gastos de notaría y registro, es la que te dice si el piso es una oportunidad o una trampa. Si quieres hacerte una idea antes de la visita, lee nuestro artículo sobre [cuánto cuesta una reforma integral en Madrid en 2027 y qué dispara el presupuesto](/blog/precio-reforma-integral-piso-madrid/).
 
 ## Cómo y cuándo encargar la revisión técnica
 
@@ -235,6 +235,8 @@ En la ciudad de Madrid, la mayoría de las reformas interiores se tramitan con d
 En Nando-Go creemos que una buena reforma empieza antes de la compra. Fernando González Piris y el equipo del estudio acompañan a sus clientes desde la búsqueda, en colaboración con partners inmobiliarios, hasta la entrega de llaves de la vivienda reformada. Visitar el piso con los ojos del proyecto nos permite decirte qué hay que arreglar sí o sí, qué se puede transformar y cuánto puede costar, para que firmes las arras sabiendo lo que compras.
 
 Y cuando el piso es el adecuado, empieza la parte que más nos gusta: convertir una vivienda antigua, oscura o mal distribuida en uno de esos espacios rompedores que dan sentido a la compra.
+
+Y si el piso sale adelante, aquí tienes cómo planteamos su [reforma integral](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una visita técnica antes de firmar las arras</a></p>
 

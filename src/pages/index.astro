@@ -5,10 +5,15 @@ import Intro from '../components/Intro.astro';
 import Manifiesto from '../components/Manifiesto.astro';
 import Equipo from '../components/Equipo.astro';
 import Contacto from '../components/Contacto.astro';
+import Servicios from '../components/Servicios.astro';
 import { proyectos } from '../data/proyectos.js';
 ---
-<Base inicio>
-  <h1 class="oculto">NANDO-GO — Architecture studio in Madrid</h1>
+<Base
+  inicio
+  title="NANDO-GO · Estudio de arquitectura e interiorismo en Madrid"
+  description="Estudio de arquitectura e interiorismo en Madrid de Fernando González Piris: reformas integrales, cambios de uso, oficinas y arquitectura efímera."
+>
+  <h1 class="oculto">NANDO-GO, estudio de arquitectura e interiorismo en Madrid · Architecture studio in Madrid</h1>
   <Intro />
   <Manifiesto />
   <section id="projects" class="seccion" aria-labelledby="titulo-projects">
@@ -21,7 +26,7 @@ import { proyectos } from '../data/proyectos.js';
               src={p.portada ?? p.fotos[0]}
               alt={p.titulo}
               widths={[400, 700, 1000, 1400]}
-              sizes="(max-width: 800px) 100vw, 50vw"
+              sizes="(max-width: 800px) 50vw, 35vw"
             />
             <span class="proyecto-info">
               <span class="proyecto-numero">{p.numero}</span>
@@ -32,6 +37,10 @@ import { proyectos } from '../data/proyectos.js';
         </li>
       ))}
     </ul>
+  </section>
+  <section id="services" class="seccion servicios" aria-labelledby="titulo-services">
+    <h2 id="titulo-services" class="seccion-titulo">Services</h2>
+    <Servicios />
   </section>
   <Equipo />
   <Contacto />

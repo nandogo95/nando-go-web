@@ -4,7 +4,7 @@ tituloCorto: 'Amianto en casa'
 tituloSeo: 'Amianto en vivienda: qué hacer si aparece al reformar'
 descripcion: 'Dónde se esconde el amianto en pisos y edificios, cuándo es peligroso y qué hacer si aparece en tu reforma tras el nuevo Real Decreto 847/2026.'
 fecha: 2026-11-26T18:00:00Z
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -47,7 +47,7 @@ A veces se sospecha, pero nunca se confirma a simple vista. El fibrocemento con 
 
 Lo que sí puede hacer cualquiera es fijarse en las pistas: la fecha de construcción o de la última reforma integral del edificio, la presencia de bajantes grises de aspecto pétreo con uniones de abrazadera, depósitos rectangulares grises en la cubierta o placas onduladas en patios y tendederos. Si el edificio tiene un Informe de Evaluación del Edificio o una ITE reciente, conviene leerlo: a veces el técnico ya señala estos elementos.
 
-Si estás pensando en comprar un piso para reformar, este es uno de los puntos que tiene sentido revisar antes de firmar las arras, como explicamos en nuestro artículo sobre la revisión técnica antes de comprar.
+Si estás pensando en comprar un piso para reformar, este es uno de los puntos que tiene sentido revisar antes de firmar las arras, como explicamos en nuestro artículo sobre la [revisión técnica antes de comprar](/blog/revisar-piso-antes-de-comprar-madrid/).
 
 ## El riesgo real: cuándo es peligroso y cuándo no
 
@@ -134,7 +134,7 @@ Cataluña ya ha ido más allá, con un censo autonómico, obligaciones para los 
 
 - El **Plan Rehabilita** del Ayuntamiento de Madrid incluyó en 2026 la eliminación de materiales peligrosos como el amianto entre sus actuaciones subvencionables ([Madrid Informa](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)).
 - Los programas europeos de la Comunidad de Madrid, ya cerrados, sumaban hasta 1.000 euros por vivienda o 12.000 euros por edificio cuando había que retirar amianto ([Comunidad de Madrid](https://www.comunidad.madrid/vivienda-urbanismo-construccion/ayudas-actuaciones-rehabilitacion-energetica-edificios-residenciales-viviendas-prtr)).
-- La retirada encaja de forma natural en una rehabilitación energética o de accesibilidad financiada por el nuevo Plan Estatal de Vivienda 2026-2030. Lo contamos en nuestro artículo sobre ayudas para rehabilitar edificios en Madrid.
+- La retirada encaja de forma natural en una rehabilitación energética o de accesibilidad financiada por el nuevo Plan Estatal de Vivienda 2026-2030. Lo contamos en nuestro artículo sobre [ayudas para rehabilitar edificios en Madrid](/blog/ayudas-rehabilitacion-edificios-madrid/).
 
 ## Preguntas frecuentes
 
@@ -175,6 +175,8 @@ Si está en buen estado, el riesgo es bajo. Si está muy deteriorado o se manipu
 En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris en Madrid, preferimos que el amianto aparezca en los planos y no en mitad de la obra. Por eso, cuando proyectamos la reforma de una vivienda o la rehabilitación de un edificio antiguo, la identificación de materiales sospechosos forma parte del diagnóstico inicial, y su retirada, si hace falta, se coordina con empresas especializadas dentro del calendario y del presupuesto.
 
 Así, lo que podría ser un susto se convierte en una partida más de un proyecto bien planificado, y la obra puede centrarse en lo importante: transformar una casa antigua en uno de esos espacios rompedores que te apetece vivir.
+
+Si estás preparando una obra completa, te contamos cómo trabajamos en nuestro servicio de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una visita de diagnóstico antes de empezar tu reforma</a></p>
 

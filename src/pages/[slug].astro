@@ -3,6 +3,7 @@
 import Base from '../layouts/Base.astro';
 import Carrusel from '../components/Carrusel.astro';
 import { proyectos } from '../data/proyectos.js';
+import { listaServicios } from '../data/servicios.js';
 
 export function getStaticPaths() {
   return proyectos.map((p) => ({ params: { slug: p.slug }, props: { p } }));
@@ -10,6 +11,7 @@ export function getStaticPaths() {
 const { p } = Astro.props;
 const i = proyectos.indexOf(p);
 const siguiente = proyectos[(i + 1) % proyectos.length];
+const servicio = (await listaServicios()).find((s) => s.id === p.servicio);
 ---
 <Base title={`${p.titulo} · NANDO-GO`} description={p.descripcion} image={p.fotos[0]?.src}>
   <article class="proyecto">
@@ -32,6 +34,9 @@ const siguiente = proyectos[(i + 1) % proyectos.length];
         {p.datos.map(([k, v]) => (
           <div><dt>{k}:</dt> <dd>{v}</dd></div>
         ))}
+        {servicio && (
+          <div><dt>Service:</dt> <dd><a href={`/servicios/${servicio.id}/`} lang="es">{servicio.data.nombre}</a></dd></div>
+        )}
       </dl>
     </div>
 

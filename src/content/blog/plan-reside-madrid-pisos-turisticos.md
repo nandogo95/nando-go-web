@@ -4,7 +4,7 @@ tituloCorto: 'Pisos turísticos y Plan Reside'
 tituloSeo: 'Plan Reside Madrid: qué hacer con tu piso turístico'
 descripcion: 'Qué permite el Plan Reside, qué cambia con el decreto de vivienda de 2026 y qué opciones tienes si tu piso turístico en Madrid ya no es viable.'
 fecha: 2026-11-26T16:00:00Z
-categoria: 'Guía'
+categoria: 'Normativa'
 lang: es
 ---
 
@@ -59,7 +59,7 @@ En la práctica, eso deja fuera a la gran mayoría de pisos en plantas altas con
 
 El Plan Reside también cierra una vía muy usada en los últimos años: convertir bajos comerciales en pisos turísticos. Según idealista, entre 2015 y 2024 se transformaron 3.306 locales en viviendas o pisos turísticos. Ahora, en el centro histórico no se autoriza transformar locales en pisos turísticos, y en las principales vías comerciales de la ciudad, como Bravo Murillo, López de Hoyos o Alcalá, tampoco se permite convertir locales en viviendas ([idealista](https://www.idealista.com/news/node/857866); [Cuatrecasas](https://www.cuatrecasas.com/es/global/publico/art/plan-reside-plan-general-ordenacion-urbana-madrid)).
 
-Si tienes un local y te planteas convertirlo en vivienda, te lo contamos con detalle en nuestra guía sobre el cambio de uso de local a vivienda en Madrid.
+Si tienes un local y te planteas convertirlo en vivienda, te lo contamos con detalle en nuestra guía sobre el [cambio de uso de local a vivienda en Madrid](/blog/cambio-uso-local-vivienda-madrid/).
 
 ### Lo que el Plan Reside incentiva
 
@@ -128,7 +128,7 @@ Un piso pensado para turistas y uno pensado para vivir no se diseñan igual. El 
 - **Confort térmico y acústico.** Ventanas, aislamiento y climatización eficientes reducen las facturas del inquilino y las quejas.
 - **Materiales resistentes.** Suelos, encimeras y acabados que aguanten el uso intensivo sin un mantenimiento constante.
 
-Hay un detalle fiscal que a menudo se pasa por alto. Las deducciones en el IRPF por obras de eficiencia energética no se aplican a viviendas turísticas, pero sí a viviendas alquiladas como residencia o en expectativa de alquiler, siempre que se alquilen antes del 31 de diciembre de 2027. Las obras deben estar hechas antes del 31 de diciembre de 2026 para la deducción del 20% o del 40% ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)). Te lo explicamos en nuestro artículo sobre esas deducciones.
+Hay un detalle fiscal que a menudo se pasa por alto. Las deducciones en el IRPF por obras de eficiencia energética no se aplican a viviendas turísticas, pero sí a viviendas alquiladas como residencia o en expectativa de alquiler, siempre que se alquilen antes del 31 de diciembre de 2027. Las obras deben estar hechas antes del 31 de diciembre de 2026 para la deducción del 20% o del 40% ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)). Te lo explicamos en nuestro [artículo sobre esas deducciones](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
 Una vivienda de alquiler bien reformada atrae mejores inquilinos, se alquila antes y se mantiene en buen estado durante más tiempo. Para un inversor, la reforma no es un gasto que se pierde: es lo que sostiene la rentabilidad a largo plazo.
 
@@ -171,6 +171,8 @@ Las deducciones por obras de eficiencia energética se aplican a viviendas alqui
 Las reglas han cambiado mucho en poco tiempo, y lo que valía hace dos años ya no vale. Antes de invertir, vender o reformar, lo primero es saber qué permite la norma para tu piso concreto.
 
 En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, analizamos la viabilidad urbanística de tu piso o tu local y, si el camino es reformarlo para otro uso, lo proyectamos con espacios rompedores pensados para durar. Y si buscas una alternativa de inversión, trabajamos con colaboradores inmobiliarios para ayudarte a encontrarla.
+
+Si decides reconvertir el piso para vivir o alquilar como residencia habitual, aquí tienes cómo trabajamos una [reforma integral en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go un estudio de viabilidad de tu piso o local</a></p>
 

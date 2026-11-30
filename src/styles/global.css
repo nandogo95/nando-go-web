@@ -436,6 +436,23 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .contacto-datos dd { margin: 4px 0 0; font-size: clamp(17px, 2vw, 26px); }
 .contacto-datos a { text-decoration: none; }
 
+/* SERVICES (portada y /servicios/): rótulo pequeño en inglés y nombre en español,
+   con el mismo aire que CONTACT */
+.servicios { margin: clamp(80px, 12vw, 180px) 0 0; }
+.servicios-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; text-align: center; }
+.servicios-lista a { display: inline-block; text-decoration: none; }
+.servicios-en { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
+.servicios-es { display: block; margin-top: 4px; font-size: clamp(17px, 2vw, 26px); }
+.servicios-resumen { display: block; margin-top: 4px; font-size: 14px; color: var(--suave); }
+.servicios-lista a:hover .servicios-en, .servicios-lista a:hover .servicios-resumen { color: inherit; }
+
+/* Página de servicio: como una entrada del blog; el texto en inglés va en gris */
+.servicio .entrada-meta a { text-decoration: none; }
+.entrada-texto p[lang='en'] { color: var(--suave); margin-top: 2em; }
+.servicio + .seccion .proyectos { margin-bottom: 0; }
+.servicio-volver { max-width: 760px; margin: 0 auto; padding-bottom: 20px; }
+.proyecto .proyecto-datos a { text-decoration: none; }
+
 /* Pie */
 .pie { text-align: center; padding: 80px var(--margen) 40px; color: var(--suave); font-size: 14px; }
 .pie p { margin: .35em 0; }

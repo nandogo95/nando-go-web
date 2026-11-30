@@ -1,0 +1,18 @@
+---
+// Lista de servicios: rótulo en inglés pequeño y, debajo, el nombre en español
+// (mismo estilo que la sección CONTACT). Se usa en la portada y en /servicios/.
+import { listaServicios } from '../data/servicios.js';
+const { resumen = false } = Astro.props;
+const servicios = await listaServicios();
+---
+<ul class="servicios-lista">
+  {servicios.map((s) => (
+    <li>
+      <a href={`/servicios/${s.id}/`}>
+        <span class="servicios-en" lang="en">{s.data.nombreEn}</span>
+        <span class="servicios-es" lang="es">{s.data.nombre}</span>
+        {resumen && <span class="servicios-resumen" lang="es">{s.data.resumen}</span>}
+      </a>
+    </li>
+  ))}
+</ul>

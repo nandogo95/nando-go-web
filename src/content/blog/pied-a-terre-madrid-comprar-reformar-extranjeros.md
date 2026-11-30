@@ -4,7 +4,7 @@ tituloCorto: 'Pied-à-terre en Madrid'
 tituloSeo: 'Pied-à-terre en Madrid: comprar y reformar siendo extranjero'
 descripcion: 'Guía para extranjeros: NIE, arras, notaría, impuestos y reforma de tu pied-à-terre en Madrid, la ciudad de moda. Con el estudio Nando-Go.'
 fecha: 2026-11-25
-categoria: 'Guía'
+categoria: 'Reformas'
 lang: es
 ---
 
@@ -234,6 +234,8 @@ Recoletos, en el distrito de Salamanca, con 14.773 €/m² de media según [idea
 ## Tu pied-à-terre en Madrid empieza con una conversación
 
 Comprar y reformar un piso en Madrid desde el extranjero es más sencillo de lo que parece si tienes el equipo adecuado. Si estás pensando en tu pied-à-terre, escríbenos: te ayudamos a encontrarlo con nuestros partners y a convertirlo en un espacio único.
+
+Te contamos cómo planteamos la [reforma integral de un piso en Madrid](/servicios/reforma-integral-pisos-madrid/), paso a paso.
 
 <p class="entrada-cta"><a href="/#contact">Habla con Nando-Go</a></p>
 

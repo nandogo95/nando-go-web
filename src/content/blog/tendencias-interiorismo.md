@@ -4,7 +4,7 @@ tituloCorto: 'Interiorismo 2027'
 tituloSeo: 'Tendencias de interiorismo 2027: qué aplicar en tu casa'
 descripcion: 'Casas refugio, materiales naturales, tonos cálidos y curvas: las tendencias de interiorismo 2027 vistas por un arquitecto y cómo aplicarlas en Madrid.'
 fecha: 2026-11-26T15:00:00Z
-categoria: 'Guía'
+categoria: 'Interiorismo'
 lang: es
 ---
 
@@ -195,6 +195,8 @@ Muy bien. La vuelta a los materiales naturales, la pátina y las piezas con hist
 Las tendencias pasan. Una casa bien pensada se queda. En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, diseñamos espacios rompedores que se apoyan en lo que dura: la luz, la distribución y los buenos materiales. Y dejamos que las tendencias entren donde aportan, sin atarte a ellas.
 
 Si estás pensando en reformar o redecorar tu casa en Madrid, cuéntanos cómo es y cómo te gustaría vivirla. Te ayudamos a decidir qué merece obra y qué no.
+
+Si quieres llevar estas ideas a tu casa, mira cómo trabajamos la [reforma integral y el interiorismo de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una primera conversación sobre tu proyecto de interiorismo</a></p>
 
