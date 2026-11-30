@@ -462,8 +462,28 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .servicios-columnas a { display: block; height: 100%; padding-top: 14px; border-top: 1px solid var(--linea); text-decoration: none; }
 .servicios-num { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
 .servicios-nombre { display: block; margin-top: 10px; font-size: clamp(16px, 1.5vw, 19px); line-height: 1.3; }
-.servicios-texto { display: block; margin-top: 8px; font-size: 13px; line-height: 1.5; color: var(--suave); }
-.servicios-columnas a:hover .servicios-num, .servicios-columnas a:hover .servicios-texto { color: inherit; }
+/* El resumen aparece al pasar el ratón (como el nombre de los proyectos) y el clic
+   abre la página del servicio; en pantallas táctiles se ve siempre */
+.servicios-texto {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--suave);
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: opacity .35s ease, transform .35s ease;
+}
+.servicios-columnas a:hover .servicios-texto,
+.servicios-columnas a:focus-visible .servicios-texto { opacity: 1; transform: none; }
+.servicios-columnas a:hover .servicios-num,
+.servicios-columnas a:focus-visible .servicios-num { color: var(--texto); }
+@media (hover: none) {
+  .servicios-texto { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .servicios-texto { transition: none; transform: none; }
+}
 .servicios-lista { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; text-align: center; }
 .servicios-lista a { display: inline-block; text-decoration: none; }
 .servicios-en { display: block; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--suave); }
