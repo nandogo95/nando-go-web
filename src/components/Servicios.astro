@@ -1,25 +1,23 @@
 ---
-// Lista de servicios. En la portada (columnas) van en cuatro columnas numeradas
-// (01-04) con el nombre; el resumen aparece al pasar el ratón y el clic abre la
-// página del servicio. En /servicios/, uno debajo de otro con el rótulo en
+// Lista de servicios. En la portada (columnas) va solo el nombre de cada uno, en
+// columnas; el resumen aparece al pasar el ratón y el clic abre la página del
+// servicio. En /servicios/, uno debajo de otro con el rótulo en
 // inglés pequeño encima (mismo estilo que la sección CONTACT).
 import { listaServicios } from '../data/servicios.js';
 const { resumen = false, columnas = false } = Astro.props;
 const servicios = await listaServicios();
-const num = (i) => String(i + 1).padStart(2, '0');
 ---
 {columnas ? (
-  <ol class="servicios-columnas">
-    {servicios.map((s, i) => (
+  <ul class="servicios-columnas">
+    {servicios.map((s) => (
       <li>
         <a href={`/servicios/${s.id}/`}>
-          <span class="servicios-num">{num(i)}</span>
           <span class="servicios-nombre" lang="es">{s.data.nombre}</span>
           <span class="servicios-texto" lang="es">{s.data.resumen}</span>
         </a>
       </li>
     ))}
-  </ol>
+  </ul>
 ) : (
   <ul class="servicios-lista">
     {servicios.map((s) => (

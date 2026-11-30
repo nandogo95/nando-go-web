@@ -1,0 +1,30 @@
+---
+nombre: 'Obra nueva'
+nombreEn: 'New build'
+titulo: 'Obra nueva: viviendas y edificios en Madrid'
+tituloSeo: 'Arquitecto para obra nueva en Madrid · NANDO-GO'
+descripcion: 'Arquitecto para obra nueva en Madrid: viviendas unifamiliares y pequeños edificios de nueva planta, desde el estudio del solar hasta la licencia y la obra.'
+resumen: 'Viviendas y edificios de nueva planta, desde el solar hasta la obra.'
+orden: 5
+proyectos: ['house-in-bale']
+cta: 'Cuéntanos tu solar'
+---
+
+Proyectar desde cero es la oportunidad de que una casa responda por completo a quien la va a vivir: a su forma de estar, a la luz del lugar y al presupuesto. Diseñamos viviendas unifamiliares y pequeños edificios de nueva planta en Madrid y su entorno, con la misma idea que guía el resto de nuestro trabajo: pocos elementos, bien pensados y bien construidos.
+
+## Cómo es el proceso
+
+1. **Estudio del solar.** Revisamos qué permite el planeamiento en esa parcela (edificabilidad, alturas, retranqueos y usos) y cómo son su orientación, sus vistas y su acceso.
+2. **Anteproyecto.** Planteamos la casa en planta, sección y volumen, y la ajustamos contigo hasta que funciona y encaja en el presupuesto.
+3. **Proyecto y licencia.** Desarrollamos el proyecto técnico que pide el Ayuntamiento para la licencia y el que necesita la constructora para construir.
+4. **Obra.** Te acompañamos durante la construcción para que lo construido sea lo proyectado.
+
+## Casas que gastan poco
+
+El Código Técnico exige que los edificios nuevos sean de consumo de energía casi nulo. Para nosotros no es un trámite sino parte del diseño: orientación, aislamiento, protección solar y ventilación se deciden desde el primer boceto, y las instalaciones llegan después para completar, no para corregir. Si dudas entre caldera y aerotermia, lo explicamos en el artículo sobre la [prohibición de las calderas de gas](/blog/prohibicion-calderas-gas-directiva-europea/).
+
+## Lo nuevo dentro de lo existente
+
+En [House in Bale](/house-in-bale/), en Croacia, se conservó el muro histórico de la casa y dentro se insertó una estructura de acero nueva e independiente. No es una obra nueva en sentido estricto, pero muestra cómo entendemos la construcción: una estructura clara, materiales honestos y espacios pensados para quien los habita.
+
+<p lang="en">New-build architecture in Madrid: single-family houses and small buildings designed from scratch, from the site study to the permit and the build.</p>
