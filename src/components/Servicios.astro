@@ -1,7 +1,8 @@
 ---
-// Lista de servicios. En la portada (columnas) van en cuatro columnas numeradas (01-04)
-// con el nombre y una línea de resumen; en /servicios/, uno debajo de otro con
-// el rótulo en inglés pequeño encima (mismo estilo que la sección CONTACT).
+// Lista de servicios. En la portada (columnas) van en cuatro columnas numeradas
+// (01-04) con el nombre; el resumen aparece al pasar el ratón y el clic abre la
+// página del servicio. En /servicios/, uno debajo de otro con el rótulo en
+// inglés pequeño encima (mismo estilo que la sección CONTACT).
 import { listaServicios } from '../data/servicios.js';
 const { resumen = false, columnas = false } = Astro.props;
 const servicios = await listaServicios();
