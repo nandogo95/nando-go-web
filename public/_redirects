@@ -1,6 +1,6 @@
 # Direcciones antiguas de WordPress que ya no existen
 /hello-world/ / 301
-/about/ /contact/ 301
+/about/ / 301
 /feed/ / 301
 /comments/feed/ / 301
 /category/* / 301
@@ -12,3 +12,9 @@
 /blog/deduccion-irpf-eficiencia-energetica-vivienda-2026/ /blog/deduccion-irpf-eficiencia-energetica-vivienda/ 301
 /blog/ayudas-rehabilitacion-edificios-madrid-2027/ /blog/ayudas-rehabilitacion-edificios-madrid/ 301
 /blog/tendencias-interiorismo-2027/ /blog/tendencias-interiorismo/ 301
+
+# Página «About» antigua: el mismo texto está en la portada (diciembre de 2026)
+/contact/ / 301
+
+# Errata en la dirección del pabellón de Chivas (diciembre de 2026)
+/chivas-scraworld-barcelona-pavilion/ /chivas-scrapworld-barcelona-pavilion/ 301

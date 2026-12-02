@@ -8,7 +8,7 @@ export async function GET({ site }) {
   const servicios = await listaServicios();
   // [dirección, fecha] — la fecha (lastmod) solo en las entradas del blog
   const rutas = [
-    ['/'], ['/contact/'],
+    ['/'],
     ...proyectos.map((p) => [`/${p.slug}/`]),
     ['/servicios/'], ...servicios.map((s) => [`/servicios/${s.id}/`]),
     ['/blog/'], ...blog.map((e) => [`/blog/${e.id}/`, e.data.fecha.toISOString().slice(0, 10)]),

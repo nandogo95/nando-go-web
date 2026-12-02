@@ -311,10 +311,6 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .siguiente a { text-decoration: none; }
 
 /* About */
-.about { max-width: 760px; margin: 0 auto 60px; }
-.about h1 { font-size: 14px; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 1.5em; }
-.about p { margin: 0 0 1.5em; }
-.about p[lang='es'] { color: var(--suave); }
 
 /* Blog: rejilla de celdas cuadradas separadas por líneas finas negras.
    Cada celda: fecha arriba, foto (o el título en grande) en el centro y

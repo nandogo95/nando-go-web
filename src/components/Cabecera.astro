@@ -11,7 +11,7 @@ const ruta = Astro.url.pathname;
 // Las páginas del blog marcan CONTACT, que es donde cuelga BLOG en el menú.
 const esBlog = ruta.startsWith('/blog/');
 const esServicio = ruta.startsWith('/servicios/');
-const esProyecto = !inicio && !esBlog && !esServicio && ruta !== '/contact/' && ruta !== '/404/';
+const esProyecto = !inicio && !esBlog && !esServicio && ruta !== '/404/';
 const activo = inicio ? 'home' : esProyecto ? 'projects' : esBlog ? 'contact' : '';
 const izquierda = [['home', 'Home', '/'], ['projects', 'Projects', '/#projects']];
 const derecha = [['team', 'Team', '/#team'], ['contact', 'Contact', '/#contact']];

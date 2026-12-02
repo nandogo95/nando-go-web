@@ -15,7 +15,7 @@ Un stand en una feria vive cuatro o cinco días. Un pabellón para un festival, 
 
 Eso es la arquitectura efímera: espacios diseñados para un evento concreto y un tiempo limitado, que se fabrican, se montan, funcionan y se desmontan. Es arquitectura en el sentido completo de la palabra, con estructura, instalaciones, normativa y presupuesto, pero con una exigencia añadida: tiene que comunicar al instante.
 
-En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris, la arquitectura efímera es una parte importante de nuestro trabajo. En esta guía te contamos cómo se plantea un proyecto de este tipo, qué piden los recintos feriales, cómo hacerlo de forma más sostenible y qué hemos aprendido diseñando stands como [Scrapworld House](/scrapworld-house/), en el Pabellón de Cristal de Madrid, o el [pabellón de Chivas para Scrapworld Barcelona](/chivas-scraworld-barcelona-pavilion/).
+En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris, la arquitectura efímera es una parte importante de nuestro trabajo. En esta guía te contamos cómo se plantea un proyecto de este tipo, qué piden los recintos feriales, cómo hacerlo de forma más sostenible y qué hemos aprendido diseñando stands como [Scrapworld House](/scrapworld-house/), en el Pabellón de Cristal de Madrid, o el [pabellón de Chivas para Scrapworld Barcelona](/chivas-scrapworld-barcelona-pavilion/).
 
 ## Por qué ahora: FITUR 2027 y la temporada de ferias en Madrid
 
@@ -182,7 +182,7 @@ Y al revés: si tu empresa necesita también una oficina o un local que transmit
 
 En Nando-Go nos gustan los encargos efímeros porque permiten arriesgar. Un stand es un espacio rompedor por definición: tiene que sorprender, y tiene que hacerlo en un tiempo y con un presupuesto muy ajustados. El estudio, dirigido por el arquitecto Fernando González Piris, se encarga del concepto, del proyecto técnico y del seguimiento hasta el montaje, en coordinación con el equipo de la marca y los talleres de fabricación.
 
-Puedes ver dos de nuestros proyectos en la web: [Scrapworld House](/scrapworld-house/), un stand de 64 m² en el Pabellón de Cristal de Madrid, y el [pabellón de Chivas para Scrapworld Barcelona](/chivas-scraworld-barcelona-pavilion/), un stand y escenario de 60 m² en la Fira de Barcelona. Los dos, de 2023.
+Puedes ver dos de nuestros proyectos en la web: [Scrapworld House](/scrapworld-house/), un stand de 64 m² en el Pabellón de Cristal de Madrid, y el [pabellón de Chivas para Scrapworld Barcelona](/chivas-scrapworld-barcelona-pavilion/), un stand y escenario de 60 m² en la Fira de Barcelona. Los dos, de 2023.
 
 ## Preguntas frecuentes
 
@@ -221,6 +221,6 @@ Aquí puedes ver cómo trabajamos la [arquitectura efímera, los stands y los pa
 ### Fuentes
 
 - [Lanzamiento de FITUR 2027](https://www.ifema.es/fitur/noticias/lanzamiento-2027), IFEMA Madrid, 23 de marzo de 2026
-- [Scrapworld House](/scrapworld-house/) y [Chivas / Scrapworld Barcelona Pavilion](/chivas-scraworld-barcelona-pavilion/), proyectos de Nando-Go
+- [Scrapworld House](/scrapworld-house/) y [Chivas / Scrapworld Barcelona Pavilion](/chivas-scrapworld-barcelona-pavilion/), proyectos de Nando-Go
 
 Las normas técnicas de cada recinto ferial cambian según la feria y la edición. Consulta siempre las que te entregue la organización antes de cerrar el diseño.

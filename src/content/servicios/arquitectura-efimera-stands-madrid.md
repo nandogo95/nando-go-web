@@ -6,7 +6,7 @@ tituloSeo: 'Arquitectura efímera y stands en Madrid · NANDO-GO'
 descripcion: 'Arquitectura efímera en Madrid: stands, pabellones y escenarios para marcas y eventos, con materiales responsables y un montaje pensado desde el boceto.'
 resumen: 'Stands, pabellones y escenarios para marcas, ferias y eventos.'
 orden: 1
-proyectos: ['scrapworld-house', 'chivas-scraworld-barcelona-pavilion']
+proyectos: ['scrapworld-house', 'chivas-scrapworld-barcelona-pavilion']
 cta: 'Cuéntanos tu evento'
 ---
 
@@ -15,7 +15,7 @@ Diseñamos arquitectura efímera para marcas, ferias y eventos: stands, pabellon
 ## Qué diseñamos
 
 - **Stands de feria y de evento**, como [Scrapworld House](/scrapworld-house/), en el Pabellón de Cristal de Madrid.
-- **Pabellones y escenarios para marcas**, como el que hicimos para [Scrapworld y Chivas](/chivas-scraworld-barcelona-pavilion/) en la Fira de Barcelona, con escenario para conciertos y zona de club.
+- **Pabellones y escenarios para marcas**, como el que hicimos para [Scrapworld y Chivas](/chivas-scrapworld-barcelona-pavilion/) en la Fira de Barcelona, con escenario para conciertos y zona de club.
 - **Instalaciones temporales** para presentaciones, exposiciones y espacios de marca.
 
 ## Cómo trabajamos
