@@ -13,7 +13,7 @@ const personas = equipo.map((p) => ({
 }));
 ---
 <section id="team" class="seccion equipo" aria-labelledby="titulo-team">
-  <h2 id="titulo-team" class="seccion-titulo">Team</h2>
+  <h2 id="titulo-team" class="seccion-titulo" lang="en">Team</h2>
   <ul class="equipo-lista">
     {personas.map((p) => (
       <li class="persona">
@@ -21,7 +21,7 @@ const personas = equipo.map((p) => ({
           ? <Image src={p.imagen} alt={p.nombre} widths={[400, 800]} sizes="(max-width: 800px) 45vw, 30vw" class="persona-foto" />
           : <div class="persona-foto persona-provisional" role="img" aria-label={`${p.nombre} (photo coming soon)`}><span>{p.iniciales}</span></div>}
         <p class="persona-nombre">{p.nombre}</p>
-        <p class="persona-cargo">{p.cargo}</p>
+        <p class="persona-cargo" lang="en">{p.cargo}</p>
       </li>
     ))}
   </ul>

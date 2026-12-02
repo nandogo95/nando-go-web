@@ -15,10 +15,10 @@ La web se abre en http://localhost:4321.
 
 | Qué | Dónde |
 |---|---|
-| Proyectos: textos, datos, orden de la portada | `src/data/proyectos.js` |
+| Proyectos: textos, datos, orden de la portada, título y descripción para Google, texto de cada foto | `src/data/proyectos.js` |
 | Fotos de cada proyecto (01.jpg, 02.jpg… en orden) | `src/assets/proyectos/<proyecto>/` |
 | Datos de contacto, Instagram, LinkedIn | `src/data/proyectos.js` (abajo, `estudio`) |
-| Página About | `src/pages/contact.astro` |
+| Texto de presentación (antes en /contact/, que ahora redirige a la portada) | `src/components/Manifiesto.astro` |
 | Página de cada proyecto | `src/pages/[slug].astro` |
 | Colores, tipografía y maquetación | `src/styles/global.css` |
 | Entradas del blog (nando-go.com/blog/) | `src/content/blog/*.md` (instrucciones en `src/content.config.ts`) |

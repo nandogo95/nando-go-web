@@ -1,8 +1,9 @@
 ---
 // Carrusel de fotos: se desliza con el dedo o el trackpad, y con las flechas.
 // Funciona sin JavaScript (desplazamiento horizontal); el script solo añade las flechas.
+// `alts` (opcional): descripción de cada foto, en orden; si falta, «<alt>, image N of M».
 import { Image } from 'astro:assets';
-const { fotos, alt, enlace, primeraEager = false } = Astro.props;
+const { fotos, alt, alts = [], enlace, primeraEager = false } = Astro.props;
 ---
 <div class="carrusel">
   <div class="carrusel-pista" tabindex="0" aria-label={`Photos: ${alt}`}>
@@ -10,7 +11,7 @@ const { fotos, alt, enlace, primeraEager = false } = Astro.props;
       const img = (
         <Image
           src={f}
-          alt={`${alt}, image ${i + 1} of ${fotos.length}`}
+          alt={alts[i] ?? `${alt}, image ${i + 1} of ${fotos.length}`}
           widths={[400, 550, 800, 1100, 1600]}
           sizes="(max-width: 800px) 100vw, 50vw"
           loading={primeraEager && i === 0 ? 'eager' : 'lazy'}

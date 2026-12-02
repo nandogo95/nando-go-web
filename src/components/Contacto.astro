@@ -4,8 +4,8 @@ import { estudio } from '../data/proyectos.js';
 const mapa = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(estudio.direccion)}`;
 ---
 <section id="contact" class="seccion contacto" aria-labelledby="titulo-contact">
-  <h2 id="titulo-contact" class="seccion-titulo">Contact</h2>
-  <dl class="contacto-datos">
+  <h2 id="titulo-contact" class="seccion-titulo" lang="en">Contact</h2>
+  <dl class="contacto-datos" lang="en">
     <div>
       <dt>Email</dt>
       <dd><a href={`mailto:${estudio.email}`} target="_blank" rel="noopener">{estudio.email}</a></dd>

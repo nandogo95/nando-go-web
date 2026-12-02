@@ -10,14 +10,15 @@ import { proyectos } from '../data/proyectos.js';
 ---
 <Base
   inicio
+  lang="es"
   title="NANDO-GO · Estudio de arquitectura e interiorismo en Madrid"
   description="Estudio de arquitectura e interiorismo en Madrid de Fernando González Piris: obra nueva, reformas, cambios de uso, oficinas y arquitectura efímera."
 >
-  <h1 class="oculto">NANDO-GO, estudio de arquitectura e interiorismo en Madrid · Architecture studio in Madrid</h1>
+  <h1 class="oculto">NANDO-GO, estudio de arquitectura e interiorismo en Madrid · <span lang="en">Architecture studio in Madrid</span></h1>
   <Intro />
   <Manifiesto />
   <section id="projects" class="seccion" aria-labelledby="titulo-projects">
-    <h2 id="titulo-projects" class="oculto">Projects</h2>
+    <h2 id="titulo-projects" class="oculto" lang="en">Projects</h2>
     <ul class="proyectos">
       {proyectos.map((p) => (
         <li>
@@ -39,7 +40,7 @@ import { proyectos } from '../data/proyectos.js';
     </ul>
   </section>
   <section id="services" class="seccion servicios" aria-labelledby="titulo-services">
-    <h2 id="titulo-services" class="seccion-titulo">Services</h2>
+    <h2 id="titulo-services" class="seccion-titulo" lang="en">Services</h2>
     <Servicios columnas />
   </section>
   <Equipo />

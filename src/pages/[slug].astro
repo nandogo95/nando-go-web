@@ -1,5 +1,6 @@
 ---
 // Página de cada proyecto: nando-go.com/<slug>/
+// La página va en español (lang="es"); el texto en inglés y la ficha de datos llevan lang="en".
 import Base from '../layouts/Base.astro';
 import Carrusel from '../components/Carrusel.astro';
 import { proyectos } from '../data/proyectos.js';
@@ -13,7 +14,7 @@ const i = proyectos.indexOf(p);
 const siguiente = proyectos[(i + 1) % proyectos.length];
 const servicio = (await listaServicios()).find((s) => s.id === p.servicio);
 ---
-<Base title={`${p.titulo} · NANDO-GO`} description={p.descripcion} image={p.fotos[0]?.src}>
+<Base title={`${p.tituloSeo ?? p.titulo} · NANDO-GO`} description={p.descripcion} image={p.fotos[0]?.src} lang="es">
   <article class="proyecto">
     <header class="ficha">
       <h1>{p.titulo}</h1>
@@ -21,16 +22,18 @@ const servicio = (await listaServicios()).find((s) => s.id === p.servicio);
       <span>{p.año}</span>
     </header>
 
-    <Carrusel fotos={p.fotos} alt={p.titulo} primeraEager />
+    <Carrusel fotos={p.fotos} alt={p.titulo} alts={p.alts} primeraEager />
 
     <div class="proyecto-cuerpo">
       <div class="proyecto-texto">
-        {p.en.map((t) => <p>{t}</p>)}
+        <div lang="en">
+          {p.en.map((t) => <p>{t}</p>)}
+        </div>
         <div lang="es">
           {p.es.map((t) => <p>{t}</p>)}
         </div>
       </div>
-      <dl class="proyecto-datos">
+      <dl class="proyecto-datos" lang="en">
         {p.datos.map(([k, v]) => (
           <div><dt>{k}:</dt> <dd>{v}</dd></div>
         ))}
@@ -50,7 +53,7 @@ const servicio = (await listaServicios()).find((s) => s.id === p.servicio);
       ></iframe>
     )}
 
-    <nav class="siguiente" aria-label="More projects">
+    <nav class="siguiente" aria-label="More projects" lang="en">
       <a href={`/${siguiente.slug}/`}>Next project: {siguiente.titulo} →</a>
     </nav>
   </article>
