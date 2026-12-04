@@ -1,0 +1,230 @@
+---
+titulo: 'Nueva Ley del Suelo de Madrid (ley LIDER): qué cambia si vas a reformar, construir o cambiar el uso'
+tituloCorto: 'Nueva Ley del Suelo de Madrid'
+tituloSeo: 'Nueva Ley del Suelo de Madrid: qué cambia'
+descripcion: 'La ley LIDER sustituye a la Ley del Suelo de 2001. Qué cambia en licencias, declaración responsable, planeamiento y suelo, y cuándo entra en vigor.'
+fecha: 2026-12-04T12:00:00Z
+categoria: 'Normativa'
+lang: es
+---
+
+## Madrid cambia las reglas del urbanismo
+
+El 19 de noviembre de 2026, la Asamblea de Madrid aprobó la ley LIDER, la nueva ley del suelo de la Comunidad de Madrid. Sustituye a la Ley 9/2001 del Suelo, que llevaba 25 años en vigor, y a la Ley 9/1995 de política territorial ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+
+Es la norma que decide cómo se hacen los planes urbanísticos, qué se puede construir en cada suelo y qué permiso necesita cada obra. Por eso interesa a quien quiere construir una casa o comprar un solar, a quien piensa convertir un local en vivienda y, aunque menos, a quien solo quiere reformar su piso.
+
+Hay mucho ruido alrededor de esta ley. Se ha dicho que acabará con los planes generales, que permitirá urbanizar casi cualquier terreno o que eliminará las licencias. Ninguna de esas frases es exacta. En esta guía te contamos, con fuentes, qué se sabe del texto aprobado, cuándo entra en vigor, qué cambia según tu caso y qué queda todavía por saber.
+
+Una aclaración antes de empezar. A 4 de diciembre de 2026, la ley está aprobada, pero todavía no la hemos visto publicada en el Boletín Oficial de la Comunidad de Madrid (BOCM), que es lo que le dará número y fecha. Cuando se publique, actualizaremos este artículo.
+
+![Gente caminando por una calle del centro de Madrid entre edificios altos](https://images.unsplash.com/photo-1713988653932-ef9909a7962a?w=1400&q=80&auto=format&fit=crop)
+
+<p class="pie-foto">Foto: <a href="https://unsplash.com/photos/a-crowd-of-people-walking-down-a-street-next-to-tall-buildings-waUKwHZ2qQY">Dmitrii E</a> / Unsplash</p>
+
+## Qué es la ley LIDER, en dos minutos
+
+LIDER son las siglas de Ley de Impulso y Desarrollo Equilibrado de la Región ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)). Reúne en un solo texto la ordenación del territorio y el urbanismo, que hasta ahora estaban repartidos entre las dos leyes que deroga ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+
+El Gobierno regional la presentó con tres objetivos: tramitar los planes urbanísticos en mucho menos tiempo, dar más autonomía a los ayuntamientos y facilitar que se construya más vivienda ([Demócrata](https://www.democrata.es/politica/fren-responde-que-cambia-con-ley-lider-madrid-como-afectara-plazos-urbanisticos/), [Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)).
+
+Salió adelante con los votos del PP y de Vox, y con el voto en contra de Más Madrid y del PSOE ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)). Vox la apoyó después de incorporar media docena de enmiendas, aunque dejó claro que «no es nuestra ley» ([En Papel](https://enpapel.es/tendencias/la-asamblea-de-madrid-aprueba-la-ley-del-suelo-lider-con-los-votos-de-pp-y-vox-y-las-criticas-de-la-oposicion-y-los-colectivos-vecinales/)).
+
+En resumen, la ley toca cinco grandes bloques:
+
+- **El planeamiento**: el Plan General de toda la vida se sustituye por un Plan Estratégico Municipal y planes ejecutivos.
+- **Los ayuntamientos**: los de más de 15.000 habitantes aprobarán sus propios planes.
+- **El suelo**: pasa de cinco clases a tres y desaparece el suelo urbanizable.
+- **Las obras**: la declaración responsable queda como régimen general, con nuevas figuras como las licencias por fases.
+- **La ciudad existente**: un régimen nuevo de regeneración urbana para barrios degradados y una forma más ágil de proteger edificios.
+
+## Cuándo entra en vigor la nueva Ley del Suelo de Madrid
+
+El anteproyecto salió a audiencia pública en marzo de 2026 ([Comunidad de Madrid](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf)). El Gobierno regional aprobó el proyecto de ley el 22 de julio ([Última Hora](https://www.ultimahora.es/noticias/comunidades/2026/07/22/2675209/comunidad-aprueba-proyecto-nueva-ley-del-suelo-para-reducir-tramites-facilitar-construccion-vivienda.html)), y la Asamblea empezó a debatirlo el 1 de octubre con una enmienda a la totalidad de Más Madrid, que no prosperó ([El Salto](https://www.elsaltodiario.com/comunidad-madrid/plena-acampada-vivienda-madrid-protesta-una-ley-del-suelo-la-burbuja-inmobiliaria)).
+
+![Calendario de la ley LIDER: anteproyecto en marzo, proyecto en julio, debate en octubre, aprobación el 19 de noviembre, Boletín de la Asamblea el 26 de noviembre, publicación pendiente en el BOCM y entrada en vigor un mes después](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-calendario.svg)
+
+<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a> y de la prensa citada en las fuentes.</p>
+
+El Pleno la aprobó el 19 de noviembre y el texto aprobado se publicó en el Boletín Oficial de la Asamblea de Madrid n.º 184, del 26 de noviembre. Ese boletín es el de la Asamblea, no el BOCM. Según Garrigues, el número y la fecha de la ley «se fijarán con su publicación en el Boletín Oficial de la Comunidad de Madrid», y la ley entrará en vigor al mes de esa publicación ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+
+¿Qué significa eso en la práctica?
+
+- **Hoy sigue aplicándose la Ley del Suelo de 2001.** Las licencias y declaraciones responsables que presentes ahora se tramitan con la ley actual.
+- **Habrá al menos un mes de margen** entre la publicación en el BOCM y la entrada en vigor.
+- **La ley se aplica de forma directa** desde ese día, sin esperar a que cada ayuntamiento adapte su planeamiento. El planeamiento ya aprobado sigue vigente, y los planes que estén en tramitación podrán seguir con la ley anterior o pasarse a la nueva ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+
+Este último punto es importante: que la ley entre en vigor no cambia de un día para otro lo que se puede hacer en tu parcela o en tu local. Eso lo sigue diciendo el plan urbanístico de tu municipio, que solo cambiará cuando el ayuntamiento lo revise.
+
+## Las claves de la ley, una a una
+
+![Comparación entre la Ley del Suelo de 2001 y la ley LIDER en plan general, planes de desarrollo, clases de suelo, quién aprueba el plan y obras](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-cambios.svg)
+
+<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html">La Crónica del Henares</a>, <a href="https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html">Law&amp;Trends</a> y <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a>.</p>
+
+### Adiós al PGOU: llega el Plan Estratégico Municipal
+
+El cambio más visible es el del planeamiento. El Plan General de Ordenación Urbana, el famoso PGOU, se sustituye por dos piezas: un **Plan Estratégico Municipal**, que fija el modelo de ciudad a largo plazo, y unos **planes ejecutivos**, que concretan cada actuación ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)).
+
+La razón es el tiempo. Según la Comunidad, tramitar un plan general cuesta hoy una media de 12 años, y con la nueva ley el plan estratégico debería quedar entre 4 y 6. El planeamiento de desarrollo pasaría de 7 años a 4, o a uno si se hace mediante ordenanza. Conviene leer estas cifras con cautela: son plazos máximos previstos por la Comunidad, no resultados medidos ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)).
+
+Para acortar plazos, la ley también fija un máximo de tres meses para los informes sectoriales de la Comunidad y permite tramitar varias fases a la vez ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)).
+
+El cambio no empieza de cero: al menos 42 ayuntamientos, entre ellos el de Madrid, ya preparaban su plan estratégico al amparo de una ley anterior de 2024 ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)).
+
+### Más autonomía para los ayuntamientos
+
+Hasta ahora, la aprobación definitiva de los planes generales correspondía a la Comunidad. Con la ley LIDER, los municipios de más de 15.000 habitantes podrán aprobar directamente todos sus instrumentos de planeamiento, y la Comunidad se queda con el control de legalidad. Los municipios pequeños recibirán asistencia técnica y económica ([Demócrata](https://www.democrata.es/politica/fren-responde-que-cambia-con-ley-lider-madrid-como-afectara-plazos-urbanisticos/), [La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)).
+
+Para quien vive o invierte en Madrid capital o en las grandes ciudades del área metropolitana, esto significa que el interlocutor principal del urbanismo será, todavía más, el ayuntamiento.
+
+### Tres clases de suelo en lugar de cinco
+
+La ley simplifica la clasificación del suelo. La ley de 2001 distinguía cinco categorías: urbano consolidado y no consolidado, urbanizable sectorizado y no sectorizado, y no urbanizable de protección. Con la ley LIDER quedan tres: **suelo urbanizado, suelo rural protegido y suelo rural no protegido** ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)).
+
+Desaparece la figura del suelo urbanizable. El suelo rural no protegido podrá transformarse sin una reclasificación previa, pero la ley «no otorga un derecho a urbanizar automático» ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)). Tener un terreno rural no protegido no significa poder construir en él.
+
+Hay un detalle del régimen transitorio que conviene subrayar. Los suelos urbanos no consolidados y los urbanizables sectorizados que ya tengan aprobada su ordenación pormenorizada podrán desarrollarse si se inicia su gestión o su urbanización en los cinco años siguientes a la entrada en vigor. Si no, pasarán a ser suelo rural no protegido ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)). Si tienes o vas a comprar suelo de este tipo, ese plazo es la primera cosa que tienes que mirar.
+
+### Licencias y declaración responsable: lo que cambia en las obras
+
+Este es el bloque que más interesa a quien va a hacer obra. Según el análisis de Garrigues sobre el texto aprobado ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)):
+
+- **La declaración responsable es el régimen general** de intervención urbanística. La licencia queda para los casos que la propia ley prevé.
+- **Licencias por fases**: una obra podrá autorizarse por partes.
+- **Licencia esencial**: permite empezar algunas obras de nueva planta, de sustitución o de reestructuración total antes de tener la licencia del resto de la actuación.
+- **Entidades colaboradoras urbanísticas**: si el interesado lo pide, una entidad privada acreditada por ENAC podrá intervenir en el control de licencias y declaraciones responsables. Sus certificados tendrán efectos equiparables a los de los servicios técnicos municipales.
+
+Para quien reforma, el punto de partida no es nuevo. Madrid ya pasó en 2020 a un modelo en el que la mayoría de las obras se hacen con declaración responsable, y el preámbulo del anteproyecto decía expresamente que se mantenía la estructura de licencias, órdenes de ejecución y declaraciones responsables, y el esquema de la Ley 11/2022, reforzando el control municipal previo y posterior. Ese mismo texto añadía una licencia para las divisiones horizontales que creen más viviendas o locales que los que resultan de la licencia de obras ([anteproyecto, Comunidad de Madrid](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf)). Ten en cuenta que esto viene del anteproyecto y que el texto final pudo cambiar en la Asamblea.
+
+Lo que todavía no conocemos en detalle es la lista exacta de obras que quedan sujetas a licencia, ni los plazos de resolución. Lo comprobaremos en el texto publicado.
+
+### Regeneración urbana y protección de edificios
+
+La ley crea un régimen de regeneración urbana para rehabilitar edificios y mejorar las calles de barrios degradados, y añade que «para proteger un edificio ya no hará falta modificar todo el plan» ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)). Regula también la reforma interior de esos barrios, ajusta el derecho de realojo de los vecinos y revisa las cesiones de suelo para que las operaciones sean viables económicamente ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)).
+
+### Cambios de uso: más flexibilidad, con la letra pequeña pendiente
+
+Varios medios coinciden en que la ley flexibiliza los cambios de uso para construir vivienda ([elDiario.es](https://www.eldiario.es/madrid/asamblea-madrid-aprueba-ley-suelo-ayuso-criticas-oposicion-asociaciones-favorecera-especulacion_1_13676646.html)) y en que facilita transformar edificios o suelo industrial infrautilizado en viviendas ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)). Ninguna de las fuentes que hemos consultado explica todavía el mecanismo concreto.
+
+Así que, por ahora, prudencia. Si estás pensando en convertir un local u oficina en vivienda, las condiciones de tu local las sigue marcando el planeamiento de tu municipio, que la ley mantiene vigente. En la ciudad de Madrid, eso significa el Plan General y los planes especiales que lo desarrollan. Lo explicamos con detalle en nuestra guía sobre el [cambio de uso de local a vivienda en Madrid](/blog/cambio-uso-local-vivienda-madrid/).
+
+## Qué significa para ti, según lo que quieras hacer
+
+Una ley del suelo se nota de forma muy distinta según el proyecto. Estos son los cinco casos que más vemos en el estudio.
+
+![Fachada de un local a pie de calle en Madrid con las puertas abiertas y una carpintería de vidrio nueva](../../assets/proyectos/oficina-en-amparo/02.jpg)
+
+<p class="pie-foto">Oficina en Amparo, Madrid: reforma de un local a pie de calle. Foto: Guillermo Guisasola. Proyecto de Nando-Go.</p>
+
+### Si vas a reformar tu piso
+
+Para la mayoría de las reformas de pisos, el cambio será pequeño. La declaración responsable ya es hoy el trámite habitual para cambiar la distribución o renovar instalaciones, y los acabados no necesitan ningún trámite. La ley LIDER mantiene la declaración responsable como régimen general, así que el esquema que explicamos en nuestro artículo sobre la [licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/) sigue sirviendo.
+
+Lo que de verdad decide el trámite de tu reforma sigue siendo lo mismo que antes: si el edificio está protegido, si tocas la estructura, si cambias la fachada o el uso. Cuando la ley entre en vigor revisaremos la lista de obras sujetas a licencia, por si alguna cambia de camino.
+
+![Piso en obras con paredes en reforma y materiales en el suelo](https://images.pexels.com/photos/9908376/pexels-photo-9908376.jpeg?auto=compress&cs=tinysrgb&w=1400)
+
+<p class="pie-foto">Foto: <a href="https://www.pexels.com/photo/renovation-of-an-apartmetn-flat-9908376/">Pietro Greco</a> / Pexels</p>
+
+### Si vas a construir una casa o sustituir un edificio
+
+Aquí está una de las novedades con más recorrido. Las licencias por fases y la licencia esencial permitirán empezar parte de una obra de nueva planta, de sustitución o de reestructuración total sin esperar a la licencia completa. En una obra nueva, donde meses de espera se traducen en costes financieros y en precios de construcción que suben, eso puede acortar el calendario.
+
+Hay que ver cómo lo aplica cada ayuntamiento y qué documentación pide para esa primera fase. También conviene valorar si interesa pedir a una entidad colaboradora acreditada que revise el expediente, una opción que la ley deja en manos del interesado.
+
+### Si quieres convertir un local u oficina en vivienda
+
+La ley apunta a facilitarlo, pero hasta que conozcamos el detalle y los ayuntamientos lo apliquen, el análisis de cada local sigue siendo el de siempre: qué permite el planeamiento en esa calle, si el local cumple las condiciones de vivienda exterior, de luz y de ventilación, y qué dice la comunidad de propietarios. No compres un local pensando que la ley LIDER lo convertirá automáticamente en vivienda.
+
+### Si vas a comprar un piso o un solar
+
+Si compras un piso para reformarlo, la ley no cambia lo que conviene revisar antes de firmar: la situación urbanística del edificio, su protección y su estado técnico. Lo contamos en la guía para [revisar un piso antes de comprarlo en Madrid](/blog/revisar-piso-antes-de-comprar-madrid/).
+
+Si compras suelo, la ley sí cambia mucho. Comprueba en qué clase de suelo quedará el terreno, si su desarrollo ya está iniciado y si le afecta el plazo de cinco años para iniciar la gestión. Un terreno que hoy se vende como urbanizable podría acabar como rural no protegido si nadie mueve su desarrollo a tiempo.
+
+### Si tu piso está en un edificio protegido
+
+La posibilidad de proteger un edificio sin modificar todo el plan puede hacer que se cataloguen edificios con más rapidez que hasta ahora. Si vives o vas a comprar en una finca antigua, consulta su nivel de protección antes de diseñar la reforma. En nuestro artículo sobre cómo [reformar un piso en una finca clásica de Madrid](/blog/reformar-piso-antiguo-finca-clasica-madrid/) explicamos cómo leer esa protección y qué partes del edificio suele afectar.
+
+## Lo que todavía no sabemos
+
+Una ley aprobada pero no publicada deja preguntas abiertas. Estas son las que vigilamos:
+
+- **El número de la ley y la fecha del BOCM**, que fijan el día de entrada en vigor.
+- **La lista de obras sujetas a licencia** y el contenido mínimo de la declaración responsable en el texto final.
+- **Los plazos de resolución** de las licencias y qué ocurre si el ayuntamiento no contesta.
+- **Cómo se regulan los cambios de uso** y qué margen tendrán los ayuntamientos.
+- **Cómo lo aplicará el Ayuntamiento de Madrid**, que tendrá que adaptar sus ordenanzas y sus procedimientos.
+- **Si habrá recursos ante el Tribunal Constitucional.** Law&Trends apunta que la mayor participación de agentes privados y urbanizadores podría dar lugar a recursos de inconstitucionalidad ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)).
+
+## Las críticas a la ley
+
+No es una ley de consenso. La Federación Regional de Asociaciones Vecinales de Madrid (FRAVM), junto a otros colectivos, sostiene que la ley «va a favorecer la especulación y desproteger el patrimonio», que reduce el control público y la participación ciudadana y que no garantiza vivienda asequible ([elDiario.es](https://www.eldiario.es/madrid/asamblea-madrid-aprueba-ley-suelo-ayuso-criticas-oposicion-asociaciones-favorecera-especulacion_1_13676646.html)). Más Madrid y el PSOE votaron en contra.
+
+En el otro lado, el Gobierno regional la presenta como la modernización del urbanismo madrileño, y la Asociación Española de Abogados Urbanistas y varios colegios profesionales la valoran positivamente ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)).
+
+Para quien tiene un proyecto entre manos, lo práctico es separar el debate político de lo que dice el texto: qué plazos se acortan, qué trámites cambian y qué sigue igual.
+
+## Cómo lo hacemos en Nando-Go
+
+En Nando-Go, el estudio de arquitectura e interiorismo de Fernando González Piris, seguimos de cerca los cambios normativos porque condicionan el calendario y el presupuesto de cada obra. Antes de diseñar nada, comprobamos qué norma se aplica a tu proyecto, qué trámite le corresponde y qué protección tiene el edificio, y te lo explicamos en claro.
+
+Después viene lo que más nos gusta: proyectar espacios rompedores dentro de las reglas, sean las de la ley de 2001 o las de la ley LIDER. Y si aún estás buscando piso, local o solar, trabajamos con colaboradores inmobiliarios y podemos ver contigo su potencial antes de que hagas una oferta.
+
+## Preguntas frecuentes
+
+### ¿Qué es la ley LIDER?
+
+Es la nueva ley del suelo de la Comunidad de Madrid: la Ley de Impulso y Desarrollo Equilibrado de la Región. La Asamblea la aprobó el 19 de noviembre de 2026 y sustituye a la Ley 9/2001 del Suelo y a la Ley 9/1995 de política territorial.
+
+### ¿Cuándo entra en vigor la nueva Ley del Suelo de Madrid?
+
+Un mes después de publicarse en el Boletín Oficial de la Comunidad de Madrid. A 4 de diciembre de 2026 no hemos visto esa publicación, así que todavía se aplica la ley de 2001. Actualizaremos este artículo con la fecha exacta.
+
+### ¿Sigue haciendo falta licencia para reformar un piso?
+
+Para la mayoría de las reformas interiores, no: basta con una declaración responsable, como ya ocurre desde 2020, y la ley LIDER la mantiene como régimen general. Las obras que tocan estructura con proyecto, fachada, uso o edificios protegidos son las que suelen necesitar licencia.
+
+### ¿Qué pasa si presento ahora mi licencia o mi declaración responsable?
+
+Hasta que la ley entre en vigor, se tramita con la ley actual. Para los expedientes que sigan abiertos ese día habrá que ver las disposiciones transitorias del texto publicado. Lo que sí se sabe es que los planes urbanísticos en tramitación podrán elegir entre seguir con la ley anterior o pasarse a la nueva.
+
+### ¿Qué es la licencia esencial?
+
+Es una licencia que permite empezar algunas obras de nueva planta, de sustitución o de reestructuración total antes de tener la licencia del resto de la actuación. Su objetivo es que la obra no se pare mientras se termina de tramitar todo el expediente.
+
+### ¿La ley LIDER facilita convertir un local en vivienda?
+
+Las fuentes coinciden en que flexibiliza los cambios de uso, pero todavía no se conoce el mecanismo concreto. Mientras tanto, lo que se puede hacer en cada local lo sigue marcando el planeamiento municipal.
+
+### ¿Qué pasa con los terrenos urbanizables?
+
+La categoría de suelo urbanizable desaparece. Los suelos con ordenación pormenorizada aprobada tendrán cinco años desde la entrada en vigor para iniciar su gestión o urbanización; si no, pasarán a suelo rural no protegido.
+
+### ¿Afecta la ley a Madrid capital?
+
+Sí. Se aplica en toda la Comunidad de Madrid. El Ayuntamiento de Madrid, como municipio de más de 15.000 habitantes, aprobará su propio planeamiento, y ya estaba preparando su Plan Estratégico Municipal.
+
+## ¿Tienes un proyecto en marcha? Revisemos cómo te afecta la nueva ley
+
+Una ley nueva siempre genera dudas, y lo peor es tomar decisiones con información a medias. Cuéntanos qué quieres hacer, ya sea reformar, construir o cambiar el uso de un local, y te ayudamos a entender qué norma se aplica y a convertir esas reglas en un proyecto que no esperabas.
+
+Si estás pensando en construir, aquí tienes cómo planteamos la [obra nueva de vivienda en Madrid](/servicios/obra-nueva-vivienda-madrid/), y si tu idea es transformar un local, nuestro servicio de [cambio de uso de local a vivienda](/servicios/cambio-uso-local-vivienda/).
+
+<p class="entrada-cta"><a href="/#contact">Pregunta a Nando-Go por tu proyecto</a></p>
+
+### Fuentes
+
+- [Madrid aprueba la ley LIDER, que reforma el urbanismo madrileño](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno), Garrigues, 2 de diciembre de 2026
+- [Ley LIDER: la Asamblea de Madrid aprueba la nueva Ley del Suelo](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html), La Crónica del Henares, 19 de noviembre de 2026
+- [Madrid aprueba la nueva Ley del Suelo que cambia el urbanismo en la Comunidad](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html), Law&Trends (Asociación Española de Abogados Urbanistas), actualizado el 27 de noviembre de 2026
+- [La Asamblea de Madrid aprueba la Ley del Suelo entre las críticas de la oposición y las asociaciones](https://www.eldiario.es/madrid/asamblea-madrid-aprueba-ley-suelo-ayuso-criticas-oposicion-asociaciones-favorecera-especulacion_1_13676646.html), elDiario.es, 19 de noviembre de 2026
+- [La Asamblea de Madrid aprueba la Ley del Suelo LIDER con los votos de PP y Vox](https://enpapel.es/tendencias/la-asamblea-de-madrid-aprueba-la-ley-del-suelo-lider-con-los-votos-de-pp-y-vox-y-las-criticas-de-la-oposicion-y-los-colectivos-vecinales/), En Papel, 20 de noviembre de 2026
+- [La Asamblea da luz verde a la ley LIDER para impulsar vivienda y reforzar la autonomía municipal](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/), Demócrata, 19 de noviembre de 2026
+- [Qué cambia con la ley LIDER en Madrid y cómo afectará a los plazos urbanísticos](https://www.democrata.es/politica/fren-responde-que-cambia-con-ley-lider-madrid-como-afectara-plazos-urbanisticos/), Demócrata, 7 de agosto de 2026
+- [La Comunidad aprueba el proyecto de la nueva Ley del Suelo para reducir trámites](https://www.ultimahora.es/noticias/comunidades/2026/07/22/2675209/comunidad-aprueba-proyecto-nueva-ley-del-suelo-para-reducir-tramites-facilitar-construccion-vivienda.html), Última Hora, 22 de julio de 2026
+- [Protesta contra la Ley del Suelo durante su debate en la Asamblea](https://www.elsaltodiario.com/comunidad-madrid/plena-acampada-vivienda-madrid-protesta-una-ley-del-suelo-la-burbuja-inmobiliaria), El Salto, 1 de octubre de 2026
+- [Anteproyecto de ley LIDER sometido a audiencia pública](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf), Comunidad de Madrid, 6 de marzo de 2026
+
+Este artículo es informativo y resume una ley que, a 4 de diciembre de 2026, está aprobada pero pendiente de publicarse en el BOCM. Lo actualizaremos con el número de ley y la fecha de entrada en vigor. No sustituye la lectura del texto oficial ni el criterio de un técnico, que debe comprobar cada caso en su municipio y en su edificio.
