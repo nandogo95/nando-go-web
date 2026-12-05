@@ -167,6 +167,8 @@ Si conoces cómo funciona en Madrid, ten en cuenta que en Castilla-La Mancha cam
 - **Los plazos para actuar contra lo hecho sin licencia.** Cinco años en Castilla-La Mancha y cuatro en Madrid.
 - **Las normas de cada municipio.** El Plan Reside, por ejemplo, solo afecta a la ciudad de Madrid.
 
+Lo contamos con detalle en [misma calle, dos leyes: Valdemoro y Seseña](/blog/valdemoro-sesena-misma-calle-dos-leyes/).
+
 ![Salón con sofá verde y pared de ladrillo visto en una vivienda de aire industrial](https://images.unsplash.com/photo-1759264244827-1dde5bee00a5?w=1400&q=80&auto=format&fit=crop)
 
 <p class="pie-foto">Foto: <a href="https://unsplash.com/photos/modern-living-room-with-green-sofa-and-brick-wall-ojLOdyLG_as">ubeyonroad</a> / Unsplash</p>
