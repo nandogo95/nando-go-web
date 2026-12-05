@@ -5,13 +5,6 @@ tituloSeo: 'Buying and renovating in Madrid: Swedish guide'
 descripcion: 'Guide for Swedish buyers of a home in Madrid: why the arras bind you, taxes in Spain and Sweden, areas near the Scandinavian School, buying and renovating.'
 fecha: 2026-12-05T23:45:00Z
 categoria: 'Renovations'
-portada: ../../assets/blog/buying-renovating-home-madrid-swedish/cover.jpg
-portadaAlt: "The Gamla Stan waterfront in Stockholm at night, in blue monochrome"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/17277208/pexels-photo-17277208.jpeg?auto=compress&cs=tinysrgb&w=1600"
-    autor: "Morten H. Hansen"
-    enlace: "https://www.pexels.com/photo/waterfront-of-stockholm-old-town-on-gamla-stan-island-at-night-17277208/"
-    lugar: "Stockholm"
 lang: en
 ---
 
