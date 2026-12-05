@@ -391,6 +391,15 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
   font-size: 12px;
 }
 .entrada-cta a:hover { background: var(--texto); color: #fff !important; }
+/* Recuadro de contacto de las guías para compradores extranjeros: idiomas del estudio */
+.entrada-texto .contacto-guia { border: 1px solid var(--texto); border-top: 6px solid var(--azul); padding: 26px 26px 4px; margin: 2.4em 0; }
+.entrada-texto .contacto-guia-titulo { font-size: 20px; font-weight: 700; line-height: 1.25; margin: 0 0 .7em; }
+.entrada-texto .contacto-guia-idiomas { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 1.1em; }
+.entrada-texto .contacto-guia-idiomas span { border: 1px solid var(--azul); color: var(--azul); padding: 4px 12px; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.entrada-texto .contacto-guia-datos { list-style: none; padding: 0; margin: 0 0 1.1em; }
+.entrada-texto .contacto-guia-datos li { margin-bottom: .3em; }
+.entrada-texto .contacto-guia .entrada-cta { margin: 0 0 1.4em; }
+.entrada-texto .contacto-guia-corto { padding: 18px 22px 2px; border-top: 1px solid var(--texto); border-left: 6px solid var(--azul); }
 /* Recuadro «Escríbenos» al final de cada entrada del blog (src/components/Escribenos.astro) */
 .escribenos { margin: 56px 0 0; padding: clamp(20px, 4vw, 36px); border: 1px solid var(--texto); scroll-margin-top: 150px; }
 .escribenos h2 { font-size: 22px; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .5em; }
