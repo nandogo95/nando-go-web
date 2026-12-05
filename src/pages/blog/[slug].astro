@@ -30,7 +30,8 @@ const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base
     <div class="entrada-texto">
       <Content />
     </div>
-    <Escribenos titulo={d.titulo} lang={d.lang} />
+    {/* El recuadro «Escríbenos» va dentro del texto, antes de las Fuentes (src/data/escribenos.js); esto añade el envío. */}
+    <Escribenos />
     <p class="siguiente"><a href="/blog/">← Blog</a></p>
   </article>
 </Base>
