@@ -64,6 +64,6 @@ Y dentro de Toledo, cada pueblo tiene su planeamiento. Seseña, por ejemplo, pub
 3. **Trámite.** Preparamos la licencia o la declaración responsable que corresponda y respondemos a los requerimientos del ayuntamiento.
 4. **Primera ocupación.** Preparamos la documentación para que puedas usar la vivienda legalmente.
 
-Atendemos también en inglés. Si estás pensando en comprar en la zona, revisamos la casa antes de que firmes las arras, como explicamos en [revisar una vivienda antes de comprar](/blog/revisar-piso-antes-de-comprar-madrid/).
+Atendemos en español, inglés, italiano y turco. Si estás pensando en comprar en la zona, revisamos la casa antes de que firmes las arras, como explicamos en [revisar una vivienda antes de comprar](/blog/revisar-piso-antes-de-comprar-madrid/).
 
 <p lang="en">Architect for legalisations, changes of use and new-build homes in Seseña, Illescas and the north of Toledo province, right across the border with Madrid, under Castilla-La Mancha planning law.</p>
