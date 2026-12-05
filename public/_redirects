@@ -18,3 +18,7 @@
 
 # Errata en la dirección del pabellón de Chivas (diciembre de 2026)
 /chivas-scraworld-barcelona-pavilion/ /chivas-scrapworld-barcelona-pavilion/ 301
+
+# La página de Seseña pasó de /zonas/ al blog (05/12/2026)
+/zonas/arquitecto-sesena-norte-toledo/ /blog/arquitecto-sesena-norte-toledo/ 301
+/zonas/arquitecto-sesena-norte-toledo /blog/arquitecto-sesena-norte-toledo/ 301
