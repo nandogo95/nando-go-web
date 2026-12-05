@@ -47,7 +47,7 @@ Seseña (30.165 habitantes) e Illescas (32.159) son los dos municipios más gran
 
 Una ampliación, un porche cerrado, una buhardilla o una piscina hechos sin licencia se pueden legalizar si cumplen el planeamiento actual. En Castilla-La Mancha, el ayuntamiento puede actuar contra una obra sin licencia durante **cinco años** desde que se terminó, y durante **ocho** si es una construcción nueva en suelo rústico. En suelo rústico de especial protección, en dominio público o en bienes catalogados no hay plazo ([artículo 182 del texto refundido de la LOTAU](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/)).
 
-Si el ayuntamiento detecta la obra, la suspende y da **dos meses** para presentar el proyecto de legalización. Lo explicamos paso a paso en la guía para [legalizar una obra en Seseña y Castilla-La Mancha](/blog/legalizar-vivienda-sesena-castilla-la-mancha/).
+Si el ayuntamiento detecta la obra, la suspende y da **dos meses** para presentar el proyecto de legalización. Lo explicamos paso a paso en la guía para [legalizar una obra en Seseña y Castilla-La Mancha](/blog/legalizar-vivienda-sesena-castilla-la-mancha/). Así trabajamos en nuestro servicio de [legalización de obras sin licencia](/servicios/legalizacion-obras-sin-licencia/).
 
 ### Cambios de uso
 
@@ -91,6 +91,8 @@ Hemos escrito una serie de guías sobre la normativa de Castilla-La Mancha aplic
 - [Ley 7/2026 de Castilla-La Mancha: vivienda protegida en suelo terciario](/blog/ley-7-2026-vivienda-protegida-castilla-la-mancha/): qué parcelas pueden acogerse y qué tienen que decidir los ayuntamientos antes de marzo de 2027.
 - [Construir una casa en Seseña o Illescas](/blog/construir-casa-sesena-illescas/): solar, proyecto, licencia, plazos e impuestos.
 - [Convertir un local o una nave en vivienda en Castilla-La Mancha](/blog/convertir-local-nave-vivienda-castilla-la-mancha/): qué se puede y cómo se tramita.
+- [Misma calle, dos leyes: Valdemoro y Seseña](/blog/valdemoro-sesena-misma-calle-dos-leyes/): qué cambia en una obra a cada lado de la frontera.
+- [Obras con declaración responsable en Castilla-La Mancha](/blog/declaracion-responsable-obras-castilla-la-mancha/): qué obras no necesitan licencia y cómo se presentan.
 
 ## Cómo trabajamos
 

@@ -503,8 +503,8 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 /* SERVICES (portada y /servicios/): rótulo pequeño en inglés y nombre en español,
    con el mismo aire que CONTACT */
 .servicios { margin: clamp(80px, 12vw, 180px) 0 0; }
-/* En la portada: una columna por servicio (cinco), solo con el nombre; en
-   pantallas estrechas, uno debajo de otro */
+/* En la portada: una columna por servicio (seis), solo con el nombre; en
+   pantallas medianas, tres por fila; en estrechas, uno debajo de otro */
 .servicios-columnas {
   --sep-servicios: clamp(16px, 2.6vw, 40px);
   list-style: none;
@@ -512,8 +512,11 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
   padding: 0;
   width: min(100%, 1200px);
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: var(--sep-servicios);
+}
+@media (max-width: 1100px) {
+  .servicios-columnas { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
 }
 @media (max-width: 900px) {
   .servicios-columnas { grid-template-columns: minmax(0, 1fr); row-gap: 28px; }

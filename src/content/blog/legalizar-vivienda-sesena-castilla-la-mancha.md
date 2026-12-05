@@ -134,7 +134,7 @@ Pasar de garaje a estancia cambia el uso de esa parte de la casa. Hay que compro
 
 ### Casetas, pérgolas y vallas
 
-Las casas prefabricadas y casetas, y los vallados de parcela, también necesitan licencia en Castilla-La Mancha ([artículo 165.1](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/)). Seseña tiene además una [ordenanza de vallado de solares](https://ayto-sesena.org/documentos/ordenanzas/vallado_solares.pdf).
+Las casas prefabricadas y casetas, y los vallados de parcela, también necesitan licencia en Castilla-La Mancha ([artículo 165.1](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/)). En Seseña, el [impreso de declaración responsable](https://ayto-sesena.org/documentos/descargas/Solicitud%20de%20Declaraci%C3%B3n%20Responsable%20Obras.pdf) admite los cerramientos y vallados sencillos en suelo urbano consolidado, y el ayuntamiento tiene además una [ordenanza de vallado de solares](https://ayto-sesena.org/documentos/ordenanzas/vallado_solares.pdf).
 
 ### Placas solares
 
@@ -241,7 +241,7 @@ No. Están en la Comunidad de Madrid y se rigen por su ley del suelo. Si tu casa
 
 ### ¿Puedo poner las placas solares y legalizarlas después?
 
-Puedes regularizarlas presentando la declaración responsable, pero lo correcto es presentarla antes de instalarlas. Hacerlo así no cuesta más y te permite aprovechar desde el principio la bonificación del ICIO en Seseña.
+Puedes regularizarlas presentando la declaración responsable, pero lo correcto es presentarla antes de instalarlas: la ordenanza de Seseña no concede la bonificación del ICIO a las obras hechas sin declaración responsable. Te lo contamos en [obras con declaración responsable en Castilla-La Mancha](/blog/declaracion-responsable-obras-castilla-la-mancha/).
 
 ## ¿Tienes una obra sin licencia? Revisemos si se puede legalizar
 
