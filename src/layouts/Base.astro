@@ -37,7 +37,8 @@ const og = new URL(image ?? logo.src, Astro.site);
       description: 'Estudio de arquitectura e interiorismo en Madrid: obra nueva, reformas integrales, cambios de uso de local a vivienda, oficinas y locales, y arquitectura efímera.',
       url: 'https://nando-go.com',
       image: new URL(logo.src, Astro.site).href,
-      areaServed: { '@type': 'City', name: 'Madrid' },
+      areaServed: ['Madrid', 'Seseña', 'Illescas', 'Esquivias', 'Yeles', 'Borox', 'Ugena', 'Carranque', 'Casarrubios del Monte']
+        .map((name) => ({ '@type': 'City', name })),
       founder: { '@type': 'Person', name: estudio.nombre, jobTitle: 'Arquitecto' },
       telephone: estudio.telefono,
       email: estudio.email,
