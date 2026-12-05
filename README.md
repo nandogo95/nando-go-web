@@ -17,12 +17,12 @@ La web se abre en http://localhost:4321.
 |---|---|
 | Proyectos: textos, datos, orden de la portada, título y descripción para Google, texto de cada foto | `src/data/proyectos.js` |
 | Fotos de cada proyecto (01.jpg, 02.jpg… en orden) | `src/assets/proyectos/<proyecto>/` |
-| Datos de contacto, Instagram, LinkedIn | `src/data/proyectos.js` (abajo, `estudio`) |
+| Datos de contacto, Instagram, LinkedIn | `src/data/estudio.js` |
 | Texto de presentación (antes en /contact/, que ahora redirige a la portada) | `src/components/Manifiesto.astro` |
 | Página de cada proyecto | `src/pages/[slug].astro` |
 | Colores, tipografía y maquetación | `src/styles/global.css` |
 | Entradas del blog (nando-go.com/blog/) | `src/content/blog/*.md` (instrucciones en `src/content.config.ts`) |
-| Recuadro «Escríbenos» al final de cada entrada (llega por correo a `estudio.email` mediante FormSubmit) | `src/components/Escribenos.astro` |
+| Recuadro «Escríbenos» de cada entrada, antes de las Fuentes (llega por correo a `estudio.email` mediante FormSubmit): textos y campos | `src/data/escribenos.js` |
 | Servicios (nando-go.com/servicios/ y sección SERVICES de la portada) | `src/content/servicios/*.md` (instrucciones en `src/content.config.ts`) |
 | Logo | `src/assets/logo.png` |
 | Redirecciones de direcciones antiguas | `public/_redirects` |

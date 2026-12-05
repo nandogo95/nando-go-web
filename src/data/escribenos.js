@@ -1,0 +1,81 @@
+// Recuadro «Escríbenos» de las entradas del blog: el lector escribe su mensaje y
+// llega por correo a `estudio.email` (src/data/estudio.js).
+//
+// Dónde sale: justo antes del título «Fuentes» (o «Sources» en inglés) de cada
+// entrada. Lo coloca src/plugins/escribenos-antes-de-fuentes.mjs al convertir el
+// .md en página; si una entrada no tiene «Fuentes», sale al final del texto.
+// El envío sin salir de la página está en src/components/Escribenos.astro.
+//
+// El envío lo hace FormSubmit (https://formsubmit.co), gratis y sin cuenta ni clave.
+// La primera vez que alguien escribe, FormSubmit manda a ese correo un aviso con el
+// botón «Activate Form»: hay que pulsarlo una vez y desde entonces llegan todos.
+// Si cambia el correo de `estudio.email`, hay que volver a activarlo.
+// Si el envío falla, el recuadro muestra el correo para escribir directamente.
+import { estudio } from './estudio.js';
+
+export const textosEscribenos = {
+  es: {
+    titulo: 'Escríbenos',
+    intro: '¿Tienes una duda sobre este artículo o quieres contarnos tu proyecto? Escríbenos aquí y te contestaremos por correo.',
+    nombre: 'Nombre',
+    email: 'Correo electrónico',
+    telefono: 'Teléfono (opcional)',
+    mensaje: 'Mensaje',
+    acepto: 'Acepto que NANDO-GO use estos datos para responderme.',
+    legal: `Tus datos solo se usan para contestar a tu mensaje. Responsable: ${estudio.nombre} (NANDO-GO). El mensaje llega a nuestro correo a través del servicio FormSubmit. Para que lo borremos o ejercer tus demás derechos, escribe a `,
+    enviar: 'Enviar mensaje',
+    enviando: 'Enviando…',
+    gracias: 'Mensaje enviado. Gracias: te contestaremos pronto por correo.',
+    error: 'No se ha podido enviar el mensaje. Escríbenos directamente a ',
+    asunto: 'Mensaje desde el blog',
+  },
+  en: {
+    titulo: 'Write to us',
+    intro: 'Have a question about this article or a project in mind? Write to us here and we will reply by email.',
+    nombre: 'Name',
+    email: 'Email',
+    telefono: 'Phone (optional)',
+    mensaje: 'Message',
+    acepto: 'I agree that NANDO-GO may use these details to reply to me.',
+    legal: `Your details are only used to reply to your message. Data controller: ${estudio.nombre} (NANDO-GO). Your message reaches our inbox through the FormSubmit service. To have it deleted or to exercise your other rights, write to `,
+    enviar: 'Send message',
+    enviando: 'Sending…',
+    gracias: 'Message sent. Thank you: we will reply by email soon.',
+    error: 'The message could not be sent. Please write to us directly at ',
+    asunto: 'Message from the blog',
+  },
+};
+
+const escapar = (texto) =>
+  String(texto)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+
+// HTML del recuadro. `titulo` va en el asunto del correo; `pagina`, la dirección
+// de la entrada, en el cuerpo (el envío con JavaScript pone la de la página abierta).
+export function htmlEscribenos({ titulo = '', lang = 'es', pagina = '' }) {
+  const t = textosEscribenos[lang] ?? textosEscribenos.es;
+  const e = escapar;
+  const correo = e(estudio.email);
+  return `<section id="escribenos" class="escribenos" aria-labelledby="titulo-escribenos" lang="${e(lang)}">
+<h2 id="titulo-escribenos">${e(t.titulo)}</h2>
+<p class="escribenos-intro">${e(t.intro)}</p>
+<form class="escribenos-form" action="https://formsubmit.co/${correo}" method="POST" data-ajax="https://formsubmit.co/ajax/${correo}" data-enviando="${e(t.enviando)}" data-error="${e(t.error)}" data-email="${correo}">
+<input type="hidden" name="_subject" value="${e(`${t.asunto}: ${titulo}`)}">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="Artículo" value="${e(pagina)}">
+<input type="text" name="_honey" class="escribenos-trampa" autocomplete="off">
+<label><span>${e(t.nombre)}</span><input type="text" name="Nombre" required autocomplete="name" maxlength="120"></label>
+<label><span>${e(t.email)}</span><input type="email" name="email" required autocomplete="email" maxlength="200"></label>
+<label><span>${e(t.telefono)}</span><input type="tel" name="Teléfono" autocomplete="tel" maxlength="40"></label>
+<label class="escribenos-mensaje"><span>${e(t.mensaje)}</span><textarea name="Mensaje" rows="7" required maxlength="5000"></textarea></label>
+<label class="escribenos-acepto"><input type="checkbox" name="Privacidad" value="Aceptada" required><span>${e(t.acepto)}</span></label>
+<p class="escribenos-legal">${e(t.legal)}<a href="mailto:${correo}">${correo}</a>.</p>
+<button type="submit">${e(t.enviar)}</button>
+<p class="escribenos-estado" role="status" aria-live="polite"></p>
+</form>
+<p class="escribenos-gracias" tabindex="-1" hidden>${e(t.gracias)}</p>
+</section>`;
+}
