@@ -363,6 +363,14 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .entrada-meta { display: flex; justify-content: center; gap: 1.5em; margin: 0 0 18px; font-size: 13px; color: var(--suave); }
 .entrada h1 { font-size: clamp(26px, 3.4vw, 42px); line-height: 1.12; text-transform: uppercase; }
 .entrada-portada { width: 100%; margin-bottom: 40px; }
+/* Portadas con fotos de stock en monocromo azul (PortadaAzul.astro y FiltroAzul.astro) */
+.filtro-azul { position: absolute; width: 0; height: 0; overflow: hidden; }
+.portada-azul { margin: 0; }
+.portada-azul-fotos { display: flex; gap: 3px; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; }
+.portada-azul-fotos img { flex: 1 1 0; min-width: 0; width: 100%; height: 100%; object-fit: cover; background: var(--azul); filter: url(#monocromo-azul); }
+.portada-azul .portada-credito { margin: 8px 0 0; font-size: 13px; line-height: 1.45; color: var(--suave); text-align: right; }
+.portada-azul .portada-credito a { color: var(--suave); }
+.blog-portada-azul { width: 100%; min-height: 0; align-self: center; }
 .entrada-texto { font-size: 16px; line-height: 1.65; }
 .entrada-texto h2 { font-size: 22px; line-height: 1.25; margin: 2.2em 0 .8em; }
 .entrada-texto h3 { font-size: 17px; font-weight: 700; margin: 1.8em 0 .6em; }

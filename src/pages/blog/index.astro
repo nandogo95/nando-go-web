@@ -1,8 +1,11 @@
 ---
 // Blog: rejilla de entradas, la más reciente primero. Cada celda lleva la fecha
 // arriba, la foto de portada (o el título en grande si no hay) y la categoría debajo.
+// Si la entrada tiene `portadaFotos`, la portada son esas fotos en monocromo azul.
 import { Image } from 'astro:assets';
 import Base from '../../layouts/Base.astro';
+import PortadaAzul from '../../components/PortadaAzul.astro';
+import FiltroAzul from '../../components/FiltroAzul.astro';
 import { entradasBlog, fechaCorta } from '../../data/blog.js';
 
 const entradas = await entradasBlog();
@@ -19,13 +22,16 @@ const entradas = await entradasBlog();
         <li>
           <a class="blog-celda" href={`/blog/${e.id}/`}>
             <time datetime={e.data.fecha.toISOString().slice(0, 10)}>{fechaCorta(e.data.fecha)}</time>
-            {e.data.portada
+            {e.data.portadaFotos
+              ? <PortadaAzul clase="blog-portada-azul" fotos={e.data.portadaFotos} />
+              : e.data.portada
               ? <Image class="blog-portada" src={e.data.portada} alt="" widths={[300, 600]} sizes="(max-width: 800px) 50vw, 25vw" />
               : <span class="blog-titular" lang={e.data.lang}>{e.data.tituloCorto ?? e.data.titulo}</span>}
-            <span class="blog-pie" lang={e.data.lang}>{e.data.portada ? (e.data.tituloCorto ?? e.data.titulo) : e.data.categoria}</span>
+            <span class="blog-pie" lang={e.data.lang}>{(e.data.portada || e.data.portadaFotos) ? (e.data.tituloCorto ?? e.data.titulo) : e.data.categoria}</span>
           </a>
         </li>
       ))}
     </ul>
+    <FiltroAzul />
   </section>
 </Base>

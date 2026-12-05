@@ -6,7 +6,12 @@ descripcion: 'Guide for Dutch buyers of a home in Madrid: areas by lifestyle and
 fecha: 2026-12-05T21:00:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-dutch/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a Dutch buyer'
+portadaAlt: "Canal houses in Amsterdam, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/4237160/pexels-photo-4237160.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "Adrien Olichon"
+    enlace: "https://www.pexels.com/photo/old-amsterdam-city-houses-on-canal-4237160/"
+    lugar: "Amsterdam"
 lang: en
 ---
 

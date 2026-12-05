@@ -1,0 +1,23 @@
+---
+// Portada de una entrada con fotos de stock (Pexels o Unsplash, enlazadas) en
+// monocromo azul. El color lo pone el filtro SVG de FiltroAzul.astro, que tiene
+// que estar una vez en la página. Con varias fotos, salen en franjas, una al lado
+// de otra. Con `credito`, debajo va el nombre de cada fotógrafo con su enlace.
+const { fotos, alt = '', clase = '', credito = false, lang = 'es', carga = 'lazy' } = Astro.props;
+const etiqueta = lang === 'en'
+  ? (fotos.length > 1 ? 'Cover photos' : 'Cover photo')
+  : (fotos.length > 1 ? 'Fotos de portada' : 'Foto de portada');
+const fuente = [...new Set(fotos.map((f) => f.fuente))].join(' y ');
+---
+<figure class={`portada-azul ${clase}`}>
+  <span class="portada-azul-fotos" role={alt ? 'img' : undefined} aria-label={alt || undefined}>
+    {fotos.map((f) => <img src={f.src} alt="" loading={carga} decoding="async" />)}
+  </span>
+  {credito && (
+    <figcaption class="portada-credito">
+      {etiqueta}: {fotos.map((f, i) => (
+        <>{i > 0 && ', '}<a href={f.enlace}>{f.autor}</a> ({f.lugar})</>
+      ))} / {fuente}
+    </figcaption>
+  )}
+</figure>
