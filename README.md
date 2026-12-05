@@ -22,6 +22,7 @@ La web se abre en http://localhost:4321.
 | Página de cada proyecto | `src/pages/[slug].astro` |
 | Colores, tipografía y maquetación | `src/styles/global.css` |
 | Entradas del blog (nando-go.com/blog/) | `src/content/blog/*.md` (instrucciones en `src/content.config.ts`) |
+| Recuadro «Escríbenos» al final de cada entrada (llega por correo a `estudio.email` mediante FormSubmit) | `src/components/Escribenos.astro` |
 | Servicios (nando-go.com/servicios/ y sección SERVICES de la portada) | `src/content/servicios/*.md` (instrucciones en `src/content.config.ts`) |
 | Logo | `src/assets/logo.png` |
 | Redirecciones de direcciones antiguas | `public/_redirects` |
