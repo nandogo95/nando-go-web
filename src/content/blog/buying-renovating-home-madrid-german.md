@@ -5,13 +5,6 @@ tituloSeo: 'Buying and renovating in Madrid: German guide'
 descripcion: 'Guide for German buyers of a home in Madrid: areas near the Deutsche Schule, EU residence, taxes in Spain and Germany, the buying process and renovation.'
 fecha: 2026-12-05T19:00:00Z
 categoria: 'Renovations'
-portada: ../../assets/blog/buying-renovating-home-madrid-german/cover.jpg
-portadaAlt: "The Brandenburg Gate in Berlin, in blue monochrome"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/18576930/pexels-photo-18576930.jpeg?auto=compress&cs=tinysrgb&w=1600"
-    autor: "Nino Keller"
-    enlace: "https://www.pexels.com/photo/brandenburg-gate-in-berlin-germany-18576930/"
-    lugar: "Berlin"
 lang: en
 ---
 

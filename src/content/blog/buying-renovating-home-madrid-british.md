@@ -5,13 +5,6 @@ tituloSeo: 'Buying and renovating in Madrid: a UK guide'
 descripcion: 'A guide for UK buyers of a home in Madrid: neighbourhoods by lifestyle, post-Brexit rules, taxes, the 90/180 rule and how to renovate, step by step.'
 fecha: 2026-12-05T16:00:00Z
 categoria: 'Renovations'
-portada: ../../assets/blog/buying-renovating-home-madrid-british/cover.jpg
-portadaAlt: "Tower Bridge in London at sunset, in blue monochrome"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/51363/london-tower-bridge-bridge-monument-51363.jpeg?auto=compress&cs=tinysrgb&w=1600"
-    autor: "Pixabay"
-    enlace: "https://www.pexels.com/photo/tower-bridge-london-51363/"
-    lugar: "London"
 lang: en
 ---
 

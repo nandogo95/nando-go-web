@@ -5,25 +5,6 @@ tituloSeo: 'Comprar piso en Madrid para hijos que estudian'
 descripcion: 'Para familias de México, Colombia, Venezuela o Argentina: comprar un piso en Madrid para tus hijos, impuestos, barrios y por qué compensa reformarlo.'
 fecha: 2026-12-05T23:58:00Z
 categoria: 'Reformas'
-portada: ../../assets/blog/comprar-reformar-piso-madrid-hijos-estudiar/cover.jpg
-portadaAlt: "Ciudad de México, Bogotá, Caracas y Buenos Aires, en cuatro fotos en monocromo azul"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/30276059/pexels-photo-30276059.png?auto=compress&cs=tinysrgb&w=900"
-    autor: "Asafath"
-    enlace: "https://www.pexels.com/photo/palace-of-fine-arts-in-mexico-city-30276059/"
-    lugar: "Ciudad de México"
-  - src: "https://images.pexels.com/photos/29907650/pexels-photo-29907650.jpeg?auto=compress&cs=tinysrgb&w=900"
-    autor: "Fer Izaguirre"
-    enlace: "https://www.pexels.com/photo/vibrant-street-scene-in-downtown-bogota-colombia-29907650/"
-    lugar: "Bogotá"
-  - src: "https://images.pexels.com/photos/29518260/pexels-photo-29518260.jpeg?auto=compress&cs=tinysrgb&w=900"
-    autor: "Andy Art and design"
-    enlace: "https://www.pexels.com/photo/stunning-caracas-skyline-at-sunset-29518260/"
-    lugar: "Caracas"
-  - src: "https://images.pexels.com/photos/15942554/pexels-photo-15942554.jpeg?auto=compress&cs=tinysrgb&w=900"
-    autor: "Mario Amé"
-    enlace: "https://www.pexels.com/photo/obelisk-in-buenos-aires-15942554/"
-    lugar: "Buenos Aires"
 lang: es
 ---
 

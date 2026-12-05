@@ -5,13 +5,6 @@ tituloSeo: 'Buying and renovating in Madrid: Swiss guide'
 descripcion: 'Guide for Swiss buyers of a home in Madrid: residence, the 24% non-resident tax, using your pension fund, areas near the Swiss School and renovating.'
 fecha: 2026-12-05T23:00:00Z
 categoria: 'Renovations'
-portada: ../../assets/blog/buying-renovating-home-madrid-swiss/cover.jpg
-portadaAlt: "The Chapel Bridge and Water Tower in Lucerne, in blue monochrome"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/7929056/pexels-photo-7929056.jpeg?auto=compress&cs=tinysrgb&w=1600"
-    autor: "ILOVESwitzerland"
-    enlace: "https://www.pexels.com/photo/the-chapel-bridge-in-switzerland-7929056/"
-    lugar: "Lucerne"
 lang: en
 ---
 

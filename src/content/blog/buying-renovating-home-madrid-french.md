@@ -5,13 +5,6 @@ tituloSeo: 'Buying and renovating in Madrid: French guide'
 descripcion: 'A guide for French buyers of a home in Madrid: neighbourhoods near the Lycée Français, EU residence, taxes in Spain and France, the process and renovation.'
 fecha: 2026-12-05T18:00:00Z
 categoria: 'Renovations'
-portada: ../../assets/blog/buying-renovating-home-madrid-french/cover.jpg
-portadaAlt: "The Eiffel Tower seen from a park in Paris, in blue monochrome"
-portadaFotos:
-  - src: "https://images.pexels.com/photos/618752/pexels-photo-618752.jpeg?auto=compress&cs=tinysrgb&w=1600"
-    autor: "Amine ATTOUT"
-    enlace: "https://www.pexels.com/photo/eiffel-tower-paris-france-618752/"
-    lugar: "Paris"
 lang: en
 ---
 
