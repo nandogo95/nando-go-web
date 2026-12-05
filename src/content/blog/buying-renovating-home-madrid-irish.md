@@ -6,7 +6,12 @@ descripcion: 'Irish buyers in Madrid: sale agreed versus arras, taxes in Spain a
 fecha: 2026-12-05T23:50:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-irish/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as an Irish buyer'
+portadaAlt: "The Ha'penny Bridge over the River Liffey in Dublin, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/5459745/pexels-photo-5459745.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "JustPhotof Photo & Video"
+    enlace: "https://www.pexels.com/photo/beautiful-ha-penny-bridge-in-dublin-city-5459745/"
+    lugar: "Dublin"
 lang: en
 ---
 

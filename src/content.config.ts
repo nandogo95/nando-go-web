@@ -28,6 +28,15 @@ const blog = defineCollection({
     categoria: z.string().default('Blog'),
     portada: image().optional(),
     portadaAlt: z.string().optional(),
+    // Fotos de stock como portada, en monocromo azul (sustituyen a `portada` en la
+    // web; `portada` sigue siendo la imagen para redes). Con varias, salen en franjas.
+    portadaFotos: z.array(z.object({
+      src: z.string().url(),        // dirección de la imagen en Pexels o Unsplash
+      autor: z.string(),            // fotógrafo, para el crédito
+      enlace: z.string().url(),     // página de la foto
+      lugar: z.string(),            // qué ciudad o país sale
+      fuente: z.string().default('Pexels'),
+    })).optional(),
     lang: z.enum(['es', 'en']).default('es'),
     borrador: z.boolean().default(false),
   }),
