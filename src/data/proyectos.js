@@ -194,16 +194,8 @@ const lista = [
 
 export const proyectos = lista.map((p) => ({ ...p, fotos: fotosDe(p.carpeta) }));
 
-export const estudio = {
-  nombre: 'Fernando González Piris',
-  cargo: 'Architect',
-  telefono: '+34 630 183 956',
-  email: 'fernando@nando-go.com',
-  direccion: 'Calle del Amparo 95, 28012 Madrid, Spain',
-  instagram: 'https://www.instagram.com/nando.go/',
-  // Pon aquí la dirección de tu perfil de LinkedIn y aparecerá en el pie.
-  linkedin: '',
-};
+// Datos del estudio (contacto, redes): están en src/data/estudio.js.
+export { estudio } from './estudio.js';
 
 // Equipo (sección TEAM de la portada). Para poner una foto: guárdala en
 // src/assets/equipo/ (cuadrada, mínimo 800 px) y escribe su nombre en `foto`,

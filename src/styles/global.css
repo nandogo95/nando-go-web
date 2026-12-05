@@ -400,10 +400,11 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .entrada-texto .contacto-guia-datos li { margin-bottom: .3em; }
 .entrada-texto .contacto-guia .entrada-cta { margin: 0 0 1.4em; }
 .entrada-texto .contacto-guia-corto { padding: 18px 22px 2px; border-top: 1px solid var(--texto); border-left: 6px solid var(--azul); }
-/* Recuadro «Escríbenos» al final de cada entrada del blog (src/components/Escribenos.astro) */
-.escribenos { margin: 56px 0 0; padding: clamp(20px, 4vw, 36px); border: 1px solid var(--texto); scroll-margin-top: 150px; }
+/* Recuadro «Escríbenos» de las entradas del blog, antes de las Fuentes (src/data/escribenos.js).
+   Va dentro de .entrada-texto: los selectores llevan .escribenos delante para ganar a sus estilos. */
+.escribenos { margin: 2.4em 0 2.8em; padding: clamp(20px, 4vw, 36px); border: 1px solid var(--texto); scroll-margin-top: 150px; }
 .escribenos h2 { font-size: 22px; line-height: 1.25; text-transform: uppercase; letter-spacing: .04em; margin: 0 0 .5em; }
-.escribenos-intro { margin: 0 0 1.4em; font-size: 16px; line-height: 1.55; }
+.escribenos .escribenos-intro { margin: 0 0 1.4em; font-size: 16px; line-height: 1.55; }
 .escribenos-form { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px 16px; }
 .escribenos-form label { display: grid; gap: 6px; align-content: start; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; }
 .escribenos-mensaje, .escribenos-acepto, .escribenos-legal, .escribenos-form button, .escribenos-estado { grid-column: 1 / -1; }
@@ -422,7 +423,7 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .escribenos-form textarea { min-height: 180px; resize: vertical; line-height: 1.5; }
 .escribenos-form .escribenos-acepto { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; text-transform: none; letter-spacing: normal; }
 .escribenos-form .escribenos-acepto input { width: auto; margin: 3px 0 0; accent-color: var(--texto); }
-.escribenos-legal { margin: -6px 0 0; font-size: 12px; line-height: 1.5; color: var(--suave); }
+.escribenos .escribenos-legal { margin: -6px 0 0; font-size: 12px; line-height: 1.5; color: var(--suave); }
 .escribenos-legal a, .escribenos-estado a { color: var(--azul); }
 .escribenos-form button {
   justify-self: start;
@@ -438,9 +439,9 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 }
 .escribenos-form button:hover { background: #fff; color: var(--texto); }
 .escribenos-form button:disabled { opacity: .5; cursor: wait; }
-.escribenos-estado { margin: 0; font-size: 14px; }
+.escribenos .escribenos-estado { margin: 0; font-size: 14px; }
 .escribenos-estado:empty { display: none; }
-.escribenos-gracias { margin: 0; font-size: 16px; }
+.escribenos .escribenos-gracias { margin: 0; font-size: 16px; }
 .escribenos-trampa, .escribenos [hidden] { display: none; }
 @media (max-width: 700px) {
   .escribenos-form { grid-template-columns: 1fr; }
