@@ -3,6 +3,7 @@
 import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Escribenos from '../../components/Escribenos.astro';
 import { entradasBlog, fechaCorta } from '../../data/blog.js';
 
 export async function getStaticPaths() {
@@ -29,6 +30,7 @@ const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base
     <div class="entrada-texto">
       <Content />
     </div>
+    <Escribenos titulo={d.titulo} lang={d.lang} />
     <p class="siguiente"><a href="/blog/">← Blog</a></p>
   </article>
 </Base>

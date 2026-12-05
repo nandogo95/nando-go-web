@@ -1,0 +1,152 @@
+---
+// Recuadro «Escríbenos» al final de cada entrada del blog: el lector escribe su
+// mensaje y llega por correo a `estudio.email` (src/data/proyectos.js).
+//
+// El envío lo hace FormSubmit (https://formsubmit.co), gratis y sin cuenta ni clave.
+// La primera vez que alguien escribe, FormSubmit manda a ese correo un aviso con el
+// botón «Activate Form»: hay que pulsarlo una vez y desde entonces llegan todos.
+// Si cambia el correo de `estudio.email`, hay que volver a activarlo.
+// Si el envío falla, el recuadro muestra el correo para escribir directamente.
+import { estudio } from '../data/proyectos.js';
+
+const { titulo, lang = 'es' } = Astro.props;
+const pagina = new URL(Astro.url.pathname, Astro.site).href;
+
+const textos = {
+  es: {
+    titulo: 'Escríbenos',
+    intro: '¿Tienes una duda sobre este artículo o quieres contarnos tu proyecto? Escríbenos aquí y te contestaremos por correo.',
+    nombre: 'Nombre',
+    email: 'Correo electrónico',
+    telefono: 'Teléfono (opcional)',
+    mensaje: 'Mensaje',
+    acepto: 'Acepto que NANDO-GO use estos datos para responderme.',
+    legal: `Tus datos solo se usan para contestar a tu mensaje. Responsable: ${estudio.nombre} (NANDO-GO). El mensaje llega a nuestro correo a través del servicio FormSubmit. Para que lo borremos o ejercer tus demás derechos, escribe a `,
+    enviar: 'Enviar mensaje',
+    enviando: 'Enviando…',
+    gracias: 'Mensaje enviado. Gracias: te contestaremos pronto por correo.',
+    error: 'No se ha podido enviar el mensaje. Escríbenos directamente a ',
+    asunto: 'Mensaje desde el blog',
+  },
+  en: {
+    titulo: 'Write to us',
+    intro: 'Have a question about this article or a project in mind? Write to us here and we will reply by email.',
+    nombre: 'Name',
+    email: 'Email',
+    telefono: 'Phone (optional)',
+    mensaje: 'Message',
+    acepto: 'I agree that NANDO-GO may use these details to reply to me.',
+    legal: `Your details are only used to reply to your message. Data controller: ${estudio.nombre} (NANDO-GO). Your message reaches our inbox through the FormSubmit service. To have it deleted or to exercise your other rights, write to `,
+    enviar: 'Send message',
+    enviando: 'Sending…',
+    gracias: 'Message sent. Thank you: we will reply by email soon.',
+    error: 'The message could not be sent. Please write to us directly at ',
+    asunto: 'Message from the blog',
+  },
+};
+const t = textos[lang] ?? textos.es;
+---
+<section id="escribenos" class="escribenos" aria-labelledby="titulo-escribenos" lang={lang}>
+  <h2 id="titulo-escribenos">{t.titulo}</h2>
+  <p class="escribenos-intro">{t.intro}</p>
+  <form
+    class="escribenos-form"
+    action={`https://formsubmit.co/${estudio.email}`}
+    method="POST"
+    data-ajax={`https://formsubmit.co/ajax/${estudio.email}`}
+    data-enviando={t.enviando}
+    data-error={t.error}
+    data-email={estudio.email}
+  >
+    <input type="hidden" name="_subject" value={`${t.asunto}: ${titulo}`} />
+    <input type="hidden" name="_template" value="table" />
+    <input type="hidden" name="Artículo" value={pagina} />
+    {/* Campo trampa para robots: las personas no lo ven y lo dejan vacío. */}
+    <input type="text" name="_honey" class="escribenos-trampa" autocomplete="off" />
+    <label>
+      <span>{t.nombre}</span>
+      <input type="text" name="Nombre" required autocomplete="name" maxlength="120" />
+    </label>
+    <label>
+      <span>{t.email}</span>
+      <input type="email" name="email" required autocomplete="email" maxlength="200" />
+    </label>
+    <label>
+      <span>{t.telefono}</span>
+      <input type="tel" name="Teléfono" autocomplete="tel" maxlength="40" />
+    </label>
+    <label class="escribenos-mensaje">
+      <span>{t.mensaje}</span>
+      <textarea name="Mensaje" rows="7" required maxlength="5000"></textarea>
+    </label>
+    <label class="escribenos-acepto">
+      <input type="checkbox" name="Privacidad" value="Aceptada" required />
+      <span>{t.acepto}</span>
+    </label>
+    <p class="escribenos-legal">{t.legal}<a href={`mailto:${estudio.email}`}>{estudio.email}</a>.</p>
+    <button type="submit">{t.enviar}</button>
+    <p class="escribenos-estado" role="status" aria-live="polite"></p>
+  </form>
+  <p class="escribenos-gracias" tabindex="-1" hidden>{t.gracias}</p>
+</section>
+
+<script>
+  // Envía el formulario sin salir de la página. Sin JavaScript, el formulario
+  // también funciona: va a la página de FormSubmit y vuelve.
+  const abierta = Date.now();
+
+  for (const form of document.querySelectorAll<HTMLFormElement>('.escribenos-form')) {
+    const estado = form.querySelector<HTMLElement>('.escribenos-estado')!;
+    const boton = form.querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    const gracias = form.parentElement!.querySelector<HTMLElement>('.escribenos-gracias')!;
+
+    const enviado = () => {
+      form.hidden = true;
+      gracias.hidden = false;
+      gracias.focus();
+    };
+
+    const fallo = () => {
+      const { error = '', email = '' } = form.dataset;
+      const enlace = document.createElement('a');
+      enlace.href = `mailto:${email}`;
+      enlace.textContent = email;
+      estado.replaceChildren(error, enlace, '.');
+      boton.disabled = false;
+    };
+
+    form.addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const datos = Object.fromEntries(new FormData(form)) as Record<string, string>;
+
+      // Robots: rellenan el campo trampa o envían a los pocos segundos de abrir la página.
+      if (datos._honey || Date.now() - abierta < 3000) {
+        enviado();
+        return;
+      }
+      delete datos._honey;
+
+      boton.disabled = true;
+      estado.textContent = form.dataset.enviando ?? '';
+      try {
+        const respuesta = await fetch(form.dataset.ajax!, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+          body: JSON.stringify({ ...datos, _replyto: datos.email }),
+          // Todas las entradas cuentan como un único formulario de nando-go.com.
+          referrerPolicy: 'origin',
+        });
+        const json = await respuesta.json().catch(() => ({}));
+        if (respuesta.ok && String(json.success) === 'true') {
+          enviado();
+        } else {
+          console.warn('FormSubmit:', json.message ?? respuesta.status);
+          fallo();
+        }
+      } catch (e) {
+        console.warn('FormSubmit:', e);
+        fallo();
+      }
+    });
+  }
+</script>
