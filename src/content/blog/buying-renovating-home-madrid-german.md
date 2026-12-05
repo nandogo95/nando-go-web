@@ -6,7 +6,12 @@ descripcion: 'Guide for German buyers of a home in Madrid: areas near the Deutsc
 fecha: 2026-12-05T19:00:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-german/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a German buyer'
+portadaAlt: "The Brandenburg Gate in Berlin, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/18576930/pexels-photo-18576930.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "Nino Keller"
+    enlace: "https://www.pexels.com/photo/brandenburg-gate-in-berlin-germany-18576930/"
+    lugar: "Berlin"
 lang: en
 ---
 

@@ -6,7 +6,12 @@ descripcion: 'Guide for Belgian buyers of a home in Madrid: French and Dutch-lan
 fecha: 2026-12-05T23:30:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-belgian/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a Belgian buyer'
+portadaAlt: "A canal lined with historic buildings in Bruges, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/28770645/pexels-photo-28770645.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "J MAD"
+    enlace: "https://www.pexels.com/photo/picturesque-canal-scene-in-bruges-belgium-28770645/"
+    lugar: "Bruges"
 lang: en
 ---
 

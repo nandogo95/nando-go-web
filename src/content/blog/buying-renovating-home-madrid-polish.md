@@ -6,7 +6,12 @@ descripcion: 'Polish buyers in Madrid: arras versus zadatek, taxes in Spain and 
 fecha: 2026-12-05T23:55:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-polish/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a Polish buyer'
+portadaAlt: "The Barbican in Warsaw's Old Town, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/31495915/pexels-photo-31495915.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "Mariusz Zając"
+    enlace: "https://www.pexels.com/photo/warsaw-barbakan-with-historical-architecture-31495915/"
+    lugar: "Warsaw"
 lang: en
 ---
 

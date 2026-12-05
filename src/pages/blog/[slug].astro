@@ -4,6 +4,8 @@ import { Image } from 'astro:assets';
 import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import Escribenos from '../../components/Escribenos.astro';
+import PortadaAzul from '../../components/PortadaAzul.astro';
+import FiltroAzul from '../../components/FiltroAzul.astro';
 import { entradasBlog, fechaCorta } from '../../data/blog.js';
 
 export async function getStaticPaths() {
@@ -26,11 +28,14 @@ const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base
       </p>
       <h1>{d.titulo}</h1>
     </header>
-    {d.portada && <Image class="entrada-portada" src={d.portada} alt={d.portadaAlt ?? ''} widths={[800, 1400]} sizes="(max-width: 800px) 100vw, 900px" loading="eager" />}
+    {d.portadaFotos
+      ? <PortadaAzul clase="entrada-portada" fotos={d.portadaFotos} alt={d.portadaAlt ?? ''} credito lang={d.lang} carga="eager" />
+      : d.portada && <Image class="entrada-portada" src={d.portada} alt={d.portadaAlt ?? ''} widths={[800, 1400]} sizes="(max-width: 800px) 100vw, 900px" loading="eager" />}
     <div class="entrada-texto">
       <Content />
     </div>
     <Escribenos titulo={d.titulo} lang={d.lang} />
     <p class="siguiente"><a href="/blog/">← Blog</a></p>
+    {d.portadaFotos && <FiltroAzul />}
   </article>
 </Base>

@@ -6,7 +6,12 @@ descripcion: 'Guide for Swiss buyers of a home in Madrid: residence, the 24% non
 fecha: 2026-12-05T23:00:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-swiss/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a Swiss buyer'
+portadaAlt: "The Chapel Bridge and Water Tower in Lucerne, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/7929056/pexels-photo-7929056.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "ILOVESwitzerland"
+    enlace: "https://www.pexels.com/photo/the-chapel-bridge-in-switzerland-7929056/"
+    lugar: "Lucerne"
 lang: en
 ---
 

@@ -6,7 +6,12 @@ descripcion: 'Guide for Swedish buyers of a home in Madrid: why the arras bind y
 fecha: 2026-12-05T23:45:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-swedish/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as a Swedish buyer'
+portadaAlt: "The Gamla Stan waterfront in Stockholm at night, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/17277208/pexels-photo-17277208.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "Morten H. Hansen"
+    enlace: "https://www.pexels.com/photo/waterfront-of-stockholm-old-town-on-gamla-stan-island-at-night-17277208/"
+    lugar: "Stockholm"
 lang: en
 ---
 

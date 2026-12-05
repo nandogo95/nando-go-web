@@ -1,0 +1,15 @@
+---
+// Filtro SVG que pasa una foto a monocromo azul: primero la deja en grises y
+// luego lleva las sombras a azul marino, los tonos medios al azul del logo
+// (#0040ff) y las luces a un azul muy claro. Lo usa PortadaAzul.astro.
+---
+<svg class="filtro-azul" width="0" height="0" aria-hidden="true" focusable="false">
+  <filter id="monocromo-azul" color-interpolation-filters="sRGB">
+    <feColorMatrix type="saturate" values="0" />
+    <feComponentTransfer>
+      <feFuncR type="table" tableValues="0 0 0.86" />
+      <feFuncG type="table" tableValues="0.02 0.25 0.9" />
+      <feFuncB type="table" tableValues="0.2 1 1" />
+    </feComponentTransfer>
+  </filter>
+</svg>

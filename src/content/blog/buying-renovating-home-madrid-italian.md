@@ -6,7 +6,12 @@ descripcion: 'A guide for Italian buyers of a home in Madrid: neighbourhoods by 
 fecha: 2026-12-05T17:00:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-italian/cover.jpg
-portadaAlt: 'Cover of the Nando-Go guide to buying and renovating a home in Madrid as an Italian buyer'
+portadaAlt: "The Colosseum in Rome, in blue monochrome"
+portadaFotos:
+  - src: "https://images.pexels.com/photos/2064827/pexels-photo-2064827.jpeg?auto=compress&cs=tinysrgb&w=1600"
+    autor: "Davi Pimentel"
+    enlace: "https://www.pexels.com/photo/colosseum-rome-italy-2064827/"
+    lugar: "Rome"
 lang: en
 ---
 
