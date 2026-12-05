@@ -59,21 +59,4 @@ const servicios = defineCollection({
   }),
 });
 
-// Zonas (nando-go.com/zonas/<nombre>/): una página por zona donde trabajamos fuera
-// de Madrid capital, con su normativa. Mismos campos que un servicio, sin `orden`,
-// y no salen en la portada: se enlazan desde /servicios/ y desde los servicios.
-const zonas = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/zonas' }),
-  schema: z.object({
-    nombre: z.string(),
-    nombreEn: z.string(),
-    titulo: z.string(),
-    tituloSeo: z.string(),
-    descripcion: z.string(),
-    resumen: z.string(),
-    proyectos: z.array(z.string()).default([]),
-    cta: z.string().default('Cuéntanos tu proyecto'),
-  }),
-});
-
-export const collections = { blog, servicios, zonas };
+export const collections = { blog, servicios };

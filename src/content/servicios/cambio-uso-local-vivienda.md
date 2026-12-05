@@ -29,6 +29,6 @@ Convertir un local en vivienda puede ser una gran operación o un problema caro,
 
 Los locales de Madrid suelen ser estrechos y profundos, con luz solo por la fachada. En [Oficina en Amparo](/oficina-en-amparo/), un local de 36 m² en un edificio tradicional, resolvimos ese reto con una secuencia lineal de estancias, mobiliario a medida y un techo metálico que reparte la luz. Es una oficina y no una vivienda, pero el problema de fondo es el mismo.
 
-Todo el detalle normativo está en nuestra guía sobre el [cambio de uso de local a vivienda en Madrid](/blog/cambio-uso-local-vivienda-madrid/). Si el local está en el centro, lee también la de [pisos turísticos y Plan Reside](/blog/plan-reside-madrid-pisos-turisticos/). Si está en Seseña, Illescas u otro pueblo del norte de Toledo, la ley es la de Castilla-La Mancha: te lo contamos en nuestra página sobre [el norte de Toledo](/zonas/arquitecto-sesena-norte-toledo/).
+Todo el detalle normativo está en nuestra guía sobre el [cambio de uso de local a vivienda en Madrid](/blog/cambio-uso-local-vivienda-madrid/). Si el local está en el centro, lee también la de [pisos turísticos y Plan Reside](/blog/plan-reside-madrid-pisos-turisticos/). Si está en Seseña, Illescas u otro pueblo del norte de Toledo, la ley es la de Castilla-La Mancha: te lo contamos en nuestra página sobre [el norte de Toledo](/blog/arquitecto-sesena-norte-toledo/).
 
 <p lang="en">Change of use from commercial premises to housing in Madrid: feasibility study, design and permit application to turn a street-level unit into a home.</p>

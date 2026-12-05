@@ -247,7 +247,7 @@ Puedes regularizarlas presentando la declaración responsable, pero lo correcto 
 
 Cada casa es un caso: la clase de suelo, la ordenanza de la zona y lo que se construyó deciden si se puede legalizar y cómo. Cuéntanos qué tienes y en qué municipio, y te diremos con claridad si es legalizable, qué habría que adaptar y qué pasos seguir. Y si además quieres aprovechar para reformar o ampliar, lo planteamos todo en un solo proyecto, buscando espacios que no esperabas.
 
-Todo lo que hacemos en la zona está en nuestra página de [arquitecto en Seseña, Illescas y el norte de Toledo](/zonas/arquitecto-sesena-norte-toledo/), y si estás pensando en construir desde cero, en la de [obra nueva de vivienda](/servicios/obra-nueva-vivienda-madrid/).
+Todo lo que hacemos en la zona está en nuestra página de [arquitecto en Seseña, Illescas y el norte de Toledo](/blog/arquitecto-sesena-norte-toledo/), y si estás pensando en construir desde cero, en la de [obra nueva de vivienda](/servicios/obra-nueva-vivienda-madrid/).
 
 <p class="entrada-cta"><a href="/#contact">Pregunta a Nando-Go por tu caso</a></p>
 

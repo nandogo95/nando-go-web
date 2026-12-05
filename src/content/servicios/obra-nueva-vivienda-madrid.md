@@ -10,7 +10,7 @@ proyectos: ['house-in-bale']
 cta: 'Cuéntanos tu solar'
 ---
 
-Proyectar desde cero es la oportunidad de que una casa responda por completo a quien la va a vivir: a su forma de estar, a la luz del lugar y al presupuesto. Diseñamos viviendas unifamiliares y pequeños edificios de nueva planta en Madrid y su entorno, con la misma idea que guía el resto de nuestro trabajo: pocos elementos, bien pensados y bien construidos. También proyectamos casas al otro lado del límite con Castilla-La Mancha, en [Seseña, Illescas y el norte de Toledo](/zonas/arquitecto-sesena-norte-toledo/).
+Proyectar desde cero es la oportunidad de que una casa responda por completo a quien la va a vivir: a su forma de estar, a la luz del lugar y al presupuesto. Diseñamos viviendas unifamiliares y pequeños edificios de nueva planta en Madrid y su entorno, con la misma idea que guía el resto de nuestro trabajo: pocos elementos, bien pensados y bien construidos. También proyectamos casas al otro lado del límite con Castilla-La Mancha, en [Seseña, Illescas y el norte de Toledo](/blog/arquitecto-sesena-norte-toledo/).
 
 ## Cómo es el proceso
 
