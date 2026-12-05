@@ -2,7 +2,7 @@
 titulo: 'Buying and renovating a home in Madrid as an Italian buyer'
 tituloCorto: 'Madrid for Italian buyers'
 tituloSeo: 'Buying and renovating in Madrid: Italian guide'
-descripcion: 'A guide for Italian buyers of a home in Madrid: neighbourhoods by lifestyle, EU residence, Spanish and Italian taxes, the buying process and the renovation.'
+descripcion: 'A guide for Italian buyers of a home in Madrid: neighbourhoods by lifestyle, EU residence, Spanish and Italian taxes, the buying process and renovation.'
 fecha: 2026-12-05T17:00:00Z
 categoria: 'Renovations'
 portada: ../../assets/blog/buying-renovating-home-madrid-italian/cover.jpg
