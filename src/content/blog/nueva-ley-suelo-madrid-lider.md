@@ -12,13 +12,13 @@ lang: es
 
 ## Madrid cambia las reglas del urbanismo
 
-El 19 de noviembre de 2026, la Asamblea de Madrid aprobó la ley LIDER, la nueva ley del suelo de la Comunidad de Madrid. Sustituye a la Ley 9/2001 del Suelo, que llevaba 25 años en vigor, y a la Ley 9/1995 de política territorial ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+El 19 de noviembre de 2026, la Asamblea de Madrid aprobó la ley LIDER, la nueva ley del suelo de la Comunidad de Madrid, que el 4 de diciembre se publicó en el Boletín Oficial de la Comunidad de Madrid (BOCM) como Ley 10/2026, de 30 de noviembre ([BOCM](https://www.bocm.es/bocm-20261204-1)). Sustituye a la Ley 9/2001 del Suelo, que llevaba 25 años en vigor, y a la Ley 9/1995 de política territorial ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 Es la norma que decide cómo se hacen los planes urbanísticos, qué se puede construir en cada suelo y qué permiso necesita cada obra. Por eso interesa a quien quiere construir una casa o comprar un solar, a quien piensa convertir un local en vivienda y, aunque menos, a quien solo quiere reformar su piso.
 
 Hay mucho ruido alrededor de esta ley. Se ha dicho que acabará con los planes generales, que permitirá urbanizar casi cualquier terreno o que eliminará las licencias. Ninguna de esas frases es exacta. En esta guía te contamos, con fuentes, qué se sabe del texto aprobado, cuándo entra en vigor, qué cambia según tu caso y qué queda todavía por saber.
 
-Una aclaración antes de empezar. A 4 de diciembre de 2026, la ley está aprobada, pero todavía no la hemos visto publicada en el Boletín Oficial de la Comunidad de Madrid (BOCM), que es lo que le dará número y fecha. Cuando se publique, actualizaremos este artículo.
+La fecha clave es el 4 de enero de 2027, cuando la ley entra en vigor. Hasta entonces se sigue aplicando la Ley del Suelo de 2001.
 
 ![Vista de los tejados de Madrid al atardecer desde la Gran Vía, con el edificio Telefónica al fondo](https://images.unsplash.com/photo-1612694882907-80f21c0e2bb7?w=1400&q=80&auto=format&fit=crop)
 
@@ -26,7 +26,7 @@ Una aclaración antes de empezar. A 4 de diciembre de 2026, la ley está aprobad
 
 ## Qué es la ley LIDER, en dos minutos
 
-LIDER son las siglas de Ley de Impulso y Desarrollo Equilibrado de la Región ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)). Reúne en un solo texto la ordenación del territorio y el urbanismo, que hasta ahora estaban repartidos entre las dos leyes que deroga ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+LIDER son las siglas de Ley de Impulso y Desarrollo Equilibrado de la Región ([La Crónica del Henares](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html)). Reúne en un solo texto la ordenación del territorio y el urbanismo, que hasta ahora estaban repartidos entre las dos leyes que deroga ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 El Gobierno regional la presentó con tres objetivos: tramitar los planes urbanísticos en mucho menos tiempo, dar más autonomía a los ayuntamientos y facilitar que se construya más vivienda ([Demócrata](https://www.democrata.es/politica/fren-responde-que-cambia-con-ley-lider-madrid-como-afectara-plazos-urbanisticos/), [Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)).
 
@@ -44,29 +44,29 @@ En resumen, la ley toca cinco grandes bloques:
 
 El anteproyecto salió a audiencia pública en marzo de 2026 ([Comunidad de Madrid](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf)). El Gobierno regional aprobó el proyecto de ley el 22 de julio ([Última Hora](https://www.ultimahora.es/noticias/comunidades/2026/07/22/2675209/comunidad-aprueba-proyecto-nueva-ley-del-suelo-para-reducir-tramites-facilitar-construccion-vivienda.html)), y la Asamblea empezó a debatirlo el 1 de octubre con una enmienda a la totalidad de Más Madrid, que no prosperó ([El Salto](https://www.elsaltodiario.com/comunidad-madrid/plena-acampada-vivienda-madrid-protesta-una-ley-del-suelo-la-burbuja-inmobiliaria)).
 
-![Calendario de la ley LIDER: anteproyecto en marzo, proyecto en julio, debate en octubre, aprobación el 19 de noviembre, Boletín de la Asamblea el 26 de noviembre, publicación pendiente en el BOCM y entrada en vigor un mes después](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-calendario.svg)
+![Calendario de la ley LIDER: anteproyecto en marzo, proyecto en julio, debate en octubre, aprobación el 19 de noviembre, Boletín de la Asamblea el 26 de noviembre, publicación en el BOCM como Ley 10/2026 el 4 de diciembre y entrada en vigor el 4 de enero de 2027](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-calendario.svg)
 
-<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a> y de la prensa citada en las fuentes.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region">Garrigues</a> y de la prensa citada en las fuentes.</p>
 
-El Pleno la aprobó el 19 de noviembre y el texto aprobado se publicó en el Boletín Oficial de la Asamblea de Madrid n.º 184, del 26 de noviembre. Ese boletín es el de la Asamblea, no el BOCM. Según Garrigues, el número y la fecha de la ley «se fijarán con su publicación en el Boletín Oficial de la Comunidad de Madrid», y la ley entrará en vigor al mes de esa publicación ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+El Pleno la aprobó el 19 de noviembre y el texto aprobado se publicó en el Boletín Oficial de la Asamblea de Madrid n.º 184, del 26 de noviembre. La publicación oficial llegó el 4 de diciembre, en el BOCM n.º 291, con el nombre de Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región ([BOCM](https://www.bocm.es/bocm-20261204-1)). La ley entra en vigor al mes de esa publicación, es decir, el 4 de enero de 2027 ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 ¿Qué significa eso en la práctica?
 
-- **Hoy sigue aplicándose la Ley del Suelo de 2001.** Las licencias y declaraciones responsables que presentes ahora se tramitan con la ley actual.
-- **Habrá al menos un mes de margen** entre la publicación en el BOCM y la entrada en vigor.
-- **La ley se aplica de forma directa** desde ese día, sin esperar a que cada ayuntamiento adapte su planeamiento. El planeamiento ya aprobado sigue vigente, y los planes que estén en tramitación podrán seguir con la ley anterior o pasarse a la nueva ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)).
+- **Hasta el 3 de enero de 2027 sigue aplicándose la Ley del Suelo de 2001.** Las licencias y declaraciones responsables que presentes antes se tramitan con la ley actual.
+- **Hay un mes de margen** entre la publicación en el BOCM y la entrada en vigor.
+- **La ley se aplica de forma directa** desde ese día, sin esperar a que cada ayuntamiento adapte su planeamiento. El planeamiento ya aprobado sigue vigente, y los planes que estén en tramitación podrán seguir con la ley anterior o pasarse a la nueva ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 Este último punto es importante: que la ley entre en vigor no cambia de un día para otro lo que se puede hacer en tu parcela o en tu local. Eso lo sigue diciendo el plan urbanístico de tu municipio, que solo cambiará cuando el ayuntamiento lo revise.
 
-![Tabla de qué ley se aplica antes de la publicación en el BOCM, durante el mes de margen y desde la entrada en vigor, para licencias y declaraciones nuevas, planes aprobados, planes en tramitación y suelos con ordenación pormenorizada](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-que-ley-se-aplica.svg)
+![Tabla de qué ley se aplica hasta el 3 de enero de 2027 y desde el 4 de enero de 2027, para licencias y declaraciones nuevas, planes aprobados, planes en tramitación y suelos con ordenación pormenorizada](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-que-ley-se-aplica.svg)
 
-<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a>.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region">Garrigues</a>.</p>
 
 ## Las claves de la ley, una a una
 
 ![Comparación entre la Ley del Suelo de 2001 y la ley LIDER en plan general, planes de desarrollo, clases de suelo, quién aprueba el plan y obras](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-cambios.svg)
 
-<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html">La Crónica del Henares</a>, <a href="https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html">Law&amp;Trends</a> y <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a>.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html">La Crónica del Henares</a>, <a href="https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html">Law&amp;Trends</a> y <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region">Garrigues</a>.</p>
 
 ### Adiós al PGOU: llega el Plan Estratégico Municipal
 
@@ -98,7 +98,7 @@ La ley simplifica la clasificación del suelo. La ley de 2001 distinguía cinco 
 
 Desaparece la figura del suelo urbanizable. El suelo rural no protegido podrá transformarse sin una reclasificación previa, pero la ley «no otorga un derecho a urbanizar automático» ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)). Tener un terreno rural no protegido no significa poder construir en él.
 
-Hay un detalle del régimen transitorio que conviene subrayar. Los suelos urbanos no consolidados y los urbanizables sectorizados que ya tengan aprobada su ordenación pormenorizada podrán desarrollarse si se inicia su gestión o su urbanización en los cinco años siguientes a la entrada en vigor. Si no, pasarán a ser suelo rural no protegido ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)). Si tienes o vas a comprar suelo de este tipo, ese plazo es la primera cosa que tienes que mirar.
+Hay un detalle del régimen transitorio que conviene subrayar. Los suelos urbanos no consolidados y los urbanizables sectorizados que ya tengan aprobada su ordenación pormenorizada podrán desarrollarse si se inicia su gestión o su urbanización en los cinco años siguientes a la entrada en vigor. Si no, pasarán a ser suelo rural no protegido ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Si tienes o vas a comprar suelo de este tipo, ese plazo es la primera cosa que tienes que mirar.
 
 ![Vista aérea de bloques de viviendas en Madrid](https://images.pexels.com/photos/15473331/pexels-photo-15473331.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
@@ -106,7 +106,7 @@ Hay un detalle del régimen transitorio que conviene subrayar. Los suelos urbano
 
 ### Licencias y declaración responsable: lo que cambia en las obras
 
-Este es el bloque que más interesa a quien va a hacer obra. Según el análisis de Garrigues sobre el texto aprobado ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)):
+Este es el bloque que más interesa a quien va a hacer obra. Según el análisis de Garrigues sobre el texto aprobado ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)):
 
 - **La declaración responsable es el régimen general** de intervención urbanística. La licencia queda para los casos que la propia ley prevé.
 - **Licencias por fases**: una obra podrá autorizarse por partes.
@@ -115,11 +115,11 @@ Este es el bloque que más interesa a quien va a hacer obra. Según el análisis
 
 ![Esquema de la licencia esencial: hasta ahora la obra empieza tras la licencia de toda la obra; con la ley LIDER la licencia esencial permite empezar las obras autorizadas mientras se tramita la licencia del resto](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-licencia-esencial.svg)
 
-<p class="pie-foto">Esquema simplificado: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno">Garrigues</a>. Las duraciones son ilustrativas.</p>
+<p class="pie-foto">Esquema simplificado: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region">Garrigues</a>. Las duraciones son ilustrativas.</p>
 
 Para quien reforma, el punto de partida no es nuevo. Madrid ya pasó en 2020 a un modelo en el que la mayoría de las obras se hacen con declaración responsable, y el preámbulo del anteproyecto decía expresamente que se mantenía la estructura de licencias, órdenes de ejecución y declaraciones responsables, y el esquema de la Ley 11/2022, reforzando el control municipal previo y posterior. Ese mismo texto añadía una licencia para las divisiones horizontales que creen más viviendas o locales que los que resultan de la licencia de obras ([anteproyecto, Comunidad de Madrid](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf)). Ten en cuenta que esto viene del anteproyecto y que el texto final pudo cambiar en la Asamblea.
 
-Lo que todavía no conocemos en detalle es la lista exacta de obras que quedan sujetas a licencia, ni los plazos de resolución. Lo comprobaremos en el texto publicado.
+La lista exacta de obras sujetas a licencia y los plazos de resolución están en el texto publicado en el BOCM, que ocupa 191 páginas. Si vas a empezar una obra a partir de enero, conviene revisarlos con tu técnico.
 
 ### Regeneración urbana y protección de edificios
 
@@ -147,7 +147,7 @@ Una ley del suelo se nota de forma muy distinta según el proyecto. Estos son lo
 
 Para la mayoría de las reformas de pisos, el cambio será pequeño. La declaración responsable ya es hoy el trámite habitual para cambiar la distribución o renovar instalaciones, y los acabados no necesitan ningún trámite. La ley LIDER mantiene la declaración responsable como régimen general, así que el esquema que explicamos en nuestro artículo sobre la [licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/) sigue sirviendo.
 
-Lo que de verdad decide el trámite de tu reforma sigue siendo lo mismo que antes: si el edificio está protegido, si tocas la estructura, si cambias la fachada o el uso. Cuando la ley entre en vigor revisaremos la lista de obras sujetas a licencia, por si alguna cambia de camino.
+Lo que de verdad decide el trámite de tu reforma sigue siendo lo mismo que antes: si el edificio está protegido, si tocas la estructura, si cambias la fachada o el uso. Si tu obra empieza a partir del 4 de enero de 2027, revisa con tu técnico la lista de obras sujetas a licencia de la nueva ley, por si alguna cambia de camino.
 
 ![Piso en obras con paredes en reforma y materiales en el suelo](https://images.pexels.com/photos/9908376/pexels-photo-9908376.jpeg?auto=compress&cs=tinysrgb&w=1400)
 
@@ -185,12 +185,11 @@ La posibilidad de proteger un edificio sin modificar todo el plan puede hacer qu
 
 <p class="pie-foto">Arquitectura clásica en la Gran Vía de Madrid. Foto: <a href="https://www.pexels.com/photo/architectural-beauty-of-madrid-s-gran-via-36997474/">Rob Gonzalez</a> / Pexels</p>
 
-## Lo que todavía no sabemos
+## Lo que todavía hay que ver
 
-Una ley aprobada pero no publicada deja preguntas abiertas. Estas son las que vigilamos:
+Con la ley ya publicada, la duda no es qué dice, sino cómo se aplicará. Estos son los puntos que vigilamos:
 
-- **El número de la ley y la fecha del BOCM**, que fijan el día de entrada en vigor.
-- **La lista de obras sujetas a licencia** y el contenido mínimo de la declaración responsable en el texto final.
+- **La lista de obras sujetas a licencia** y el contenido mínimo de la declaración responsable, que hay que leer en el texto publicado.
 - **Los plazos de resolución** de las licencias y qué ocurre si el ayuntamiento no contesta.
 - **Cómo se regulan los cambios de uso** y qué margen tendrán los ayuntamientos.
 - **Cómo lo aplicará el Ayuntamiento de Madrid**, que tendrá que adaptar sus ordenanzas y sus procedimientos.
@@ -214,11 +213,11 @@ Después viene lo que más nos gusta: proyectar espacios rompedores dentro de la
 
 ### ¿Qué es la ley LIDER?
 
-Es la nueva ley del suelo de la Comunidad de Madrid: la Ley de Impulso y Desarrollo Equilibrado de la Región. La Asamblea la aprobó el 19 de noviembre de 2026 y sustituye a la Ley 9/2001 del Suelo y a la Ley 9/1995 de política territorial.
+Es la nueva ley del suelo de la Comunidad de Madrid: la Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región. La Asamblea la aprobó el 19 de noviembre de 2026, se publicó en el BOCM el 4 de diciembre y sustituye a la Ley 9/2001 del Suelo y a la Ley 9/1995 de política territorial.
 
 ### ¿Cuándo entra en vigor la nueva Ley del Suelo de Madrid?
 
-Un mes después de publicarse en el Boletín Oficial de la Comunidad de Madrid. A 4 de diciembre de 2026 no hemos visto esa publicación, así que todavía se aplica la ley de 2001. Actualizaremos este artículo con la fecha exacta.
+El 4 de enero de 2027. Se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre de 2026 y entra en vigor al mes de su publicación. Hasta entonces se aplica la Ley del Suelo de 2001.
 
 ### ¿Sigue haciendo falta licencia para reformar un piso?
 
@@ -226,7 +225,7 @@ Para la mayoría de las reformas interiores, no: basta con una declaración resp
 
 ### ¿Qué pasa si presento ahora mi licencia o mi declaración responsable?
 
-Hasta que la ley entre en vigor, se tramita con la ley actual. Para los expedientes que sigan abiertos ese día habrá que ver las disposiciones transitorias del texto publicado. Lo que sí se sabe es que los planes urbanísticos en tramitación podrán elegir entre seguir con la ley anterior o pasarse a la nueva.
+Hasta el 3 de enero de 2027, se tramita con la ley actual. Para los expedientes que sigan abiertos el 4 de enero, hay que mirar las disposiciones transitorias de la ley. Lo que sí se sabe es que los planes urbanísticos en tramitación podrán elegir entre seguir con la ley anterior o pasarse a la nueva.
 
 ### ¿Qué es la licencia esencial?
 
@@ -254,7 +253,8 @@ Si estás pensando en construir, aquí tienes cómo planteamos la [obra nueva de
 
 ### Fuentes
 
-- [Madrid aprueba la ley LIDER, que reforma el urbanismo madrileño](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno), Garrigues, 2 de diciembre de 2026
+- [Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región](https://www.bocm.es/bocm-20261204-1), Boletín Oficial de la Comunidad de Madrid n.º 291, 4 de diciembre de 2026
+- [Madrid aprueba la ley LIDER, marco único de ordenación del territorio y urbanismo de la región](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region), Garrigues, 2 de diciembre de 2026, actualizado el 4 de diciembre
 - [Ley LIDER: la Asamblea de Madrid aprueba la nueva Ley del Suelo](https://www.cronicadelhenares.com/2026/11/ley-lider-madrid-aprobada-asamblea-ley-suelo.html), La Crónica del Henares, 19 de noviembre de 2026
 - [Madrid aprueba la nueva Ley del Suelo que cambia el urbanismo en la Comunidad](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html), Law&Trends (Asociación Española de Abogados Urbanistas), actualizado el 27 de noviembre de 2026
 - [La Asamblea de Madrid aprueba la Ley del Suelo entre las críticas de la oposición y las asociaciones](https://www.eldiario.es/madrid/asamblea-madrid-aprueba-ley-suelo-ayuso-criticas-oposicion-asociaciones-favorecera-especulacion_1_13676646.html), elDiario.es, 19 de noviembre de 2026
@@ -265,4 +265,4 @@ Si estás pensando en construir, aquí tienes cómo planteamos la [obra nueva de
 - [Protesta contra la Ley del Suelo durante su debate en la Asamblea](https://www.elsaltodiario.com/comunidad-madrid/plena-acampada-vivienda-madrid-protesta-una-ley-del-suelo-la-burbuja-inmobiliaria), El Salto, 1 de octubre de 2026
 - [Anteproyecto de ley LIDER sometido a audiencia pública](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf), Comunidad de Madrid, 6 de marzo de 2026
 
-Este artículo es informativo y resume una ley que, a 4 de diciembre de 2026, está aprobada pero pendiente de publicarse en el BOCM. Lo actualizaremos con el número de ley y la fecha de entrada en vigor. No sustituye la lectura del texto oficial ni el criterio de un técnico, que debe comprobar cada caso en su municipio y en su edificio.
+Este artículo es informativo y resume la Ley 10/2026, de 30 de noviembre, publicada en el BOCM el 4 de diciembre de 2026 y en vigor desde el 4 de enero de 2027. No sustituye la lectura del texto oficial ni el criterio de un técnico, que debe comprobar cada caso en su municipio y en su edificio.
