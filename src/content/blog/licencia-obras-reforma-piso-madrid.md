@@ -30,9 +30,9 @@ El Ayuntamiento de Madrid explicó cómo aplica esa ley en su [Instrucción 1/20
 
 ### ¿Cambia algo la ley LIDER?
 
-La Asamblea de Madrid aprobó el 19 de noviembre de 2026 la ley LIDER, pensada para impulsar la construcción de vivienda y reforzar la autonomía de los ayuntamientos ([Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)). Sustituirá a la Ley del Suelo de 2001 un mes después de publicarse en el Boletín Oficial de la Comunidad de Madrid, que a 4 de diciembre de 2026 todavía no la ha publicado. Hasta entonces, se aplica todo lo que explicamos aquí.
+La Asamblea de Madrid aprobó el 19 de noviembre de 2026 la ley LIDER, pensada para impulsar la construcción de vivienda y reforzar la autonomía de los ayuntamientos ([Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)). Se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre de 2026 como Ley 10/2026, de 30 de noviembre ([BOCM](https://www.bocm.es/bocm-20261204-1)), y sustituirá a la Ley del Suelo de 2001 el 4 de enero de 2027. Hasta entonces, se aplica todo lo que explicamos aquí.
 
-Para las reformas de pisos, el cambio será pequeño: según el análisis de Garrigues, la ley mantiene la declaración responsable como régimen general y deja la licencia para los casos que ella misma prevé ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno)). Las novedades, como las licencias por fases o la licencia esencial, las explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Cuando se publique, revisaremos la lista de obras sujetas a licencia y actualizaremos este artículo.
+Para las reformas de pisos, el cambio será pequeño: según el análisis de Garrigues, la ley mantiene la declaración responsable como régimen general y deja la licencia para los casos que ella misma prevé ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Las novedades, como las licencias por fases o la licencia esencial, las explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Si vas a empezar una obra a partir de enero, revisa con tu técnico la lista de obras sujetas a licencia del texto publicado.
 
 ## ¿Qué es una declaración responsable?
 
@@ -191,7 +191,7 @@ En general, la obra necesitará licencia, salvo las obras de conservación que n
 
 ### ¿La ley LIDER cambia los permisos de obra en los pisos?
 
-Poco, por lo que se sabe del texto aprobado: mantiene la declaración responsable como régimen general y la licencia para los casos que la ley prevé. Entrará en vigor un mes después de publicarse en el Boletín Oficial de la Comunidad de Madrid, y hasta entonces se aplica la ley actual.
+Poco, por lo que se sabe del texto aprobado: mantiene la declaración responsable como régimen general y la licencia para los casos que la ley prevé. Es la Ley 10/2026, que entra en vigor el 4 de enero de 2027. Hasta entonces se aplica la ley actual.
 
 ## ¿No sabes qué trámite necesita tu reforma? Empecemos por ahí
 
@@ -207,7 +207,8 @@ Si tu obra es una reforma completa, aquí tienes cómo planteamos una [reforma i
 - [Instrucción 1/2020 sobre la aplicación de la Ley 1/2020 del Suelo](https://www.madrid.es/UnidadesDescentralizadas/UrbanismoyVivienda/Urbanismo/TR%C3%81MITES/Ficheros/INSTRUCCION%201_2020%20APLICACION%20LEY%20SUELO%201_20.pdf), Ayuntamiento de Madrid
 - [Decálogo general de la OLDRUAM](https://www.madrid.es/UnidadesDescentralizadas/AgenciaActividades/Ficheros/DecalogoGeneral_OLDRUAM.pdf), Ayuntamiento de Madrid
 - [La Asamblea da luz verde a la ley LIDER para impulsar vivienda y reforzar la autonomía municipal](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/), Demócrata, 19 de noviembre de 2026
-- [Madrid aprueba la ley LIDER, que reforma el urbanismo madrileño](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-reforma-urbanismo-madrileno), Garrigues, 2 de diciembre de 2026
+- [Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región](https://www.bocm.es/bocm-20261204-1), Boletín Oficial de la Comunidad de Madrid n.º 291, 4 de diciembre de 2026
+- [Madrid aprueba la ley LIDER, marco único de ordenación del territorio y urbanismo de la región](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region), Garrigues, 2 de diciembre de 2026, actualizado el 4 de diciembre
 - [Tirar un tabique puede ser ilegal: la línea roja entre obra menor y mayor que te puede costar una multa en una reforma](https://www.xatakahome.com/a-fondo/tirar-tabique-puede-ser-ilegal-linea-roja-obra-menor-mayor-que-te-puede-costar-multa-reforma), Xataka Home, 5 de diciembre de 2025
 - [Ley 49/1960, de Propiedad Horizontal](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906), Boletín Oficial del Estado
 
