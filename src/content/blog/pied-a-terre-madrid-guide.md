@@ -6,6 +6,7 @@ descripcion: 'A guide for foreigners to buying and renovating a pied-à-terre in
 fecha: 2026-11-30T10:30:00Z
 categoria: 'Renovations'
 lang: en
+traduccion: 'pied-a-terre-madrid-comprar-reformar-extranjeros'
 ---
 
 ## A pied-à-terre in Madrid: your home in the city of the moment
