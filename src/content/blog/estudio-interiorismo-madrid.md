@@ -118,6 +118,29 @@ Y una última pregunta que solo puedes responder tú: ¿te entiendes con el equi
 
 <p class="pie-foto">Scrapworld House, Pabellón de Cristal, Madrid. Foto: Nando-Go. Proyecto de Nando-Go.</p>
 
+## Qué llevar a la primera reunión
+
+Cuanto mejor preparada llegue la primera conversación, más útil será. No hace falta tenerlo todo claro, pero ayuda llevar:
+
+- **Los planos que tengas**, aunque sean los del anuncio o los de la escritura. Si no hay, unas fotos de cada estancia y unas medidas aproximadas sirven para empezar.
+- **Cómo vives o trabajas hoy.** Quién usa el espacio, a qué horas, qué hace cada uno. Qué funciona y qué no.
+- **Lo que te gusta y lo que no.** Fotos de revistas, de redes, de hoteles o restaurantes en los que te has sentido bien. Lo que no te gusta orienta tanto como lo que sí.
+- **Lo que quieres conservar.** Un mueble heredado, un suelo original, una lámpara, una colección de libros. El proyecto los tiene en cuenta desde el principio.
+- **Un presupuesto orientativo** para la obra y el mobiliario. No hace falta una cifra exacta, pero sí un orden de magnitud. Diseñar sin saber cuánto se puede gastar es la forma más segura de diseñar algo que no se va a construir.
+- **Las fechas que importan.** Si tienes que entrar a vivir en una fecha, si el local tiene que abrir antes del verano, si la oficina se muda en un mes concreto.
+
+## Errores habituales al encargar un proyecto
+
+Después de muchos proyectos, hay errores que vemos repetirse:
+
+1. **Empezar por los muebles.** Elegir el sofá antes de saber dónde va la cocina lleva a distribuciones forzadas. Primero el espacio, después los objetos.
+2. **Pensar solo en la foto.** Un espacio tiene que funcionar a las ocho de la mañana con prisa, no solo en una imagen. Almacenaje, enchufes, luz de trabajo, ventilación: lo que no se ve es lo que se usa.
+3. **Copiar tendencias sin filtro.** Lo que hoy está en todas partes puede cansar en tres años. Las tendencias sirven de inspiración, no de plantilla.
+4. **Olvidar la luz artificial.** Un buen proyecto de iluminación cambia un espacio más que cualquier material. Y se decide antes de la obra, porque las rozas se hacen al principio.
+5. **Recortar en lo que no se cambia.** Instalaciones, aislamiento, carpinterías. Los acabados se pueden cambiar en unos años; lo que está dentro de las paredes, no.
+6. **Contratar la obra sin proyecto cerrado.** Cada decisión que se toma durante la obra cuesta más tiempo y más dinero que si se hubiera tomado en el papel.
+7. **No contar con el edificio.** En un piso, la comunidad y el Ayuntamiento también deciden. Un proyecto que lo ignora acaba rehaciéndose.
+
 ## Interiorismo para cada tipo de espacio
 
 ### Viviendas
