@@ -38,6 +38,11 @@ const blog = defineCollection({
       fuente: z.string().default('Pexels'),
     })).optional(),
     lang: z.enum(['es', 'en']).default('es'),
+    // La misma entrada en el otro idioma (su nombre de archivo): Google enseña a cada
+    // lector la versión de su idioma. Hay que ponerlo en las dos.
+    traduccion: z.string().optional(),
+    // Fecha de la última revisión del contenido, si se actualiza la entrada.
+    actualizado: z.coerce.date().optional(),
     borrador: z.boolean().default(false),
   }),
 });

@@ -2,7 +2,7 @@
 titulo: 'Arquitecto en Seseña, Illescas y el norte de Toledo'
 tituloCorto: 'Arquitecto en Seseña y el norte de Toledo'
 tituloSeo: 'Arquitecto en Seseña, Illescas y norte de Toledo'
-descripcion: 'Arquitecto para legalizaciones, cambios de uso y obra nueva en Seseña, Illescas y La Sagra, con la normativa urbanística de Castilla-La Mancha.'
+descripcion: 'Arquitecto con muchos proyectos en Seseña: legalizaciones, cambios de uso y obra nueva en Seseña, Illescas y La Sagra, con la ley de Castilla-La Mancha.'
 fecha: 2026-12-05T21:30:00Z
 categoria: 'Norte de Toledo'
 portada: ../../assets/blog/arquitecto-sesena-norte-toledo/portada.jpg

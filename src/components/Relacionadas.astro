@@ -1,0 +1,38 @@
+---
+// «Sigue leyendo» al final de cada entrada del blog: tres entradas del mismo idioma,
+// primero de la misma categoría (o de la misma zona). Se elige siempre a las siguientes en orden de fecha
+// (dando la vuelta al final de la lista), así cada entrada recibe enlaces de sus vecinas
+// y ninguna se queda enlazada solo desde el índice del blog.
+import { entradasBlog } from '../data/blog.js';
+
+const { entrada, cuantas = 3 } = Astro.props;
+const lang = entrada.data.lang;
+const mismas = (await entradasBlog()).filter((x) => x.data.lang === lang);
+
+function siguientes(lista, n) {
+  const i = lista.findIndex((x) => x.id === entrada.id);
+  const out = [];
+  for (let k = 1; k < lista.length && out.length < n; k++) out.push(lista[(i + k) % lista.length]);
+  return out;
+}
+
+// Las guías del norte de Toledo van juntas aunque tengan distinta categoría.
+const toledo = /sesena|illescas|toledo|castilla-la-mancha/;
+const grupo = (x) => (toledo.test(x.id) ? 'toledo' : x.data.categoria);
+const categoria = mismas.filter((x) => grupo(x) === grupo(entrada));
+const elegidas = siguientes(categoria, cuantas);
+for (const x of siguientes(mismas, mismas.length)) {
+  if (elegidas.length >= cuantas) break;
+  if (!elegidas.includes(x)) elegidas.push(x);
+}
+---
+{elegidas.length > 0 && (
+  <nav class="relacionadas" aria-labelledby="titulo-relacionadas">
+    <h2 id="titulo-relacionadas" class="relacionadas-titulo">{lang === 'en' ? 'Keep reading' : 'Sigue leyendo'}</h2>
+    <ul>
+      {elegidas.map((x) => (
+        <li><a href={`/blog/${x.id}/`}>{x.data.tituloCorto ?? x.data.titulo}</a></li>
+      ))}
+    </ul>
+  </nav>
+)}

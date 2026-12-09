@@ -4,6 +4,7 @@ import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
 import logo from '../assets/logo.png';
 import { estudio } from '../data/proyectos.js';
+import { sitioWeb } from '../data/esquema.js';
 
 const {
   title = 'NANDO-GO · Architecture studio in Madrid',
@@ -11,6 +12,11 @@ const {
   image,
   inicio = false,
   lang = 'en',
+  // Datos para Google propios de la página (src/data/esquema.js)
+  datos = [],
+  // Versiones en otro idioma: [{ lang: 'en', href: 'https://…' }, …] (incluida esta)
+  alternos = [],
+  tipo = 'website',
 } = Astro.props;
 const url = new URL(Astro.url.pathname, Astro.site);
 const og = new URL(image ?? logo.src, Astro.site);
@@ -23,8 +29,9 @@ const og = new URL(image ?? logo.src, Astro.site);
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={url} />
+    {alternos.map((a) => <link rel="alternate" hreflang={a.lang} href={a.href} />)}
     <link rel="icon" href="/favicon.png" type="image/png" />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={tipo} />
     <meta property="og:site_name" content="NANDO-GO" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -44,7 +51,10 @@ const og = new URL(image ?? logo.src, Astro.site);
       email: estudio.email,
       address: { '@type': 'PostalAddress', streetAddress: 'Calle del Amparo 95', postalCode: '28012', addressLocality: 'Madrid', addressCountry: 'ES' },
       sameAs: [estudio.instagram, estudio.linkedin].filter(Boolean),
+      contactPoint: { '@type': 'ContactPoint', contactType: 'customer service', telephone: estudio.telefono, email: estudio.email, availableLanguage: ['es', 'en', 'it', 'tr'] },
     })} />
+    {inicio && <script type="application/ld+json" set:html={JSON.stringify(sitioWeb)} />}
+    {datos.map((d) => <script type="application/ld+json" set:html={JSON.stringify(d)} />)}
   </head>
   <body>
     <a class="saltar" href="#contenido">Skip to content</a>

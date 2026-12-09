@@ -3,7 +3,7 @@ nombre: 'Legalizaciones'
 nombreEn: 'Legalisations'
 titulo: 'Legalización de obras sin licencia en Madrid y Toledo'
 tituloSeo: 'Legalizar obras sin licencia en Madrid y Toledo · NANDO-GO'
-descripcion: 'Legalizamos ampliaciones, porches, buhardillas, piscinas y cambios de uso hechos sin licencia en Madrid, Seseña y el norte de Toledo: estudio, proyecto y trámite.'
+descripcion: 'Legalizamos ampliaciones, porches, buhardillas y piscinas hechas sin licencia en Madrid, Seseña y el norte de Toledo: estudio, proyecto y trámite.'
 resumen: 'Estudio, proyecto y trámite para regularizar obras hechas sin licencia.'
 orden: 6
 proyectos: []
