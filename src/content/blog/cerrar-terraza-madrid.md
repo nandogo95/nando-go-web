@@ -2,7 +2,7 @@
 titulo: 'Cerrar la terraza en Madrid: permisos, comunidad, precios y cómo hacerlo bien'
 tituloCorto: 'Cerrar la terraza'
 tituloSeo: 'Cerrar la terraza en Madrid: permisos y precio'
-descripcion: 'Qué hace falta para cerrar una terraza en Madrid: el voto de la comunidad, el proyecto conjunto de fachada, cuánto cuesta cada sistema y errores que evitar.'
+descripcion: 'Qué hace falta para cerrar una terraza en Madrid: voto de la comunidad, proyecto conjunto de fachada, cuánto cuesta cada sistema y errores que evitar.'
 fecha: 2026-12-09T13:30:00Z
 categoria: 'Reformas'
 lang: es
