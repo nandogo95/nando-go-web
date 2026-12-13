@@ -123,7 +123,9 @@ Según el tríptico y las preguntas frecuentes de la convocatoria de 2026 ([trí
 | Personas con enfermedades raras | 70 % | 25.000 € |
 | Portales de edificios residenciales | 75 % | 20.000 € |
 
-Además, los primeros 1.000 euros se subvencionaban al 100 %, el importe se calculaba con el IVA incluido y el tríptico anunciaba el pago anticipado de la ayuda. Un detalle importante: se podían subvencionar obras hechas en 2025 o en 2026, aunque ya estuvieran empezadas. El plazo de solicitud se abrió a finales de abril y duró tres meses, así que la convocatoria de 2026 ya está cerrada; si el plan se repite en 2027 con un formato parecido, conviene tener preparados los presupuestos y la documentación en primavera.
+Además, los primeros 1.000 euros se subvencionaban al 100 %, el importe se calculaba con el IVA incluido y el tríptico anunciaba el pago anticipado de la ayuda. Un detalle importante: se podían subvencionar obras hechas en 2025 o en 2026, aunque ya estuvieran empezadas. El plazo de solicitud se abrió a finales de abril y duró tres meses, así que la convocatoria de 2026 ya está cerrada.
+
+**El Plan Adapta tendrá convocatoria en 2027.** El presupuesto municipal para 2027 le reserva 4 millones de euros, repartidos en dos anualidades: 500.000 euros en 2027 y 3,5 millones en 2028. Según el presupuesto presentado por el Ayuntamiento, las ayudas se seguirán abonando por adelantado, cubrirán entre el 50 % y el 90 % del coste de las obras y podrán llegar a 30.000 euros por vivienda; hasta ahora, el plan ha permitido actuar en 1.976 viviendas ([La Cerca](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)). Las bases y el plazo aún no se han publicado. Si la convocatoria sigue el calendario de 2026, conviene tener preparados en primavera el informe de discapacidad, los presupuestos y la documentación de la vivienda.
 
 Si la persona mayor no tiene reconocido un grado de discapacidad, merece la pena informarse de cómo solicitarlo, porque es la puerta de entrada a esta y a otras ayudas.
 
@@ -188,7 +190,7 @@ Depende de si es solo el cambio de bañera o una reforma completa del baño, del
 
 ### ¿Qué ayudas hay en Madrid para adaptar una vivienda?
 
-El Plan Adapta del Ayuntamiento de Madrid, que en 2026 cubría entre el 50 % y el 90 % de la obra, con máximos de 14.000 a 30.000 euros por vivienda según el grado de discapacidad ([tríptico del Plan Adapta 2026](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLAN%20ADAPTA%202026/Ficheros/Triptico%20viviendas%20ADAPTA%202026.pdf)); las ayudas a la accesibilidad del Plan Estatal de Vivienda 2026-2030, que convocará la Comunidad de Madrid; y, para las zonas comunes, las ayudas a la rehabilitación de edificios.
+El Plan Adapta del Ayuntamiento de Madrid, que en 2026 cubría entre el 50 % y el 90 % de la obra, con máximos de 14.000 a 30.000 euros por vivienda según el grado de discapacidad ([tríptico del Plan Adapta 2026](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLAN%20ADAPTA%202026/Ficheros/Triptico%20viviendas%20ADAPTA%202026.pdf)), y que tendrá una nueva convocatoria en 2027 con 4 millones de euros ([La Cerca](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)); las ayudas a la accesibilidad del Plan Estatal de Vivienda 2026-2030, que convocará la Comunidad de Madrid; y, para las zonas comunes, las ayudas a la rehabilitación de edificios.
 
 ### ¿Hace falta tener reconocida una discapacidad para pedir el Plan Adapta?
 
@@ -230,8 +232,9 @@ Si quieres ver cómo planteamos una obra completa, aquí tienes nuestro servicio
 - [Ayuntamiento de Madrid: el Plan Adapta Madrid 2026 con 4 millones de euros (nota de prensa)](https://diario.madrid.es/blog/notas-de-prensa/el-ayuntamiento-lanza-el-plan-adapta-madrid-2026-con-4-millones-de-euros-para-mejorar-la-accesibilidad-de-viviendas-locales-y-edificios-residenciales/)
 - [Ayuntamiento de Madrid: tríptico del Plan Adapta 2026 para viviendas](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLAN%20ADAPTA%202026/Ficheros/Triptico%20viviendas%20ADAPTA%202026.pdf)
 - [Ayuntamiento de Madrid: preguntas frecuentes del Plan Adapta 2026, Línea A](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLAN%20ADAPTA%202026/Ficheros/Preguntas%20Frecuentes%20-%20L%C3%ADnea%20A.pdf)
+- [La Cerca: el Área de Políticas de Vivienda contará en 2027 con el mayor presupuesto (04/12/2026)](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)
 - [La Moncloa: primeros 800 millones del Plan Estatal de Vivienda 2026-2030 (08/07/2026)](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)
 - [Ley 49/1960 de Propiedad Horizontal, texto consolidado (BOE)](https://www.boe.es/buscar/act.php?id=BOE-A-1960-10906)
 - [idealista/news: claves de las nuevas licencias y declaraciones responsables de Madrid (24/05/2022)](https://www.idealista.com/news/node/796809)
 
-Este artículo es informativo. Las ayudas citadas corresponden a convocatorias de 2026 y sus condiciones pueden cambiar en las siguientes. Consulta siempre las bases oficiales y cuenta con el criterio de los profesionales sanitarios que conocen a la persona. Información actualizada a 25 de noviembre de 2026.
+Este artículo es informativo. Las ayudas citadas corresponden a convocatorias de 2026 y sus condiciones pueden cambiar en las siguientes. Consulta siempre las bases oficiales y cuenta con el criterio de los profesionales sanitarios que conocen a la persona. Información actualizada a 13 de diciembre de 2026.
