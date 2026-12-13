@@ -10,6 +10,8 @@ lang: es
 
 ## ¿Todavía puedo desgravar la reforma de mi casa?
 
+**Actualización del 13 de diciembre de 2026: últimos días.** A mediados de diciembre no hay ninguna prórroga aprobada de las deducciones del 20 % y del 40 %, así que, con el texto vigente, terminan el 31 de diciembre. Una nueva ampliación necesitaría una norma con rango de ley ([Portal Prestaciones](https://portalprestaciones.es/deduccion-irpf-obras-eficiencia-energetica-vivienda/)). Si tu obra no puede terminarse y certificarse antes de fin de año, revisa abajo qué hacer en cada caso, y si vas a cambiar las ventanas, mira también el [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/) de la Comunidad de Madrid, que acepta facturas desde el 9 de diciembre de 2026.
+
 Sí, pero el reloj corre. Las deducciones del 20% y del 40% en el IRPF por obras que mejoran la eficiencia energética de una vivienda solo cubren las obras realizadas hasta el **31 de diciembre de 2026**, y el certificado energético que lo acredita tiene que estar expedido antes del **1 de enero de 2027**. La tercera deducción, la del 60% para obras en edificios residenciales, tiene un año más: llega hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
 
 No son deducciones menores. Entre 2021 y 2024 se aplicaron en 291.763 declaraciones, con un beneficio medio de 1.918 euros por contribuyente y obras en 203.756 inmuebles, según el Gobierno ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/260326-congreso-ayudas-rehabilitacion-vivienda.aspx)).
@@ -184,7 +186,7 @@ Hasta 1.000 euros con la del 20%, hasta 3.000 euros con la del 40% y hasta 9.000
 
 ### ¿Cambiar las ventanas desgrava?
 
-Puede desgravar si el cambio consigue reducir al menos un 7% la demanda de calefacción y refrigeración, y se acredita con los dos certificados. No depende del tipo de obra, sino del resultado.
+Puede desgravar si el cambio consigue reducir al menos un 7% la demanda de calefacción y refrigeración, y se acredita con los dos certificados. No depende del tipo de obra, sino del resultado. Además, la Comunidad de Madrid da 120 euros por metro cuadrado de vidrio con el [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/); si recibes esa ayuda, su importe se resta de la base de la deducción.
 
 ### ¿Una caldera de gas de condensación cuenta?
 
@@ -224,6 +226,8 @@ Y si la obra va más allá de las ventanas o la calefacción, aquí tienes cómo
 - [Deducción por obras de rehabilitación energética](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html), Agencia Tributaria
 - [Normas comunes a las deducciones por eficiencia energética](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/normas-comunes-anteriores-deducciones.html), Agencia Tributaria
 - [El Congreso convalida el Real Decreto-ley para amortiguar el impacto del conflicto en Oriente Medio](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/paginas/2026/260326-congreso-ayudas-rehabilitacion-vivienda.aspx), La Moncloa, 26 de marzo de 2026
+- [Deducción IRPF por obras de eficiencia energética en la vivienda: plazo 31-12](https://portalprestaciones.es/deduccion-irpf-obras-eficiencia-energetica-vivienda/), Portal Prestaciones, 13 de diciembre de 2026
+- [Extracto de la convocatoria del Plan Renove de Ventanas](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF), BOCM n.º 295, 9 de diciembre de 2026
 - [Qué deducciones se perderán en la Declaración de la Renta tras el "no" al escudo social](https://www.publico.es/economia/son-deducciones-perderan-declaracion-renta-escudo-social.html), Público, 4 de marzo de 2026
 
 Este artículo es informativo y no sustituye al asesoramiento fiscal ni al análisis técnico de cada caso. Las deducciones dependen de la normativa vigente en cada momento: confirma tu caso con un asesor fiscal y con un técnico antes de tomar decisiones.

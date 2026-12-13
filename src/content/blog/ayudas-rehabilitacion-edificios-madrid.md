@@ -15,7 +15,8 @@ Entre 2022 y 2026, muchas comunidades de Madrid rehabilitaron fachadas, cubierta
 Pero eso no significa que se acaben las ayudas. Significa que cambian de manos y de calendario:
 
 - El **Plan Estatal de Vivienda 2026-2030**, aprobado por el [Real Decreto 326/2026, de 22 de abril](https://www.boe.es/eli/es/rd/2026/04/22/326), moviliza 7.000 millones de euros e incluye una línea específica para la rehabilitación edificatoria, la accesibilidad y la renovación urbana. Lo gestionan las comunidades autónomas, y en julio de 2026 el Ministerio envió a las comunidades la documentación para pagar la primera anualidad, de 800 millones ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)).
-- El Ayuntamiento de Madrid mantiene su **Plan Rehabilita**, que en 2026 contó con 50 millones de euros y un plazo de solicitud del 3 de junio al 30 de septiembre. Desde 2020, el programa ha llegado a más de 2.400 edificios y unas 110.000 viviendas ([Madrid Informa](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)).
+- El Ayuntamiento de Madrid mantiene su **Plan Rehabilita**, que en 2026 contó con 50 millones de euros y un plazo de solicitud del 3 de junio al 30 de septiembre. Desde 2020, el programa ha llegado a más de 2.400 edificios y unas 110.000 viviendas ([Madrid Informa](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)). Para la convocatoria de 2027, el presupuesto municipal le reserva 55 millones de euros, cinco más que en 2026 ([La Cerca](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)).
+- La Comunidad de Madrid ha abierto una nueva convocatoria del **Plan Renove de Ventanas**, que por primera vez admite a las comunidades de propietarios para cambiar los acristalamientos de las zonas comunes. Da 120 euros por metro cuadrado de vidrio y las solicitudes se presentan del 13 de enero al 31 de agosto de 2027 ([BOCM n.º 295](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF)). Lo contamos en nuestra guía del [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/).
 - La **deducción del 60 % en el IRPF** por obras de rehabilitación energética en edificios residenciales sigue disponible para obras realizadas hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html)).
 
 La experiencia de los últimos años enseña algo importante: las ayudas no se las llevan los edificios que más las necesitan, sino los que llegan preparados cuando se abre el plazo. Una convocatoria municipal dura unos meses y se resuelve por concurrencia competitiva. Si en ese momento la comunidad no tiene un diagnóstico técnico, un proyecto, un presupuesto y un acuerdo de junta, no llegará a tiempo, y tendrá que esperar a la siguiente.
@@ -24,18 +25,25 @@ Por eso este artículo no es una lista de ayudas, que cambian cada año, sino un
 
 ## El mapa de ayudas: quién da qué en Madrid
 
-Un edificio de la ciudad de Madrid puede combinar, según el caso y las bases de cada convocatoria, ayudas de tres administraciones y una ventaja fiscal. Este es el panorama a finales de noviembre de 2026:
+Un edificio de la ciudad de Madrid puede combinar, según el caso y las bases de cada convocatoria, ayudas de tres administraciones y una ventaja fiscal. Este es el panorama a mediados de diciembre de 2026:
 
-| Administración | Ayuda | Qué financia | Estado (noviembre de 2026) |
+| Administración | Ayuda | Qué financia | Estado (diciembre de 2026) |
 | --- | --- | --- | --- |
-| Ayuntamiento de Madrid | Plan Rehabilita | Accesibilidad, eficiencia energética, conservación, salubridad (incluida la retirada de amianto), seguridad de uso y, como novedad de 2026, mejora estética de fachada | Convocatoria 2026 cerrada el 30 de septiembre; el plan ha tenido convocatorias en los últimos años y acumula datos desde 2020 |
+| Ayuntamiento de Madrid | Plan Rehabilita | Accesibilidad, eficiencia energética, conservación, salubridad (incluida la retirada de amianto), seguridad de uso y, como novedad de 2026, mejora estética de fachada | Convocatoria 2026 cerrada el 30 de septiembre; el presupuesto de 2027 reserva 55 millones para la próxima, con bases y plazo aún sin publicar |
 | Comunidad de Madrid con fondos del Estado | Plan Estatal de Vivienda 2026-2030 | Rehabilitación de edificios y viviendas: estructura, accesibilidad, eficiencia energética y ayuda adicional en edificios protegidos o cascos históricos | Plan aprobado; fondos transferidos a las comunidades; convocatorias regionales pendientes |
 | Comunidad de Madrid con fondos europeos | Programas PRTR (Next Generation) | Rehabilitación energética de edificios y viviendas, libro del edificio y proyectos | Plazos cerrados |
+| Comunidad de Madrid (Fundación de la Energía) | Plan Renove de Ventanas | Sustitución de ventanas en viviendas y, por primera vez, en zonas comunes de edificios residenciales: 120 € por m² de vidrio | Solicitudes del 13 de enero al 31 de agosto de 2027, por orden de llegada |
 | Agencia Tributaria | Deducción del 60 % en el IRPF | Obras de rehabilitación energética en edificios residenciales | Vigente para obras hasta el 31 de diciembre de 2027 |
 
 ### Ayuntamiento: el Plan Rehabilita
 
 Es la ayuda más cercana para un edificio de la capital. Según la información publicada sobre la convocatoria de 2026, podían pedirla las comunidades y agrupaciones de propietarios y los titulares de viviendas unifamiliares; los edificios tenían que ser anteriores a 1998, de uso principalmente residencial y con la ITE en vigor. La ayuda podía llegar al 90 % del coste para hogares en situación de especial vulnerabilidad, y la eficiencia energética tenía un 5 % adicional si la obra incluía la mejora estética de la fachada ([Madrid Informa](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)). Los porcentajes y límites exactos de cada actuación están en las bases de cada año, que conviene leer en la [sede electrónica del Ayuntamiento](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLANREHABILITAMADRID2026/Ficheros/GuiaRapidaPlanRehabilita2026.pdf) en cuanto se publiquen.
+
+Para 2027 ya hay una cifra: el Ayuntamiento ha presupuestado 55 millones de euros para la convocatoria del Plan Rehabilita, cinco millones más que en 2026, dentro de un programa de conservación y rehabilitación de vivienda de 64,3 millones. El mismo presupuesto prevé 21,3 millones para el Plan Regenera Madrid de regeneración urbana y 3,2 millones para los servicios de asesoramiento, como la Oficina Verde ([La Cerca](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)). Las bases y el plazo de la convocatoria de 2027 aún no se han publicado.
+
+### Comunidad: el Plan Renove de Ventanas, también para zonas comunes
+
+La Comunidad de Madrid publicó el 9 de diciembre de 2026 una nueva convocatoria del Plan Renove de Ventanas, con 3,24 millones de euros. Da 120 euros por metro cuadrado de vidrio, 40 euros por cada motor de persiana y 60 euros más por metro cuadrado en los municipios de la Sierra Oeste afectados por los incendios de 2026. Pueden pedirla los propietarios empadronados en la región y, como novedad, las comunidades de propietarios para las zonas comunes. Las facturas cuentan desde el 9 de diciembre y las solicitudes se presentan del 13 de enero al 31 de agosto de 2027, a través de una empresa instaladora adherida y por orden de llegada ([BOCM n.º 295](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF); [Vivir Ediciones](https://vivirediciones.es/madrid-plan-renove-ventanas-ayudas-3-millones/)). Es una ayuda pequeña para un edificio, pero útil si la comunidad quiere cambiar las ventanas de la escalera o del portal. Lo explicamos en nuestra guía del [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/).
 
 ### Estado y Comunidad: el Plan Estatal de Vivienda 2026-2030
 
@@ -73,7 +81,7 @@ Es donde están las ayudas más altas y la deducción del 60 %. Las actuaciones 
 
 - **Aislamiento de fachada**, por el exterior (SATE o fachada ventilada) cuando la protección del edificio lo permite, o por el interior cuando no.
 - **Aislamiento de cubierta**, a menudo aprovechando su impermeabilización.
-- **Sustitución de ventanas** en todo el edificio con un criterio común.
+- **Sustitución de ventanas** en todo el edificio con un criterio común. Las de las zonas comunes pueden optar al [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/) de la Comunidad.
 - **Renovación de la calefacción central**, por ejemplo con aerotermia o sistemas híbridos, y repartidores de costes para pagar por consumo.
 - **Autoconsumo fotovoltaico** en cubierta para las zonas comunes o compartido entre vecinos.
 
@@ -159,7 +167,7 @@ Es la pregunta que bloquea muchas juntas, y tiene más respuestas de las que par
 
 ### ¿Qué ayudas hay para rehabilitar un edificio en Madrid en 2027?
 
-Las principales son el Plan Rehabilita del Ayuntamiento de Madrid, si se convoca de nuevo como en años anteriores; las ayudas del Plan Estatal de Vivienda 2026-2030, que convocará la Comunidad de Madrid; y la deducción del 60 % en el IRPF para obras de rehabilitación energética hechas hasta el 31 de diciembre de 2027. Los programas europeos Next Generation de la Comunidad ya han cerrado sus plazos.
+Las principales son el Plan Rehabilita del Ayuntamiento de Madrid, que tiene 55 millones de euros en el presupuesto municipal de 2027; las ayudas del Plan Estatal de Vivienda 2026-2030, que convocará la Comunidad de Madrid; y la deducción del 60 % en el IRPF para obras de rehabilitación energética hechas hasta el 31 de diciembre de 2027. Para las ventanas de las zonas comunes, la comunidad puede pedir el Plan Renove de Ventanas de la Comunidad de Madrid entre el 13 de enero y el 31 de agosto de 2027. Los programas europeos Next Generation de la Comunidad ya han cerrado sus plazos.
 
 ### ¿Cuánto dinero se puede conseguir por vivienda?
 
@@ -203,6 +211,9 @@ Y porque un edificio rehabilitado no tiene por qué ser un edificio gris, buscam
 - [La Moncloa: el Ministerio de Vivienda remite a las comunidades autónomas la documentación para pagar los primeros 800 millones del Plan Estatal de Vivienda 2026-2030 (08/07/2026)](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)
 - [Madrid Informa: Plan Rehabilita Madrid, ayudas para edificios 2026 (30/08/2026)](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)
 - [Ayuntamiento de Madrid: guía rápida del Plan Rehabilita 2026](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLANREHABILITAMADRID2026/Ficheros/GuiaRapidaPlanRehabilita2026.pdf)
+- [La Cerca: el Área de Políticas de Vivienda contará en 2027 con el mayor presupuesto (04/12/2026)](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)
+- [BOCM n.º 295: extracto de la convocatoria del Plan Renove de Ventanas (09/12/2026)](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF)
+- [Vivir Ediciones: Madrid abre una nueva convocatoria del Plan Renove Ventanas con 3,2 millones de euros (08/12/2026)](https://vivirediciones.es/madrid-plan-renove-ventanas-ayudas-3-millones/)
 - [Comunidad de Madrid: ayudas a la rehabilitación energética de edificios residenciales y viviendas (PRTR)](https://www.comunidad.madrid/vivienda-urbanismo-construccion/ayudas-actuaciones-rehabilitacion-energetica-edificios-residenciales-viviendas-prtr)
 - [Comunidad de Madrid: trámite del Informe de Evaluación de los Edificios](https://sede.comunidad.madrid/comunicaciones-declaraciones/tramite-previo-evaluacion-edificios)
 - [Agencia Tributaria: deducción por obras de rehabilitación energética en edificios residenciales](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html)
@@ -210,4 +221,4 @@ Y porque un edificio rehabilitado no tiene por qué ser un edificio gris, buscam
 - [Notarios y Registradores: resumen de la Ley 10/2022 de rehabilitación edificatoria y la reforma de la Ley de Propiedad Horizontal](https://www.notariosyregistradores.com/web/normas/concretas/resumen-ley-rehabilitacion-edificatoria-reforma-de-las-leyes-de-propiedad-horizontal-suelo-y-edificacion/)
 - [Sepín: la reforma de la Ley de Propiedad Horizontal por la Ley 10/2022 (08/07/2022)](https://blog.sepin.es/blog/2022/07/08/reforma-ley-propiedad-horizontal/)
 
-Este artículo es informativo. Las ayudas, sus cuantías y sus requisitos dependen de las bases de cada convocatoria, que pueden cambiar de un año a otro; la información está actualizada a 25 de noviembre de 2026. Antes de aprobar una obra, consulta las bases oficiales y cuenta con asesoramiento técnico y jurídico.
+Este artículo es informativo. Las ayudas, sus cuantías y sus requisitos dependen de las bases de cada convocatoria, que pueden cambiar de un año a otro; la información está actualizada a 13 de diciembre de 2026. Antes de aprobar una obra, consulta las bases oficiales y cuenta con asesoramiento técnico y jurídico.
