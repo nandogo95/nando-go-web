@@ -6,7 +6,9 @@
 const { fotos, alt = '', clase = '', credito = false, lang = 'es', carga = 'lazy' } = Astro.props;
 const etiqueta = lang === 'en'
   ? (fotos.length > 1 ? 'Cover photos' : 'Cover photo')
-  : (fotos.length > 1 ? 'Fotos de portada' : 'Foto de portada');
+  : lang === 'it'
+    ? 'Foto di copertina'
+    : (fotos.length > 1 ? 'Fotos de portada' : 'Foto de portada');
 const fuente = [...new Set(fotos.map((f) => f.fuente))].join(' y ');
 ---
 <figure class={`portada-azul ${clase}`}>

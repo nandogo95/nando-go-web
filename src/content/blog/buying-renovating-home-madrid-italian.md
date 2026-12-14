@@ -19,6 +19,8 @@ The essentials:
 - **Many Spanish terms have an Italian twin.** The *arras* work much like a *caparra*, and the *comunidad de propietarios* is your *condominio*.
 - **The value is in the renovation.** Many flats in central Madrid haven't been touched in decades, so have an architect see the flat before you sign.
 
+*Leggi questa guida in italiano: [Comprare e ristrutturare casa a Madrid](/blog/comprare-ristrutturare-casa-madrid/).*
+
 This guide is by Nando-Go, the architecture and interior design studio of architect Fernando González Piris in Madrid. *Parliamo italiano*: you can talk to us in Italian, as well as in Spanish, English and Turkish.
 
 ![Aerial view of the Gran Vía in Madrid with its buildings and traffic](https://images.unsplash.com/photo-1569359988423-dace26042982?w=1400&q=80&auto=format&fit=crop)
