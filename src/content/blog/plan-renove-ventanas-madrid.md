@@ -44,7 +44,7 @@ La ayuda no es un porcentaje de la obra, sino una cantidad fija por superficie d
 - **40 euros por cada motor** de los capialzados motorizados, es decir, de las cajas de persiana con motor.
 - **60 euros más por metro cuadrado** en los municipios de la Sierra Oeste afectados por los incendios del verano de 2026 que fueron declarados zona de emergencia.
 
-El extracto no fija un máximo por vivienda. La Oficina de Rehabilitación del COAM y la prensa hablan de un tope de 3.000 euros por actuación ([COAM](https://oficinarehabilitacion.coam.org/comunidad-de-madrid-nueva-convocatoria-para-el-plan-renove-de-ventanas-2027/); [Vivir Ediciones](https://vivirediciones.es/madrid-plan-renove-ventanas-ayudas-3-millones/)), el mismo que tenía la convocatoria anterior, que lo aplicaba por beneficiario y vivienda ([Fundación de la Energía, convocatoria anterior](https://fenercom.com/wp-content/uploads/2024/12/Convocatoria-Plan-Renove-Ventanas_signed.pdf)). Para llegar a 3.000 euros harían falta 25 m² de vidrio, algo que solo alcanzan viviendas grandes o con muchos ventanales.
+El extracto del BOCM no fija un máximo, pero la Comunidad de Madrid, en su nota oficial del 8 de diciembre, establece **un máximo de 3.000 euros por cada actuación**, también en la Sierra Oeste ([Comunidad de Madrid](https://www.comunidad.madrid/noticias/2026/12/08/comunidad-madrid-abre-nueva-convocatoria-ayudas-plan-renove-ventanas-dotada-3-millones-euros)). Lo recogen también la Oficina de Rehabilitación del COAM y la prensa ([COAM](https://oficinarehabilitacion.coam.org/comunidad-de-madrid-nueva-convocatoria-para-el-plan-renove-de-ventanas-2027/); [Vivir Ediciones](https://vivirediciones.es/madrid-plan-renove-ventanas-ayudas-3-millones/)). Es el mismo tope que tenía la convocatoria anterior, que lo aplicaba por beneficiario y vivienda ([Fundación de la Energía, convocatoria anterior](https://fenercom.com/wp-content/uploads/2024/12/Convocatoria-Plan-Renove-Ventanas_signed.pdf)). Para llegar a 3.000 euros harían falta 25 m² de vidrio, algo que solo alcanzan viviendas grandes o con muchos ventanales.
 
 ![Esquema de cuánto da el Plan Renove de Ventanas: 120 euros por metro cuadrado de vidrio, 40 euros por motor de persiana y 60 euros más por metro cuadrado en la Sierra Oeste, con un ejemplo de seis ventanas que suman 972,80 euros de ayuda](../../assets/blog/plan-renove-ventanas-madrid/diagrama-cuanto-da.svg)
 
@@ -233,7 +233,7 @@ Trabajamos en español, inglés, italiano y turco, y colaboramos con agentes inm
 
 ### ¿Cuánto da el Plan Renove de Ventanas 2027?
 
-120 euros por metro cuadrado de vidrio instalado, 40 euros por cada motor de capialzado motorizado y 60 euros más por metro cuadrado en los municipios de la Sierra Oeste afectados por los incendios de 2026. El COAM y la prensa hablan de un máximo de 3.000 euros por actuación.
+120 euros por metro cuadrado de vidrio instalado, 40 euros por cada motor de capialzado motorizado y 60 euros más por metro cuadrado en los municipios de la Sierra Oeste afectados por los incendios de 2026. La Comunidad de Madrid fija un máximo de 3.000 euros por cada actuación.
 
 ### ¿Cuándo se puede pedir?
 
@@ -274,6 +274,7 @@ Si las ventanas son parte de una obra mayor, aquí tienes cómo planteamos la [r
 ### Fuentes
 
 - [Extracto de la convocatoria de ayudas del Plan Renove de Ventanas de la Comunidad de Madrid](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF), BOCM n.º 295, 9 de diciembre de 2026
+- [La Comunidad de Madrid abre una nueva convocatoria de ayudas del Plan Renove Ventanas dotada con más de 3 millones de euros](https://www.comunidad.madrid/noticias/2026/12/08/comunidad-madrid-abre-nueva-convocatoria-ayudas-plan-renove-ventanas-dotada-3-millones-euros), Comunidad de Madrid, 8 de diciembre de 2026
 - [Comunidad de Madrid: nueva convocatoria para el Plan Renove de Ventanas 2027](https://oficinarehabilitacion.coam.org/comunidad-de-madrid-nueva-convocatoria-para-el-plan-renove-de-ventanas-2027/), Oficina de Rehabilitación del COAM
 - [Madrid abre una nueva convocatoria del Plan Renove Ventanas con 3,2 millones de euros](https://vivirediciones.es/madrid-plan-renove-ventanas-ayudas-3-millones/), Vivir Ediciones, 8 de diciembre de 2026
 - [Resultados del Plan Renove de Ventanas](https://www.comunidad.madrid/press-releases/download/117217), Comunidad de Madrid, 16 de julio de 2026
