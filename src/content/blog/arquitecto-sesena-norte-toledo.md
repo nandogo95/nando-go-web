@@ -93,6 +93,7 @@ Hemos escrito una serie de guías sobre la normativa de Castilla-La Mancha aplic
 - [Convertir un local o una nave en vivienda en Castilla-La Mancha](/blog/convertir-local-nave-vivienda-castilla-la-mancha/): qué se puede y cómo se tramita.
 - [Misma calle, dos leyes: Valdemoro y Seseña](/blog/valdemoro-sesena-misma-calle-dos-leyes/): qué cambia en una obra a cada lado de la frontera.
 - [Obras con declaración responsable en Castilla-La Mancha](/blog/declaracion-responsable-obras-castilla-la-mancha/): qué obras no necesitan licencia y cómo se presentan.
+- [Ayudas de vivienda en Castilla-La Mancha 2027](/blog/ayudas-vivienda-castilla-la-mancha-2027/): qué trae el Plan Estatal para comprar, construir o rehabilitar en la comarca y cómo prepararse.
 
 ## Cómo trabajamos
 
