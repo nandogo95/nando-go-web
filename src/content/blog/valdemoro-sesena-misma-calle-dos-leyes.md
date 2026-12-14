@@ -14,7 +14,7 @@ lang: es
 
 Seseña linda con Valdemoro, con Ciempozuelos y con Aranjuez. Mucha gente vive en un lado y trabaja en el otro, compra en uno y tiene a la familia en el otro, y es natural pensar que una obra se tramita igual a ambos lados. No es así. Valdemoro está en la Comunidad de Madrid y Seseña en Castilla-La Mancha, y cada comunidad tiene su propia ley urbanística.
 
-Por eso hablamos de «misma calle, dos leyes». Una ampliación que en Valdemoro se hace con una declaración responsable en Seseña necesita licencia. Un porche sin licencia que en Madrid queda fuera del alcance del ayuntamiento a los cuatro años, en Castilla-La Mancha sigue expuesto un año más. Y las leyes nuevas de vivienda de las dos comunidades, aprobadas en 2026, se parecen pero no son iguales.
+Por eso hablamos de «misma calle, dos leyes». Una ampliación que en Valdemoro se hace con una declaración responsable en Seseña necesita licencia. Un porche sin licencia queda fuera del alcance del ayuntamiento a los cinco años en Castilla-La Mancha, y en Madrid sigue expuesto un año más. Y las leyes nuevas de vivienda de las dos comunidades, aprobadas en 2026, se parecen pero no son iguales.
 
 En Nando-Go trabajamos desde nuestro estudio de Madrid y hemos hecho muchos proyectos en Seseña: legalizaciones, cambios de uso y casas de obra nueva. En esta guía comparamos, punto por punto y con fuentes, lo que cambia en una obra según el lado de la frontera en el que esté tu casa.
 
@@ -79,12 +79,12 @@ Un matiz local: el [impreso de Seseña](https://ayto-sesena.org/documentos/desca
 
 Esta es la diferencia que más pesa al comprar o vender una casa con obras sin papeles.
 
-- En la **Comunidad de Madrid**, el ayuntamiento tiene **cuatro años** desde la total terminación de las obras para restablecer la legalidad. Es un plazo de caducidad, según el [artículo 195.1 de la Ley del Suelo de Madrid](https://elderecho.com/las-medidas-de-proteccion-de-la-legalidad-urbanistica-en-la-comunidad-de-madrid-sobre-obras-construcciones-y-usos-terminados-y-sin-licencia-o-contraviniendo-esta-analisis-legal-y-jurisprudencial), y en las zonas verdes y espacios libres no hay plazo.
+- En la **Comunidad de Madrid**, el ayuntamiento tiene **seis años** desde la total terminación de las obras para restablecer la legalidad, y **quince** en suelo no urbanizable de protección. Eran cuatro hasta la Ley 7/2024, que amplió el plazo ([Garrigues](https://www.garrigues.com/es_ES/noticia/comunidad-madrid-aprueba-nueva-ley-busca-desarrollo-equilibrado-medio-ambiente-ordenacion)), y la Ley 10/2026, en vigor desde el 4 de enero de 2027, mantiene esos plazos ([Urbanismo y Arquitectura](https://urbanismoyarquitectura.com/blog-arquitectura/legalizar-obra-sin-licencia-madrid/)). En las zonas verdes y espacios libres no hay plazo ([El Derecho](https://elderecho.com/las-medidas-de-proteccion-de-la-legalidad-urbanistica-en-la-comunidad-de-madrid-sobre-obras-construcciones-y-usos-terminados-y-sin-licencia-o-contraviniendo-esta-analisis-legal-y-jurisprudencial)).
 - En **Castilla-La Mancha**, el plazo es de **cinco años**, y de **ocho** si es una construcción de nueva planta en suelo rústico. No hay plazo en suelo rústico de especial protección, dominio público y bienes catalogados ([artículo 182 del TRLOTAU](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/)).
 
-![Comparación de plazos para que el ayuntamiento actúe contra una obra terminada sin licencia: cuatro años en Madrid, cinco en Castilla-La Mancha y ocho para construcciones nuevas en suelo rústico de Castilla-La Mancha](../../assets/blog/valdemoro-sesena-misma-calle-dos-leyes/diagrama-plazos.svg)
+![Comparación de plazos para que el ayuntamiento actúe contra una obra terminada sin licencia: seis años en Madrid, cinco en Castilla-La Mancha y ocho para construcciones nuevas en suelo rústico de Castilla-La Mancha](../../assets/blog/valdemoro-sesena-misma-calle-dos-leyes/diagrama-plazos.svg)
 
-<p class="pie-foto">Esquema: Nando-Go, a partir del artículo 195 de la Ley 9/2001 de Madrid, según <a href="https://elderecho.com/las-medidas-de-proteccion-de-la-legalidad-urbanistica-en-la-comunidad-de-madrid-sobre-obras-construcciones-y-usos-terminados-y-sin-licencia-o-contraviniendo-esta-analisis-legal-y-jurisprudencial">El Derecho</a>, y del artículo 182 del TRLOTAU.</p>
+<p class="pie-foto">Esquema: Nando-Go, a partir de la Ley 9/2001 de Madrid tras la reforma de la Ley 7/2024, según <a href="https://www.garrigues.com/es_ES/noticia/comunidad-madrid-aprueba-nueva-ley-busca-desarrollo-equilibrado-medio-ambiente-ordenacion">Garrigues</a>, y del artículo 182 del TRLOTAU.</p>
 
 En los dos lados, pasado el plazo la obra **no se vuelve legal**: queda en una situación asimilada a fuera de ordenación, que limita las obras que se pueden hacer después. Y en Madrid, cualquier obra de consolidación, reforma o aumento de volumen sobre lo ilegal reabre el plazo. Lo explicamos para el lado de Toledo en [cómo legalizar una obra en Seseña y Castilla-La Mancha](/blog/legalizar-vivienda-sesena-castilla-la-mancha/).
 
@@ -123,7 +123,7 @@ Si estás buscando casa entre Valdemoro, Seseña, Ciempozuelos o Esquivias, esta
 
 1. **Confirma el municipio.** En las zonas limítrofes, mira en el Catastro en qué término municipal está la parcela. Es lo que decide la ley que se aplica.
 2. **Compara escritura, catastro y realidad.** Si la casa tiene más metros o un porche que no aparece en los papeles, hay obras sin licencia.
-3. **Calcula el plazo con la ley correcta.** Cuatro años en Madrid, cinco u ocho en Castilla-La Mancha, desde que se terminó la obra, no desde la compra.
+3. **Calcula el plazo con la ley correcta.** Seis años en Madrid (quince en suelo no urbanizable protegido), cinco u ocho en Castilla-La Mancha, desde que se terminó la obra, no desde la compra.
 4. **Pide un informe urbanístico** si quieres ampliar, dividir la parcela o cambiar el uso de un local.
 5. **Pregunta por los tributos** del municipio si vas a hacer obra.
 
@@ -150,7 +150,7 @@ Porque Seseña está en Castilla-La Mancha y Valdemoro en la Comunidad de Madrid
 
 ### ¿Cuánto tiempo tiene el ayuntamiento para actuar contra una obra sin licencia en Valdemoro?
 
-Cuatro años desde la total terminación de las obras, según el artículo 195.1 de la Ley del Suelo de Madrid. En zonas verdes y espacios libres no hay plazo.
+Seis años desde la total terminación de las obras, y quince en suelo no urbanizable de protección. Eran cuatro hasta que la Ley 7/2024 amplió el plazo, y la Ley 10/2026 lo mantiene. En zonas verdes y espacios libres no hay plazo.
 
 ### ¿Y en Seseña?
 

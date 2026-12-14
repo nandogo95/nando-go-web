@@ -1,7 +1,7 @@
 // Recuadro «Escríbenos» de las entradas del blog: el lector escribe su mensaje y
 // llega por correo a `estudio.email` (src/data/estudio.js).
 //
-// Dónde sale: justo antes del título «Fuentes» (o «Sources» en inglés) de cada
+// Dónde sale: justo antes del título «Fuentes» («Sources» en inglés, «Fonti» en italiano) de cada
 // entrada. Lo coloca src/plugins/escribenos-antes-de-fuentes.mjs al convertir el
 // .md en página; si una entrada no tiene «Fuentes», sale al final del texto.
 // El envío sin salir de la página está en src/components/Escribenos.astro.
@@ -43,6 +43,21 @@ export const textosEscribenos = {
     gracias: 'Message sent. Thank you: we will reply by email soon.',
     error: 'The message could not be sent. Please write to us directly at ',
     asunto: 'Message from the blog',
+  },
+  it: {
+    titulo: 'Scrivici',
+    intro: 'Hai una domanda su questo articolo o un progetto in mente? Scrivici qui e ti risponderemo via email.',
+    nombre: 'Nome',
+    email: 'Email',
+    telefono: 'Telefono (facoltativo)',
+    mensaje: 'Messaggio',
+    acepto: 'Accetto che NANDO-GO usi questi dati per rispondermi.',
+    legal: `I tuoi dati vengono usati solo per rispondere al tuo messaggio. Titolare del trattamento: ${estudio.nombre} (NANDO-GO). Il messaggio arriva alla nostra casella di posta tramite il servizio FormSubmit. Per chiederne la cancellazione o esercitare gli altri tuoi diritti, scrivi a `,
+    enviar: 'Invia messaggio',
+    enviando: 'Invio in corso…',
+    gracias: 'Messaggio inviato. Grazie: ti risponderemo presto via email.',
+    error: 'Non è stato possibile inviare il messaggio. Scrivici direttamente a ',
+    asunto: 'Messaggio dal blog',
   },
 };
 
