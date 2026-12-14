@@ -18,7 +18,7 @@ Lo nuevo es lo que pasa dos meses después. El 4 de enero de 2027 entra en vigor
 
 <p class="pie-foto">Fachadas, cornisas y balcones son lo primero que mira la inspección. Foto: <a href="https://unsplash.com/photos/a-red-and-white-building-with-balconies-and-windows-LaAXirQ6s6Q">Juan Domenech</a> / Unsplash</p>
 
-En esta guía explicamos qué edificios de la ciudad de Madrid están obligados en 2027, qué revisa la inspección, qué pasa según el resultado, cómo encaja el IEE y qué hacer si el informe sale desfavorable. Es una guía para propietarios, presidentes de comunidad y administradores de fincas, escrita desde el punto de vista de un estudio de arquitectura que entra en juego justo cuando la inspección encuentra algo.
+En esta guía explicamos qué edificios de la ciudad de Madrid están obligados en 2027, qué revisa la inspección, qué pasa según el resultado, cómo encaja el IEE y qué hacer si el informe sale desfavorable. Es una guía para propietarios, presidentes de comunidad y administradores de fincas, escrita por un estudio de arquitectura que redacta y firma la ITE y el IEE, y que también se ocupa de las obras cuando la inspección encuentra algo.
 
 ## ¿Le toca a tu edificio en 2027?
 
@@ -89,7 +89,7 @@ Explicamos el resto de cambios de la ley en [la nueva Ley del Suelo de Madrid](/
 
 ## Quién la encarga, quién la firma y cómo se prepara
 
-La obligación es de los **propietarios del edificio**, que en un edificio de viviendas significa la comunidad. El encargo lo aprueba la junta y lo gestiona el administrador o el presidente. La firma un **técnico competente**, que redacta el informe y lo presenta al Ayuntamiento.
+La obligación es de los **propietarios del edificio**, que en un edificio de viviendas significa la comunidad. El encargo lo aprueba la junta y lo gestiona el administrador o el presidente. La firma un **técnico competente**, que redacta el informe y lo presenta al Ayuntamiento. En Nando-Go redactamos y firmamos la ITE y el IEE.
 
 Para que la inspección vaya bien y no haya sorpresas en el presupuesto, conviene preparar:
 
@@ -211,13 +211,13 @@ No revisa cada vivienda, sino el edificio: estructura, fachadas, cubiertas e ins
 
 Se puede vender, pero el comprador lo verá en la documentación de la comunidad, y las derramas pendientes entran en la negociación. Lo contamos en [la revisión técnica antes de comprar un piso](/blog/revisar-piso-antes-de-comprar-madrid/).
 
-## ¿La inspección ha salido desfavorable? Hablemos de las obras
+## ¿Os toca la ITE o ha salido desfavorable? Hablemos
 
-Cuando un informe pide obras, la comunidad necesita a alguien que las defina, las tramite y las vigile, y que piense si de paso conviene mejorar algo más. Leemos el informe con vosotros, proponemos las obras por prioridad, tramitamos el permiso y buscamos las ayudas que encajen. Atendemos en español, inglés, italiano y turco.
+Redactamos y firmamos la ITE y el IEE de vuestro edificio. Y cuando un informe pide obras, la comunidad necesita a alguien que las defina, las tramite y las vigile, y que piense si de paso conviene mejorar algo más. Leemos el informe con vosotros, proponemos las obras por prioridad, tramitamos el permiso y buscamos las ayudas que encajen. Atendemos en español, inglés, italiano y turco.
 
 Si además vas a reformar tu vivienda, aquí tienes cómo trabajamos la [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
-<p class="entrada-cta"><a href="/#contact">Cuéntanos qué dice tu ITE</a></p>
+<p class="entrada-cta"><a href="/#contact">Pide presupuesto para vuestra ITE o IEE</a></p>
 
 ### Fuentes
 
