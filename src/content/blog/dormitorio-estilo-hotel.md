@@ -225,13 +225,13 @@ En general, sí, si hay un conducto de extracción y una bajante a una distancia
 
 Cambiando la ventana por una con buen aislamiento acústico y resolviendo el cajón de la persiana. En obra nueva, el Código Técnico fija un aislamiento mínimo de la fachada según el ruido de la calle.
 
-## ¿Vas a reformar tu dormitorio?
+## ¿Quieres un dormitorio de hotel en casa?
 
-Las ideas de un hotel funcionan mejor cuando se piensan antes de la obra: dónde va cada luz, por dónde ventila el baño, qué ventana necesita la calle. Cuéntanos cómo es tu casa y lo vemos juntos.
+Las ideas de un hotel funcionan mejor cuando se piensan antes de la obra: dónde va cada luz, por dónde ventila el baño, qué ventana necesita la calle. En Nando-Go hacemos el interiorismo de viviendas junto con la arquitectura: diseñamos el dormitorio, del cabecero a la luz, y tramitamos la obra que haga falta. Cuéntanos cómo es tu casa y lo vemos juntos.
 
 Si el dormitorio forma parte de una reforma de toda la casa, lo explicamos en la página de [reforma integral de pisos en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
-<p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una primera valoración de tu reforma</a></p>
+<p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una primera valoración de tu dormitorio</a></p>
 
 ### Fuentes
 
