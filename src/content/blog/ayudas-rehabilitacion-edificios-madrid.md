@@ -14,7 +14,7 @@ Entre 2022 y 2026, muchas comunidades de Madrid rehabilitaron fachadas, cubierta
 
 Pero eso no significa que se acaben las ayudas. Significa que cambian de manos y de calendario:
 
-- El **Plan Estatal de Vivienda 2026-2030**, aprobado por el [Real Decreto 326/2026, de 22 de abril](https://www.boe.es/eli/es/rd/2026/04/22/326), moviliza 7.000 millones de euros e incluye una línea específica para la rehabilitación edificatoria, la accesibilidad y la renovación urbana. Lo gestionan las comunidades autónomas, y en julio de 2026 el Ministerio envió a las comunidades la documentación para pagar la primera anualidad, de 800 millones ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)).
+- El **Plan Estatal de Vivienda 2026-2030**, aprobado por el [Real Decreto 326/2026, de 22 de abril](https://www.boe.es/eli/es/rd/2026/04/22/326), moviliza 7.000 millones de euros e incluye una línea específica para la rehabilitación edificatoria, la accesibilidad y la renovación urbana. Lo gestionan las comunidades autónomas, y en julio de 2026 el Ministerio envió a las comunidades la documentación para pagar la primera anualidad, de 800 millones ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)). El 17 de diciembre de 2026, el BOE publicó el convenio con la Comunidad de Madrid: 1.113 millones de euros hasta 2030, de los que más de 287 millones van a rehabilitar edificios y barrios ([BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26467); [Qué!](https://www.que.es/2026/12/17/vivienda-asequible-madrid-pacto-1113-millones/)).
 - El Ayuntamiento de Madrid mantiene su **Plan Rehabilita**, que en 2026 contó con 50 millones de euros y un plazo de solicitud del 3 de junio al 30 de septiembre. Desde 2020, el programa ha llegado a más de 2.400 edificios y unas 110.000 viviendas ([Madrid Informa](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)). Para la convocatoria de 2027, el presupuesto municipal le reserva 55 millones de euros, cinco más que en 2026 ([La Cerca](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)).
 - La Comunidad de Madrid ha abierto una nueva convocatoria del **Plan Renove de Ventanas**, que por primera vez admite a las comunidades de propietarios para cambiar los acristalamientos de las zonas comunes. Da 120 euros por metro cuadrado de vidrio y las solicitudes se presentan del 13 de enero al 31 de agosto de 2027 ([BOCM n.º 295](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/09/BOCM-20261209-17.PDF)). Lo contamos en nuestra guía del [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/).
 - La **deducción del 60 % en el IRPF** por obras de rehabilitación energética en edificios residenciales sigue disponible para obras realizadas hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-rehabilitacion-energetica.html)).
@@ -25,12 +25,12 @@ Por eso este artículo no es una lista de ayudas, que cambian cada año, sino un
 
 ## El mapa de ayudas: quién da qué en Madrid
 
-Un edificio de la ciudad de Madrid puede combinar, según el caso y las bases de cada convocatoria, ayudas de tres administraciones y una ventaja fiscal. Este es el panorama a mediados de diciembre de 2026:
+Un edificio de la ciudad de Madrid puede combinar, según el caso y las bases de cada convocatoria, ayudas de tres administraciones y una ventaja fiscal. Este es el panorama a 18 de diciembre de 2026:
 
 | Administración | Ayuda | Qué financia | Estado (diciembre de 2026) |
 | --- | --- | --- | --- |
 | Ayuntamiento de Madrid | Plan Rehabilita | Accesibilidad, eficiencia energética, conservación, salubridad (incluida la retirada de amianto), seguridad de uso y, como novedad de 2026, mejora estética de fachada | Convocatoria 2026 cerrada el 30 de septiembre; el presupuesto de 2027 reserva 55 millones para la próxima, con bases y plazo aún sin publicar |
-| Comunidad de Madrid con fondos del Estado | Plan Estatal de Vivienda 2026-2030 | Rehabilitación de edificios y viviendas: estructura, accesibilidad, eficiencia energética y ayuda adicional en edificios protegidos o cascos históricos | Plan aprobado; fondos transferidos a las comunidades; convocatorias regionales pendientes |
+| Comunidad de Madrid con fondos del Estado | Plan Estatal de Vivienda 2026-2030 | Rehabilitación de edificios y viviendas: estructura, accesibilidad, eficiencia energética y ayuda adicional en edificios protegidos o cascos históricos; regeneración de barrios | Convenio con la Comunidad publicado en el BOE el 17 de diciembre de 2026; convocatorias de la Comunidad aún sin fecha |
 | Comunidad de Madrid con fondos europeos | Programas PRTR (Next Generation) | Rehabilitación energética de edificios y viviendas, libro del edificio y proyectos | Plazos cerrados |
 | Comunidad de Madrid (Fundación de la Energía) | Plan Renove de Ventanas | Sustitución de ventanas en viviendas y, por primera vez, en zonas comunes de edificios residenciales: 120 € por m² de vidrio | Solicitudes del 13 de enero al 31 de agosto de 2027, por orden de llegada |
 | Agencia Tributaria | Deducción del 60 % en el IRPF | Obras de rehabilitación energética en edificios residenciales | Vigente para obras hasta el 31 de diciembre de 2027 |
@@ -50,6 +50,24 @@ La Comunidad de Madrid publicó el 9 de diciembre de 2026 una nueva convocatoria
 El nuevo plan estatal es el gran instrumento de los próximos años. Según la nota del Ministerio de Vivienda de julio de 2026, las ayudas a la rehabilitación llegan hasta 8.000 euros por vivienda para actuaciones estructurales, hasta 13.000 euros para accesibilidad y hasta 20.500 euros para rehabilitación energética, según la reducción de consumo, el tamaño de la vivienda y el coste. Las viviendas en cascos históricos o con protección patrimonial pueden sumar hasta 30.000 euros adicionales, y el propio Ministerio pone el ejemplo de hasta 50.000 euros por vivienda cuando se combinan estructura, accesibilidad y eficiencia en un casco histórico ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)).
 
 La clave es que **la convocatoria la hace la Comunidad de Madrid**, con sus propias bases y plazos. Por eso hay que estar atento al Boletín Oficial de la Comunidad de Madrid y a la web de vivienda de la Comunidad.
+
+#### El convenio con la Comunidad de Madrid, ya en el BOE
+
+El paso que faltaba llegó el 17 de diciembre de 2026, cuando el BOE publicó el convenio entre el Ministerio de Vivienda y la Comunidad de Madrid para aplicar el plan en la región, firmado el 4 de diciembre ([BOE](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26467)). Suma 1.113 millones de euros hasta 2030: el Estado pone 667,8 millones, de los que 127,2 millones ya se transfirieron para 2026, y la Comunidad aporta hasta 445,2 millones ([Crónica Norte](https://www.cronicanorte.es/madrid-vivienda-plan/255254); [aquí.madrid](https://aqui.madrid/revista-de-prensa-17dic2026)).
+
+Según el reparto por programas que publicó Qué! a partir del convenio, la rehabilitación se lleva más de 287 millones ([Qué!](https://www.que.es/2026/12/17/vivienda-asequible-madrid-pacto-1113-millones/)):
+
+| Programa | Importe | Viviendas previstas | Ayuda media por vivienda |
+| --- | --- | --- | --- |
+| Rehabilitación integral de edificios | 133,6 millones | 8.905 | 15.000 euros |
+| Regeneración urbana y rural | 143,6 millones | 7.977 | 18.000 euros |
+| Edificios con protección patrimonial | 10 millones | 5.000 | — |
+
+Son medias y previsiones: la ayuda de cada edificio dependerá de la obra, de los topes por vivienda del plan y de las bases que publique la Comunidad. La gestión es autonómica: la Comunidad convocará, resolverá y pagará, y el convenio no fija todavía fechas para las convocatorias ([Qué!](https://www.que.es/2026/12/17/vivienda-asequible-madrid-pacto-1113-millones/)).
+
+#### Cinco barrios candidatos a regeneración urbana
+
+El mismo 17 de diciembre, la Junta de Gobierno del Ayuntamiento delimitó cinco zonas para pedir su inclusión en la línea de regeneración y renovación urbana del plan: la Colonia Experimental (Villaverde), Puerto Chico (Latina), la Meseta y el Poblado Dirigido de Orcasitas (Usera), Gran San Blas-Simancas (San Blas-Canillejas) y el Poblado Dirigido de Fuencarral. Suman unas 878 viviendas: 78 en la Colonia Experimental y unas 200 en cada una de las demás ([Gacetín Madrid](https://gacetinmadrid.com/2026/12/17/madrid-cinco-zonas-regeneracion-plan-estatal-vivienda-202630/); [Madrid Actual](https://www.madridactual.es/noticias-regionales/madrid-ciudad/madrid-zonas-ayudas-regeneracion-20261218-8134426.html)). Es el primer trámite: ahora la Comunidad debe enviar las propuestas al Ministerio. Si tu edificio está en uno de esos barrios, lo explicamos en nuestra guía de las [zonas de regeneración urbana en Madrid](/blog/zonas-regeneracion-urbana-madrid/).
 
 ### Lo que enseñan los programas europeos que ya han cerrado
 
@@ -167,11 +185,11 @@ Es la pregunta que bloquea muchas juntas, y tiene más respuestas de las que par
 
 ### ¿Qué ayudas hay para rehabilitar un edificio en Madrid en 2027?
 
-Las principales son el Plan Rehabilita del Ayuntamiento de Madrid, que tiene 55 millones de euros en el presupuesto municipal de 2027; las ayudas del Plan Estatal de Vivienda 2026-2030, que convocará la Comunidad de Madrid; y la deducción del 60 % en el IRPF para obras de rehabilitación energética hechas hasta el 31 de diciembre de 2027. Para las ventanas de las zonas comunes, la comunidad puede pedir el Plan Renove de Ventanas de la Comunidad de Madrid entre el 13 de enero y el 31 de agosto de 2027. Los programas europeos Next Generation de la Comunidad ya han cerrado sus plazos.
+Las principales son el Plan Rehabilita del Ayuntamiento de Madrid, que tiene 55 millones de euros en el presupuesto municipal de 2027; las ayudas del Plan Estatal de Vivienda 2026-2030, cuyo convenio con la Comunidad de Madrid se publicó en el BOE el 17 de diciembre de 2026 y que convocará la Comunidad; y la deducción del 60 % en el IRPF para obras de rehabilitación energética hechas hasta el 31 de diciembre de 2027. Para las ventanas de las zonas comunes, la comunidad puede pedir el Plan Renove de Ventanas de la Comunidad de Madrid entre el 13 de enero y el 31 de agosto de 2027. Los programas europeos Next Generation de la Comunidad ya han cerrado sus plazos.
 
 ### ¿Cuánto dinero se puede conseguir por vivienda?
 
-Depende de la convocatoria y de la obra. Como referencia, el Plan Estatal 2026-2030 anuncia hasta 8.000 euros por vivienda para actuaciones estructurales, hasta 13.000 para accesibilidad y hasta 20.500 para rehabilitación energética, con hasta 30.000 euros adicionales en cascos históricos o edificios protegidos ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)). Las cifras definitivas las fijarán las bases de la Comunidad de Madrid.
+Depende de la convocatoria y de la obra. Como referencia, el Plan Estatal 2026-2030 anuncia hasta 8.000 euros por vivienda para actuaciones estructurales, hasta 13.000 para accesibilidad y hasta 20.500 para rehabilitación energética, con hasta 30.000 euros adicionales en cascos históricos o edificios protegidos ([La Moncloa](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)). Las cifras definitivas las fijarán las bases de la Comunidad de Madrid. Como orientación, el convenio con Madrid prevé una ayuda media de 15.000 euros por vivienda en rehabilitación integral de edificios y de 18.000 euros en regeneración urbana ([Qué!](https://www.que.es/2026/12/17/vivienda-asequible-madrid-pacto-1113-millones/)).
 
 ### ¿Qué mayoría necesita la junta para aprobar la obra y pedir las ayudas?
 
@@ -193,6 +211,10 @@ Sí. La solicitud de préstamos o financiación para obras de eficiencia energé
 
 Participan en la obra según su cuota y, en las convocatorias que lo prevén, también en la ayuda: los programas europeos de la Comunidad fijaban un importe por metro cuadrado para locales y otros usos. Hay que comprobar en cada convocatoria qué porcentaje de la superficie debe ser residencial.
 
+### ¿Mi barrio está en una zona de regeneración urbana?
+
+El 17 de diciembre de 2026 el Ayuntamiento propuso cinco: Colonia Experimental (Villaverde), Puerto Chico (Latina), Meseta y Poblado Dirigido de Orcasitas (Usera), Gran San Blas-Simancas (San Blas-Canillejas) y Poblado Dirigido de Fuencarral. Todavía tienen que pasar por la Comunidad y el Ministerio ([Gacetín Madrid](https://gacetinmadrid.com/2026/12/17/madrid-cinco-zonas-regeneracion-plan-estatal-vivienda-202630/)). Lo explicamos en nuestra guía de las [zonas de regeneración urbana](/blog/zonas-regeneracion-urbana-madrid/).
+
 ### ¿Cuándo hay que empezar a prepararse?
 
 Ya. Entre el diagnóstico, las juntas y el proyecto pasan varios meses, y las convocatorias suelen estar abiertas poco tiempo. Las comunidades que llegan con todo preparado son las que consiguen la ayuda.
@@ -209,6 +231,12 @@ Y porque un edificio rehabilitado no tiene por qué ser un edificio gris, buscam
 
 - [Real Decreto 326/2026, de 22 de abril, por el que se regula el Plan Estatal de Vivienda 2026-2030 (BOE)](https://www.boe.es/eli/es/rd/2026/04/22/326)
 - [La Moncloa: el Ministerio de Vivienda remite a las comunidades autónomas la documentación para pagar los primeros 800 millones del Plan Estatal de Vivienda 2026-2030 (08/07/2026)](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/vivienda-agenda-urbana/Paginas/2026/080726-plan-estatal-vivienda-ccaa.aspx)
+- [BOE, 17/12/2026: Resolución de 9 de diciembre de 2026 por la que se publica el Convenio con la Comunidad de Madrid para la ejecución del Plan Estatal de Vivienda 2026-2030](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26467)
+- [Qué!: el Gobierno y la Comunidad pactan 1.113 millones para vivienda en Madrid (17/12/2026)](https://www.que.es/2026/12/17/vivienda-asequible-madrid-pacto-1113-millones/)
+- [Crónica Norte: Madrid recibe más de 127 millones del nuevo Plan Estatal de Vivienda (02/09/2026)](https://www.cronicanorte.es/madrid-vivienda-plan/255254)
+- [aquí.madrid: revista de prensa del 17 de diciembre de 2026](https://aqui.madrid/revista-de-prensa-17dic2026)
+- [Gacetín Madrid: Madrid delimita cinco zonas de regeneración urbana para el Plan Estatal de Vivienda (17/12/2026)](https://gacetinmadrid.com/2026/12/17/madrid-cinco-zonas-regeneracion-plan-estatal-vivienda-202630/)
+- [Madrid Actual: Madrid propone cinco zonas para las ayudas de regeneración (18/12/2026)](https://www.madridactual.es/noticias-regionales/madrid-ciudad/madrid-zonas-ayudas-regeneracion-20261218-8134426.html)
 - [Madrid Informa: Plan Rehabilita Madrid, ayudas para edificios 2026 (30/08/2026)](https://madridinforma.es/plan-rehabilita-madrid-ayudas-edificios-2026/)
 - [Ayuntamiento de Madrid: guía rápida del Plan Rehabilita 2026](https://sede.madrid.es/UnidadesDescentralizadas/ViviendaWeb/PLANREHABILITAMADRID2026/Ficheros/GuiaRapidaPlanRehabilita2026.pdf)
 - [La Cerca: el Área de Políticas de Vivienda contará en 2027 con el mayor presupuesto (04/12/2026)](https://www.lacerca.com/noticias/madrid/area-politicas-vivienda-contara-2027-mayor-areas-gobierno-840076-1.html)
@@ -221,4 +249,4 @@ Y porque un edificio rehabilitado no tiene por qué ser un edificio gris, buscam
 - [Notarios y Registradores: resumen de la Ley 10/2022 de rehabilitación edificatoria y la reforma de la Ley de Propiedad Horizontal](https://www.notariosyregistradores.com/web/normas/concretas/resumen-ley-rehabilitacion-edificatoria-reforma-de-las-leyes-de-propiedad-horizontal-suelo-y-edificacion/)
 - [Sepín: la reforma de la Ley de Propiedad Horizontal por la Ley 10/2022 (08/07/2022)](https://blog.sepin.es/blog/2022/07/08/reforma-ley-propiedad-horizontal/)
 
-Este artículo es informativo. Las ayudas, sus cuantías y sus requisitos dependen de las bases de cada convocatoria, que pueden cambiar de un año a otro; la información está actualizada a 13 de diciembre de 2026. Antes de aprobar una obra, consulta las bases oficiales y cuenta con asesoramiento técnico y jurídico.
+Este artículo es informativo. Las ayudas, sus cuantías y sus requisitos dependen de las bases de cada convocatoria, que pueden cambiar de un año a otro; la información está actualizada a 18 de diciembre de 2026. Antes de aprobar una obra, consulta las bases oficiales y cuenta con asesoramiento técnico y jurídico.
