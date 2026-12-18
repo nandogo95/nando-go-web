@@ -6,6 +6,8 @@ import Base from '../../layouts/Base.astro';
 import Escribenos from '../../components/Escribenos.astro';
 import PortadaAzul from '../../components/PortadaAzul.astro';
 import FiltroAzul from '../../components/FiltroAzul.astro';
+import Relacionadas from '../../components/Relacionadas.astro';
+import { articulo, migas } from '../../data/esquema.js';
 import { entradasBlog, fechaCorta } from '../../data/blog.js';
 
 export async function getStaticPaths() {
@@ -18,8 +20,21 @@ const d = e.data;
 // La marca va detrás del título solo si cabe en los 60 caracteres que muestra Google.
 const base = d.tituloSeo ?? d.titulo;
 const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base;
+const url = new URL(Astro.url.pathname, Astro.site).href;
+// Imagen para Google y redes: la portada, la primera foto de stock si la portada es azul
+// o, si no hay ninguna, la primera foto del texto (los diagramas .svg no valen para redes).
+const fotoTexto = e.body?.match(/!\[[^\]]*\]\((https:\/\/[^)\s]+)\)/)?.[1];
+const imagen = d.portada ? new URL(d.portada.src, Astro.site).href : (d.portadaFotos?.[0]?.src ?? fotoTexto);
+const datos = [
+  articulo({ titulo: d.titulo, descripcion: d.descripcion, fecha: d.fecha, actualizado: d.actualizado, lang: d.lang, url, imagen }),
+  migas([['Blog', '/blog/'], [d.tituloCorto ?? d.titulo, Astro.url.pathname]]),
+];
+const otra = d.traduccion && (await entradasBlog()).find((x) => x.id === d.traduccion);
+const alternos = otra
+  ? [{ lang: d.lang, href: url }, { lang: otra.data.lang, href: new URL(`/blog/${otra.id}/`, Astro.site).href }]
+  : [];
 ---
-<Base title={titulo} description={d.descripcion} image={d.portada?.src} lang={d.lang}>
+<Base title={titulo} description={d.descripcion} image={imagen} lang={d.lang} datos={datos} alternos={alternos} tipo="article">
   <article class="entrada">
     <header class="entrada-cabecera">
       <p class="entrada-meta">
@@ -36,6 +51,7 @@ const titulo = `${base} · NANDO-GO`.length <= 60 ? `${base} · NANDO-GO` : base
     </div>
     {/* El recuadro «Escríbenos» va dentro del texto, antes de las Fuentes (src/data/escribenos.js); esto añade el envío. */}
     <Escribenos />
+    <Relacionadas entrada={e} />
     <p class="siguiente"><a href="/blog/">← Blog</a></p>
     {d.portadaFotos && <FiltroAzul />}
   </article>

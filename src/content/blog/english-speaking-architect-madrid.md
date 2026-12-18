@@ -2,7 +2,7 @@
 titulo: "English-speaking architect in Madrid: how renovating a flat works when you don't speak Spanish"
 tituloCorto: 'English-speaking architect in Madrid'
 tituloSeo: 'English-speaking architect in Madrid'
-descripcion: 'How renovating a flat in Madrid works for foreigners: permits, the community of owners, budgets, VAT and timings, explained by an English-speaking studio.'
+descripcion: 'How renovating a flat in Madrid works for foreigners: permits, community of owners, budgets, VAT and timings. We speak English, Italian and Turkish.'
 fecha: 2026-11-30T10:20:00Z
 categoria: 'Renovations'
 lang: en

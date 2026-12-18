@@ -6,6 +6,7 @@ import { render } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import { listaServicios } from '../../data/servicios.js';
 import { proyectos } from '../../data/proyectos.js';
+import { migas, servicio } from '../../data/esquema.js';
 
 export async function getStaticPaths() {
   const servicios = await listaServicios();
@@ -15,8 +16,16 @@ const { s } = Astro.props;
 const { Content } = await render(s);
 const d = s.data;
 const relacionados = d.proyectos.map((slug) => proyectos.find((p) => p.slug === slug)).filter(Boolean);
+const url = new URL(Astro.url.pathname, Astro.site).href;
+const zonas = s.id === 'legalizacion-obras-sin-licencia'
+  ? ['Madrid', 'Seseña', 'Illescas', 'Esquivias', 'Yeles', 'Borox', 'Ugena', 'Carranque', 'Casarrubios del Monte']
+  : ['Madrid'];
+const datos = [
+  servicio({ nombre: d.titulo, descripcion: d.descripcion, url, zonas }),
+  migas([['Servicios', '/servicios/'], [d.nombre, Astro.url.pathname]]),
+];
 ---
-<Base title={d.tituloSeo} description={d.descripcion} image={relacionados[0]?.fotos[0]?.src} lang="es">
+<Base title={d.tituloSeo} description={d.descripcion} image={relacionados[0]?.fotos[0]?.src} lang="es" datos={datos}>
   <article class="entrada servicio">
     <header class="entrada-cabecera">
       <p class="entrada-meta"><a href="/servicios/" lang="en">Services</a><span lang="en">{d.nombreEn}</span></p>
