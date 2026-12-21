@@ -228,6 +228,8 @@ Torrelodones, con más de 15.000 habitantes, podrá aprobar su propio Plan Estra
 - [Árboles en la parcela: cómo construir en Torrelodones sin talar de más](/blog/arboles-parcela-construir-torrelodones/)
 - [Cuánto cuesta construir una casa en Torrelodones](/blog/cuanto-cuesta-construir-casa-torrelodones/)
 
+Y en otros municipios de la sierra: [construir una casa en Galapagar](/blog/construir-casa-galapagar/), [en Hoyo de Manzanares](/blog/construir-casa-hoyo-de-manzanares/) y [en Collado Villalba](/blog/construir-casa-collado-villalba/).
+
 ## ¿Qué cabe en tu parcela? Te lo decimos antes de que compres
 
 Saber leer una ordenanza es la mitad del trabajo; la otra mitad es convertir esos números en una casa que funcione en ese terreno, con esa orientación y esos árboles. En Nando-Go estudiamos la parcela, sus normas y sus afecciones, y te decimos qué casa cabe antes de que firmes. Después la diseñamos contigo, con espacios rompedores, y tramitamos la licencia. Si todavía estás buscando, trabajamos con colaboradores inmobiliarios y podemos revisar contigo varias parcelas. Atendemos en español, inglés, italiano y turco.

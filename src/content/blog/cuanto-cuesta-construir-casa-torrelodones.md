@@ -250,6 +250,8 @@ El 0,45 % del valor catastral desde 2026, con una bonificación del 35 % si la c
 - [Construir en el Parque Regional: qué se puede hacer en Torrelodones](/blog/construir-parque-regional-torrelodones/)
 - [Árboles en la parcela: cómo construir en Torrelodones sin talar de más](/blog/arboles-parcela-construir-torrelodones/)
 
+Y en otros municipios de la sierra: [construir una casa en Galapagar](/blog/construir-casa-galapagar/), [en Hoyo de Manzanares](/blog/construir-casa-hoyo-de-manzanares/) y [en Collado Villalba](/blog/construir-casa-collado-villalba/).
+
 ## ¿Quieres saber cuánto costará tu casa? Empecemos por la parcela
 
 El presupuesto de una casa se gana o se pierde en las primeras decisiones: qué parcela, qué tamaño, dónde va el sótano, cómo se orienta. En Nando-Go estudiamos tu parcela, te decimos qué casa cabe y te ayudamos a ajustar el proyecto a tu presupuesto, con espacios rompedores y un proyecto de ejecución completo para comparar ofertas. Tramitamos la licencia y te acompañamos en los números. Atendemos en español, inglés, italiano y turco.

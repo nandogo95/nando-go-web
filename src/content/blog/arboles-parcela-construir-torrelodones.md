@@ -205,6 +205,8 @@ La ley obliga a intentar el trasplante cuando una obra afecta a un árbol proteg
 - [Construir en el Parque Regional: qué se puede hacer en Torrelodones](/blog/construir-parque-regional-torrelodones/)
 - [Cuánto cuesta construir una casa en Torrelodones](/blog/cuanto-cuesta-construir-casa-torrelodones/)
 
+Y en otros municipios de la sierra: [construir una casa en Galapagar](/blog/construir-casa-galapagar/), [en Hoyo de Manzanares](/blog/construir-casa-hoyo-de-manzanares/) y [en Collado Villalba](/blog/construir-casa-collado-villalba/).
+
 ## ¿Tu parcela tiene árboles? Hagamos que sumen
 
 Los árboles de una parcela de Torrelodones pueden ser un problema o el mejor punto de partida para una casa. En Nando-Go los situamos desde el primer día, proyectamos la casa a su alrededor y, si alguno tiene que moverse, tramitamos el trasplante o la tala con su justificación y la licencia. Diseñamos espacios rompedores que aprovechan la sombra, la vista y el carácter de cada ejemplar. Atendemos en español, inglés, italiano y turco.
