@@ -145,7 +145,7 @@ Después de muchos proyectos, hay errores que vemos repetirse:
 
 ### Viviendas
 
-En una vivienda, el interiorismo empieza por cómo vive cada familia. No es lo mismo un piso para una pareja que teletrabaja que para una familia con niños o para una persona mayor. En Madrid, además, el tipo de edificio condiciona mucho: una finca clásica con techos altos y suelos originales, un piso de los años sesenta con pasillo largo y terraza, una vivienda de obra nueva con planta abierta. Lo explicamos en nuestra guía de [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/), y si buscas color, en la de [Aqua Splash, el color Pantone de 2027](/blog/aqua-splash-color-pantone-decoracion/).
+En Nando-Go hacemos interiorismo de viviendas, y en una reforma lo proyectamos a la vez que la distribución y las instalaciones. En una vivienda, el interiorismo empieza por cómo vive cada familia. No es lo mismo un piso para una pareja que teletrabaja que para una familia con niños o para una persona mayor. En Madrid, además, el tipo de edificio condiciona mucho: una finca clásica con techos altos y suelos originales, un piso de los años sesenta con pasillo largo y terraza, una vivienda de obra nueva con planta abierta. Lo explicamos en nuestra guía de [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/), y si buscas color, en la de [Aqua Splash, el color Pantone de 2027](/blog/aqua-splash-color-pantone-decoracion/).
 
 ### Oficinas
 
