@@ -6,7 +6,7 @@ tituloSeo: 'Arquitecto para obra nueva en Madrid · NANDO-GO'
 descripcion: 'Arquitecto para obra nueva en Madrid: viviendas unifamiliares y pequeños edificios de nueva planta, desde el estudio del solar hasta la licencia y la obra.'
 resumen: 'Viviendas y edificios de nueva planta, desde el solar hasta la obra.'
 orden: 5
-proyectos: ['casa-calle-tajo-sesena', 'vivienda-prefabricada-sesena', 'house-in-bale']
+proyectos: ['casa-calle-tajo-sesena', 'house-in-bale']
 cta: 'Cuéntanos tu solar'
 ---
 
@@ -23,9 +23,9 @@ Proyectar desde cero es la oportunidad de que una casa responda por completo a q
 
 El Código Técnico exige que los edificios nuevos sean de consumo de energía casi nulo. Para nosotros no es un trámite sino parte del diseño: orientación, aislamiento, protección solar y ventilación se deciden desde el primer boceto, y las instalaciones llegan después para completar, no para corregir. Si dudas entre caldera y aerotermia, lo explicamos en el artículo sobre la [prohibición de las calderas de gas](/blog/prohibicion-calderas-gas-directiva-europea/).
 
-## Dos casas en Seseña
+## Una casa en Seseña
 
-Dos de nuestros proyectos de 2026 son viviendas de nueva planta en Seseña. La [Casa en Calle Tajo](/casa-calle-tajo-sesena/) es una casa entre medianeras de 49 m² útiles en el casco antiguo, sobre una parcela con cuevas que condicionan la cimentación, con patio delantero, terraza trasera y vigas de madera vistas bajo la cubierta. La [vivienda prefabricada](/vivienda-prefabricada-sesena/) es una casa aislada de una sola planta resuelta con un sistema industrializado, que necesita igualmente su proyecto completo: planta, secciones, alzados y detalles de la envolvente, de la cubierta a la cimentación.
+La [Casa en Calle Tajo](/casa-calle-tajo-sesena/) es una vivienda de nueva planta entre medianeras en el casco antiguo de Seseña, de 49 m² útiles. Bajo la parcela hay cuevas, que condicionan la cimentación, y la casa se abre a un patio delantero y a una terraza trasera, con vigas de madera vistas bajo la cubierta.
 
 ## Lo nuevo dentro de lo existente
 

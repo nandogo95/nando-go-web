@@ -47,12 +47,6 @@ La casa modular no cambia lo que se puede construir en una parcela. Tiene que se
 
 Una casa de vivienda necesita un proyecto firmado por un arquitecto, como exige la [Ley de Ordenación de la Edificación](https://www.boe.es/buscar/act.php?id=BOE-A-1999-21567), y tiene que cumplir el Código Técnico en estructura, incendios, accesibilidad, salubridad, ruido y energía. Muchos fabricantes incluyen el proyecto o trabajan con un arquitecto; otros solo entregan planos comerciales. Hay que preguntarlo antes de firmar. Y además del sistema de la casa, el proyecto tiene que resolver lo que el fabricante no hace: la cimentación según el terreno, las acometidas, la urbanización de la parcela, la valla y el encaje en la ordenanza.
 
-Es lo que recoge, por ejemplo, el proyecto de la [vivienda prefabricada](/vivienda-prefabricada-sesena/) que hemos hecho en Seseña: la planta de distribución con cotas y superficies, las secciones, los alzados y los detalles constructivos de la envolvente, de la cubierta a la cimentación.
-
-![Planta de distribución de una vivienda prefabricada de una planta en Seseña, con cotas y superficies: cuatro dormitorios, dos baños y salón con cocina y comedor](../../assets/proyectos/vivienda-prefabricada-sesena/01.jpg)
-
-<p class="pie-foto">Planta de la <a href="/vivienda-prefabricada-sesena/">vivienda prefabricada en Seseña</a>. Proyecto de Nando-Go.</p>
-
 ### Una licencia de obra
 
 En Castilla-La Mancha, las obras de nueva planta necesitan licencia urbanística ([artículo 165.1 del TRLOTAU](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/)). El plazo para resolver lo fija cada ordenanza, con un máximo de dos meses, y aquí está el detalle que más afecta a las casas modulares: si el ayuntamiento no resuelve en plazo, la solicitud se entiende **desestimada**. El artículo 166.4 aplica ese silencio negativo a la obra nueva y, expresamente, a las casas prefabricadas. Es decir: aunque la casa esté ya fabricada y esperando, no se puede montar sin licencia expresa.
@@ -68,10 +62,6 @@ Al pedir la licencia se pagan el impuesto de obras (ICIO) y la tasa. En Seseña,
 ### Una cimentación y unas acometidas
 
 Los módulos o los paneles se apoyan sobre una cimentación hecha en la parcela, normalmente una losa o zapatas, calculada a partir de un estudio geotécnico. El terreno de cada parcela es distinto, y la cimentación depende de él, no del catálogo. Las acometidas de agua, saneamiento y electricidad se hacen en obra, como en cualquier casa.
-
-![Sección transversal de la vivienda prefabricada de Seseña: cubierta de teja a dos aguas, forjado sanitario y cimentación de hormigón sobre terreno mejorado](../../assets/proyectos/vivienda-prefabricada-sesena/02.jpg)
-
-<p class="pie-foto">Sección de la vivienda prefabricada en Seseña: la casa apoya en un forjado sanitario sobre una cimentación de hormigón. Proyecto de Nando-Go.</p>
 
 ### Final de obra y primera ocupación
 
