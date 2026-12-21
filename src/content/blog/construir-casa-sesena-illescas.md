@@ -96,6 +96,8 @@ El [artículo 166.4 del TRLOTAU](https://normatia.com/es/normativa/ordenacion-te
 
 Y aquí está la trampa: para la obra nueva de edificación, si el ayuntamiento no resuelve en plazo, **la solicitud se entiende desestimada**. Es el llamado silencio negativo, que también se aplica a los movimientos de tierras, las parcelaciones y las casas prefabricadas. Dicho de otra forma: aunque pasen los dos meses, no puedes empezar la obra sin la licencia expresa.
 
+Si estás pensando en una casa modular o prefabricada, las reglas son las mismas; lo explicamos en [casa modular en Seseña e Illescas](/blog/casa-modular-sesena-illescas/).
+
 ### Cuándo hay que empezar y terminar
 
 Según el [artículo 167](https://normatia.com/es/normativa/ordenacion-territorio-castilla-mancha/2025/titulo-vii-garantias-y-proteccion-de-la-ordenacion-territorial-y-urbanistica/), la licencia fija el plazo para empezar, el plazo para terminar y cuánto tiempo puede estar parada la obra. Si no dice nada, rigen estos plazos:
