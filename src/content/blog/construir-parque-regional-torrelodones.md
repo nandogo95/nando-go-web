@@ -188,6 +188,8 @@ Sí. La ley LIDER permite talar los setos y ejemplares de arizónica sin informe
 - [Árboles en la parcela: cómo construir en Torrelodones sin talar de más](/blog/arboles-parcela-construir-torrelodones/)
 - [Cuánto cuesta construir una casa en Torrelodones](/blog/cuanto-cuesta-construir-casa-torrelodones/)
 
+Y en otros municipios de la sierra: [construir una casa en Galapagar](/blog/construir-casa-galapagar/), [en Hoyo de Manzanares](/blog/construir-casa-hoyo-de-manzanares/) y [en Collado Villalba](/blog/construir-casa-collado-villalba/).
+
 ## ¿Tu parcela está en el parque? Estudiémosla antes de que compres
 
 Una parcela en Los Peñascales o junto al monte de El Gasco puede ser el sitio perfecto para una casa, o un problema caro si nadie ha mirado antes la zona del parque, el arroyo o las encinas. En Nando-Go estudiamos la parcela y todas sus afecciones, te decimos qué se puede construir y diseñamos una casa con espacios rompedores que respete el lugar. Si aún estás buscando, trabajamos con colaboradores inmobiliarios y podemos revisar contigo cada opción. Atendemos en español, inglés, italiano y turco.

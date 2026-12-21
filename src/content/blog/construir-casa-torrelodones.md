@@ -278,6 +278,8 @@ Esta guía es la primera de una serie sobre vivienda nueva en Torrelodones:
 - [Árboles en la parcela: cómo construir en Torrelodones sin talar de más](/blog/arboles-parcela-construir-torrelodones/)
 - [Cuánto cuesta construir una casa en Torrelodones](/blog/cuanto-cuesta-construir-casa-torrelodones/)
 
+Y en otros municipios de la sierra: [construir una casa en Galapagar](/blog/construir-casa-galapagar/), [en Hoyo de Manzanares](/blog/construir-casa-hoyo-de-manzanares/) y [en Collado Villalba](/blog/construir-casa-collado-villalba/).
+
 ## ¿Tienes una parcela en Torrelodones? Diseñemos tu casa
 
 Una casa nueva es la oportunidad de tener exactamente lo que necesitas: luz donde la quieres, un jardín que se use, encinas que acompañan en lugar de estorbar. Si tienes una parcela en Torrelodones, o estás pensando en comprar una, cuéntanos qué buscas. Estudiamos la parcela y su ordenanza, te decimos qué casa cabe, la diseñamos y tramitamos la licencia, con espacios rompedores pensados para ti. Si aún estás buscando, trabajamos con colaboradores inmobiliarios y podemos ver contigo el potencial de una parcela antes de que hagas una oferta. Atendemos en español, inglés, italiano y turco.
