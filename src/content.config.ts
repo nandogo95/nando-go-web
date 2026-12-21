@@ -37,7 +37,7 @@ const blog = defineCollection({
       lugar: z.string(),            // qué ciudad o país sale
       fuente: z.string().default('Pexels'),
     })).optional(),
-    lang: z.enum(['es', 'en', 'it']).default('es'),
+    lang: z.enum(['es', 'en', 'it', 'tr']).default('es'),
     borrador: z.boolean().default(false),
   }),
 });

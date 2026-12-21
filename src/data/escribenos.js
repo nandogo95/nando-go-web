@@ -1,7 +1,7 @@
 // Recuadro «Escríbenos» de las entradas del blog: el lector escribe su mensaje y
 // llega por correo a `estudio.email` (src/data/estudio.js).
 //
-// Dónde sale: justo antes del título «Fuentes» («Sources» en inglés, «Fonti» en italiano) de cada
+// Dónde sale: justo antes del título «Fuentes» («Sources» en inglés, «Fonti» en italiano, «Kaynaklar» en turco) de cada
 // entrada. Lo coloca src/plugins/escribenos-antes-de-fuentes.mjs al convertir el
 // .md en página; si una entrada no tiene «Fuentes», sale al final del texto.
 // El envío sin salir de la página está en src/components/Escribenos.astro.
@@ -58,6 +58,21 @@ export const textosEscribenos = {
     gracias: 'Messaggio inviato. Grazie: ti risponderemo presto via email.',
     error: 'Non è stato possibile inviare il messaggio. Scrivici direttamente a ',
     asunto: 'Messaggio dal blog',
+  },
+  tr: {
+    titulo: 'Bize yazın',
+    intro: 'Bu yazıyla ilgili bir sorunuz ya da aklınızda bir proje mi var? Buradan yazın, size e-postayla cevap verelim.',
+    nombre: 'Ad soyad',
+    email: 'E-posta',
+    telefono: 'Telefon (isteğe bağlı)',
+    mensaje: 'Mesajınız',
+    acepto: 'NANDO-GO’nun bana cevap vermek için bu bilgileri kullanmasını kabul ediyorum.',
+    legal: `Bilgileriniz yalnızca mesajınıza cevap vermek için kullanılır. Veri sorumlusu: ${estudio.nombre} (NANDO-GO). Mesajınız FormSubmit hizmeti aracılığıyla e-posta kutumuza ulaşır. Silinmesini istemek veya diğer haklarınızı kullanmak için şu adrese yazın: `,
+    enviar: 'Mesajı gönder',
+    enviando: 'Gönderiliyor…',
+    gracias: 'Mesajınız gönderildi. Teşekkürler: en kısa sürede e-postayla cevap vereceğiz.',
+    error: 'Mesaj gönderilemedi. Lütfen doğrudan şu adrese yazın: ',
+    asunto: 'Blogdan mesaj',
   },
 };
 
