@@ -7,7 +7,8 @@ import Escribenos from '../../components/Escribenos.astro';
 import PortadaAzul from '../../components/PortadaAzul.astro';
 import FiltroAzul from '../../components/FiltroAzul.astro';
 import Relacionadas from '../../components/Relacionadas.astro';
-import { articulo, migas } from '../../data/esquema.js';
+import { articulo, migas, PAGINA_AUTOR } from '../../data/esquema.js';
+import { estudio } from '../../data/estudio.js';
 import { entradasBlog, fechaCorta } from '../../data/blog.js';
 
 export async function getStaticPaths() {
@@ -40,6 +41,7 @@ const alternos = otra
       <p class="entrada-meta">
         <time datetime={d.fecha.toISOString().slice(0, 10)}>{fechaCorta(d.fecha)}</time>
         <span>{d.categoria}</span>
+        <a href={PAGINA_AUTOR}>{estudio.nombre}</a>
       </p>
       <h1>{d.titulo}</h1>
     </header>

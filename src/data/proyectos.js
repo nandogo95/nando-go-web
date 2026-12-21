@@ -200,7 +200,8 @@ export { estudio } from './estudio.js';
 // Equipo (sección TEAM de la portada). Para poner una foto: guárdala en
 // src/assets/equipo/ (cuadrada, mínimo 800 px) y escribe su nombre en `foto`,
 // por ejemplo foto: 'fernando.jpg'. Sin foto se muestra un recuadro con las iniciales.
+// `pagina` (opcional): su página propia; el nombre enlaza a ella.
 export const equipo = [
-  { nombre: 'Fernando González Piris', cargo: 'Founder & Architect', foto: '' },
+  { nombre: 'Fernando González Piris', cargo: 'Founder & Architect', foto: 'fernando-gonzalez-piris.jpg', pagina: '/fernando-gonzalez-piris/' },
   { nombre: 'Zeynep', cargo: 'Senior Architect', foto: '' },
 ];

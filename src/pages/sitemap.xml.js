@@ -10,6 +10,7 @@ export async function GET({ site }) {
   const rutas = [
     ['/'],
     ...proyectos.map((p) => [`/${p.slug}/`]),
+    ['/fernando-gonzalez-piris/'],
     ['/servicios/'], ...servicios.map((s) => [`/servicios/${s.id}/`]),
     ['/blog/'], ...blog.map((e) => [`/blog/${e.id}/`, e.data.fecha.toISOString().slice(0, 10)]),
   ];

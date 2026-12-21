@@ -4,6 +4,8 @@
 import { estudio } from './estudio.js';
 
 const WEB = 'https://nando-go.com';
+// Página del autor de los artículos (src/pages/fernando-gonzalez-piris.astro).
+export const PAGINA_AUTOR = '/fernando-gonzalez-piris/';
 
 // Ruta de navegación (Inicio › Blog › Entrada). Google la muestra en el resultado
 // en lugar de la dirección. `pasos` = [[nombre, ruta], …], sin contar Inicio.
@@ -48,7 +50,7 @@ export function articulo({ titulo, descripcion, fecha, actualizado, lang, url, i
       '@type': 'Person',
       name: estudio.nombre,
       jobTitle: { en: 'Architect', it: 'Architetto', tr: 'Mimar' }[lang] ?? 'Arquitecto',
-      url: `${WEB}/#team`,
+      url: `${WEB}${PAGINA_AUTOR}`,
     },
     publisher: {
       '@type': 'Organization',
@@ -69,5 +71,20 @@ export function servicio({ nombre, descripcion, url, zonas }) {
     url,
     provider: { '@type': 'ProfessionalService', name: 'NANDO-GO', url: `${WEB}/` },
     areaServed: zonas.map((name) => ({ '@type': 'City', name })),
+  };
+}
+
+// Página del autor: quién firma los artículos.
+export function persona({ imagen }) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Person',
+    name: estudio.nombre,
+    jobTitle: 'Arquitecto',
+    url: `${WEB}${PAGINA_AUTOR}`,
+    ...(imagen && { image: imagen }),
+    worksFor: { '@type': 'Organization', name: 'NANDO-GO', url: `${WEB}/` },
+    knowsLanguage: ['es', 'en', 'it', 'tr'],
+    address: { '@type': 'PostalAddress', addressLocality: 'Madrid', addressCountry: 'ES' },
   };
 }
