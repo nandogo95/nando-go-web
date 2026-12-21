@@ -6,6 +6,7 @@ descripcion: 'Guida in italiano per comprare e ristrutturare casa a Madrid: resi
 fecha: 2026-12-14T15:30:00Z
 categoria: 'Ristrutturazioni'
 lang: it
+traduccion: 'buying-renovating-home-madrid-italian'
 ---
 
 ## Madrid, la città che gli italiani conoscono meglio

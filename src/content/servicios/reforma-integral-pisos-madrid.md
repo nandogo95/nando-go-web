@@ -8,6 +8,17 @@ resumen: 'Distribución, interiorismo, instalaciones y licencia en un solo proye
 orden: 2
 proyectos: ['house-in-bale', 'oficina-en-amparo']
 cta: 'Cuéntanos cómo es tu piso'
+guias:
+  - 'precio-reforma-integral-piso-madrid'
+  - 'cuanto-tarda-reforma-integral-piso-madrid'
+  - 'cuanto-cobra-arquitecto-reforma-piso'
+  - 'precio-reforma-cocina-madrid'
+  - 'precio-reforma-bano-madrid'
+  - 'humedad-piso-antiguo-causas-solucion'
+  - 'reformar-piso-chamberi'
+  - 'reformar-piso-malasana-chueca'
+  - 'reformar-piso-lavapies-embajadores'
+  - 'reformar-piso-para-vender-madrid'
 ---
 
 Una reforma integral es la oportunidad de rehacer una casa entera a la medida de quien la vive. Proyectamos reformas de pisos y casas en Madrid pensando a la vez en la distribución, la luz, las instalaciones y el interiorismo, para que la obra no sea una suma de arreglos sino un proyecto.

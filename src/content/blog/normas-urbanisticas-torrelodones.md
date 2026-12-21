@@ -2,7 +2,7 @@
 titulo: 'Normas urbanísticas de Torrelodones: qué casa cabe en tu parcela'
 tituloCorto: 'Normas urbanísticas de Torrelodones'
 tituloSeo: 'Normas urbanísticas de Torrelodones'
-descripcion: 'Qué normas urbanísticas rigen en Torrelodones, cómo leer la ordenanza de tu parcela (parcela mínima, edificabilidad, ocupación, alturas) y cómo va el plan general.'
+descripcion: 'Qué normas urbanísticas rigen en Torrelodones, cómo leer la ordenanza de tu parcela (parcela mínima, edificabilidad, ocupación y alturas) y el plan general.'
 fecha: 2026-12-14T12:45:00Z
 categoria: 'Normativa'
 portada: ../../assets/proyectos/house-in-bale/07.jpg

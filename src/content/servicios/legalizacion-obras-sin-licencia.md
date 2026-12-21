@@ -8,6 +8,12 @@ resumen: 'Estudio, proyecto y trámite para regularizar obras hechas sin licenci
 orden: 6
 proyectos: []
 cta: 'Cuéntanos qué hay que legalizar'
+guias:
+  - 'legalizar-obra-sin-licencia-madrid'
+  - 'legalizar-vivienda-sesena-castilla-la-mancha'
+  - 'declaracion-responsable-obras-castilla-la-mancha'
+  - 'valdemoro-sesena-misma-calle-dos-leyes'
+  - 'cerrar-terraza-madrid'
 ---
 
 Una ampliación, un porche cerrado, una buhardilla convertida en dormitorio, una piscina o un garaje que ahora es una habitación. Las obras sin licencia pasan desapercibidas durante años, hasta que llega una venta, una hipoteca, una herencia o una inspección. Legalizarlas a tiempo evita sanciones, órdenes de demolición y operaciones que se caen en la notaría.

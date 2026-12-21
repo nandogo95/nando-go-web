@@ -2,7 +2,7 @@
 titulo: 'Construir en el Parque Regional: qué se puede hacer en Torrelodones'
 tituloCorto: 'Construir en el Parque Regional en Torrelodones'
 tituloSeo: 'Construir en el Parque Regional: Torrelodones'
-descripcion: 'Torrelodones tiene suelo en dos parques regionales. Qué zonas admiten viviendas, qué pasa en Los Peñascales, arroyos, vías pecuarias y monte, y cómo afecta a tu casa.'
+descripcion: 'Torrelodones tiene suelo en dos parques regionales. Qué zonas admiten viviendas, qué pasa en Los Peñascales, arroyos y vías pecuarias, y cómo afecta a tu casa.'
 fecha: 2026-12-14T12:30:00Z
 categoria: 'Normativa'
 portada: ../../assets/proyectos/house-in-bale/04.jpg

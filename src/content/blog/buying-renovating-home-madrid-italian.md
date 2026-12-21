@@ -6,6 +6,7 @@ descripcion: 'A guide for Italian buyers of a home in Madrid: neighbourhoods by 
 fecha: 2026-12-05T17:00:00Z
 categoria: 'Renovations'
 lang: en
+traduccion: 'comprare-ristrutturare-casa-madrid'
 ---
 
 ## Madrid for Italian buyers, in one minute
