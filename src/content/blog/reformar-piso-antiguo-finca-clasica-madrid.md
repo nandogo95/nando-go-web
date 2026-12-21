@@ -147,6 +147,12 @@ El reto de una finca clásica no es elegir entre lo antiguo y lo nuevo, sino hac
 
 Con la estructura entendida, la protección respetada y las instalaciones resueltas, queda lo mejor: el diseño. Mezclar el suelo hidráulico original con una cocina contemporánea, enmarcar las molduras con un color profundo o convertir un antiguo cuarto interior en un vestidor de madera son decisiones que hacen que una finca clásica deje de ser solo bonita y pase a ser tuya. Muchas de esas ideas están en nuestro artículo sobre [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/) y, si buscas un piso así como segunda residencia en Madrid, en nuestra [guía del pied-à-terre](/blog/pied-a-terre-madrid-comprar-reformar-extranjeros/).
 
+Es lo que planteamos en un piso de un edificio de principios del siglo XX en la calle José Abascal. Una reforma de 2005 había dejado materiales de poca calidad y una distribución anticuada. La propuesta separa la zona de día de la de noche, añade un aseo de cortesía, deja entrar más luz natural y diseña a medida la cocina, los armarios y la cama.
+
+![Comedor de un piso en una finca de principios del siglo XX, con mesa redonda, estanterías a medida, luz indirecta en el techo y los balcones al fondo](../../assets/blog/renders-estudio/jose-abascal-comedor.jpg)
+
+<p class="pie-foto">Piso en José Abascal, Madrid: comedor con los balcones al fondo. Render del estudio.</p>
+
 ## Preguntas frecuentes
 
 ### ¿Cómo sé si mi edificio está protegido?

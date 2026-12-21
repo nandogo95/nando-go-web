@@ -65,6 +65,12 @@ Una casa de nueva planta necesita licencia, y aquí el silencio juega en contra:
 
 En Seseña, la licencia de obra mayor pide el proyecto y el estudio de seguridad visados por el colegio profesional, y se pagan al solicitarla el impuesto de obras (ICIO, 3,5 % del coste real de la obra) y la tasa de licencia (0,9 %) ([solicitud de licencia de obra mayor del Ayuntamiento de Seseña](https://ayto-sesena.org/documentos/descargas/SOLICITUD%20DE%20LICENCIA%20DE%20OBRA%20MAYOR.pdf)). Así planteamos la [obra nueva de vivienda](/servicios/obra-nueva-vivienda-madrid/).
 
+Un ejemplo es la [Casa en Calle Tajo](/casa-calle-tajo-sesena/), una vivienda entre medianeras en el casco antiguo de Seseña cuya cimentación condicionan las cuevas que hay bajo la parcela. También en Seseña hemos proyectado una [vivienda prefabricada](/vivienda-prefabricada-sesena/) aislada, de una sola planta.
+
+![Patio delantero de grava y fachada principal de la Casa en Calle Tajo, con piedra arenisca y un gran hueco acristalado](../../assets/proyectos/casa-calle-tajo-sesena/01.jpg)
+
+<p class="pie-foto">Casa en Calle Tajo, Seseña: patio delantero y fachada principal. Render del estudio.</p>
+
 ### Reformas y placas solares
 
 Las obras en edificios de suelo urbano consolidado que no necesitan proyecto ni cambian la ocupación, la altura, la superficie o el número de viviendas se hacen con declaración responsable, igual que las placas solares en cubierta. Las que tocan fachada, cubierta o estructura necesitan licencia. En Seseña, las instalaciones solares para autoconsumo tienen una bonificación del 50 % en el ICIO ([ordenanza del ICIO de Seseña](https://ayto-sesena.org/documentos/ordenanzas/ordenanza-ICIO-2022.pdf)).

@@ -98,6 +98,10 @@ En los pisos antiguos de Madrid, los baños son a menudo estrechos y alargados. 
 - **Un mismo material en suelo y paredes**, que unifica y amplía visualmente.
 - **Almacenaje empotrado** aprovechando el grueso de un tabique o la cámara de una bajante.
 
+![Baño pequeño con ducha de obra tras un vidrio fijo, hornacina en la pared, inodoro suspendido y mueble de lavabo de madera volado](../../assets/proyectos/casa-calle-tajo-sesena/06.jpg)
+
+<p class="pie-foto"><a href="/casa-calle-tajo-sesena/">Casa en Calle Tajo</a>, Seseña: un baño pequeño con ducha de obra, vidrio fijo, hornacina e inodoro suspendido. Render del estudio.</p>
+
 ## El segundo baño: cuándo compensa
 
 Un piso de tres dormitorios con un solo baño es una de las limitaciones más habituales del parque de viviendas de Madrid. Añadir un segundo baño, o un aseo, cambia la vida diaria de una familia y puede cambiar también el valor y el atractivo del piso.
@@ -144,6 +148,10 @@ Un baño se reforma, con suerte, cada veinte o treinta años. Merece la pena ele
 - **Juntas.** Las juntas epoxi, aunque más caras, resisten mucho mejor las manchas y la humedad que las cementosas.
 - **Grifería termostática** en la ducha: mantiene la temperatura estable, ahorra agua y es más segura, sobre todo con niños y personas mayores.
 - **Mamparas de vidrio templado** con tratamiento antical, que facilitan la limpieza.
+
+![Baño con ducha acristalada, encimera clara con lavabo integrado y ventana de carpintería de madera](../../assets/blog/renders-estudio/gil-de-ontanon-bano.jpg)
+
+<p class="pie-foto">Casa en Gil de Ontañón, Madrid: baño principal. Render del estudio para una reforma integral en proyecto.</p>
 
 ## Errores frecuentes al reformar un baño
 

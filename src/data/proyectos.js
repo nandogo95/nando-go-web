@@ -6,6 +6,8 @@
 // `tituloSeo` es el título para Google (con « · NANDO-GO» detrás, 60 caracteres como mucho);
 // en la página se sigue viendo `titulo`. `descripcion` es la descripción para Google, en español.
 // `alts` describe cada foto, en el mismo orden que los archivos (01.jpg, 02.jpg…).
+// `intro: false` (opcional) deja el proyecto fuera de la rejilla de fotos del principio
+// de la portada; sirve para los proyectos que solo tienen planos.
 
 const fotos = import.meta.glob('../assets/proyectos/*/*.{jpg,jpeg,png,webp}', { eager: true, import: 'default' });
 
@@ -17,6 +19,78 @@ function fotosDe(slug) {
 }
 
 const lista = [
+  {
+    slug: 'casa-calle-tajo-sesena',
+    carpeta: 'casa-calle-tajo-sesena',
+    titulo: 'Casa en Calle Tajo',
+    numero: '006',
+    año: '2026',
+    tituloSeo: 'Casa en Calle Tajo, obra nueva en Seseña',
+    descripcion: 'Vivienda entre medianeras de 49 m² útiles en el casco antiguo de Seseña (Toledo): patio, terraza, fachadas de piedra arenisca y vigas de madera vistas.',
+    alts: [
+      'Patio delantero de grava y fachada principal de la casa, con piedra arenisca y un gran hueco acristalado (render)',
+      'Salón bajo las vigas de madera vistas, con un sofá azul y un ventanal abierto al pueblo (render)',
+      'Fachada trasera con la terraza elevada y su escalera, entre muros blancos (render)',
+      'Cocina lineal con muebles blancos y de madera, y el comedor al fondo (render)',
+      'Dormitorio bajo las vigas de madera, con cama de matrimonio y mesa de trabajo junto a la ventana (render)',
+      'Baño con ducha de obra y mampara, paredes de piedra clara y mueble de lavabo de madera (render)',
+      'Vista aérea de la casa entre medianeras: patio delantero, cubierta de teja inclinada y terraza trasera (render)',
+    ],
+    en: [
+      'A terraced single-family house on an empty plot in the old town of Seseña, Toledo. There are caves beneath the plot, which shape the foundations.',
+      'The house is compact: living room, kitchen, a bedroom with a walk-in wardrobe, bathroom and entrance hall in 49 m² of usable floor area, with a front patio and a rear terrace. The facades are clad in sandstone and, inside, exposed timber beams run under the pitched roof, with a skylight.',
+    ],
+    es: [
+      'Una vivienda unifamiliar entre medianeras en una parcela vacía del casco antiguo de Seseña. Bajo la parcela hay cuevas, que condicionan la cimentación.',
+      'La casa es compacta: salón, cocina, un dormitorio con vestidor, baño y recibidor en 49 m² útiles, con un patio delantero y una terraza trasera. Fachadas de piedra arenisca y, dentro, vigas de madera vistas bajo la cubierta inclinada, con un lucernario.',
+    ],
+    datos: [
+      ['Year', '2026'],
+      ['Location', 'Seseña, Toledo'],
+      ['Type', 'New-build terraced house'],
+      ['Status', 'Execution project'],
+      ['Plot', '153.66 m²'],
+      ['Area', '49 m² usable'],
+      ['Images', 'Studio renders'],
+    ],
+    mapa: 'Seseña, Toledo',
+    servicio: 'obra-nueva-vivienda-madrid',
+  },
+  {
+    slug: 'vivienda-prefabricada-sesena',
+    carpeta: 'vivienda-prefabricada-sesena',
+    titulo: 'Vivienda prefabricada en Seseña',
+    tituloCorto: 'Vivienda prefabricada',
+    numero: '005',
+    año: '2026',
+    intro: false,
+    tituloSeo: 'Vivienda prefabricada de una planta en Seseña',
+    descripcion: 'Proyecto de una vivienda aislada de una planta en Seseña (Toledo) con sistema prefabricado: cuatro dormitorios, dos baños y salón con cocina de casi 33 m².',
+    alts: [
+      'Planta de distribución con cotas y superficies: cuatro dormitorios, dos baños y salón con cocina y comedor',
+      'Sección transversal con la cubierta de teja a dos aguas, el forjado sanitario y la cimentación',
+      'Alzados longitudinales norte y sur de la vivienda, de una sola planta',
+      'Detalle constructivo de la envolvente, de la cubierta a la cimentación',
+    ],
+    en: [
+      'Design for a detached, single-storey family house in Seseña, Toledo, built with a prefabricated system. The plan holds four bedrooms, two bathrooms and a living room with kitchen and dining area of almost 33 m².',
+      'The set of drawings covers the floor plan with dimensions and areas, the sections, the elevations and the construction details of the envelope, from the roof down to the foundations.',
+    ],
+    es: [
+      'Proyecto de una vivienda unifamiliar aislada, de una sola planta, resuelta con un sistema prefabricado. La planta reúne cuatro dormitorios, dos baños y un salón con cocina y comedor de casi 33 m².',
+      'El juego de planos recoge la planta de distribución con cotas y superficies, las secciones, los alzados y los detalles constructivos de la envolvente, de la cubierta a la cimentación.',
+    ],
+    datos: [
+      ['Year', '2026'],
+      ['Location', 'Seseña, Toledo'],
+      ['Type', 'Detached single-storey house'],
+      ['System', 'Prefabricated'],
+      ['Status', 'Project'],
+      ['Images', 'Project drawings'],
+    ],
+    mapa: 'Seseña, Toledo',
+    servicio: 'obra-nueva-vivienda-madrid',
+  },
   {
     slug: 'oficina-en-amparo',
     carpeta: 'oficina-en-amparo',

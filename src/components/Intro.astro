@@ -8,7 +8,7 @@ import { proyectos } from '../data/proyectos.js';
 // Hasta 12 fotos, repartidas entre los proyectos (una de cada uno por turnos).
 const fotos = [];
 for (let vuelta = 0; fotos.length < 12 && vuelta < 10; vuelta++) {
-  for (const p of proyectos) {
+  for (const p of proyectos.filter((p) => p.intro !== false)) {
     const f = p.fotos[vuelta * 2];
     if (f && fotos.length < 12) fotos.push({ f, p });
   }
