@@ -90,6 +90,7 @@ Hemos escrito una serie de guías sobre la normativa de Castilla-La Mancha aplic
 - [Legalizar una casa, una ampliación o una piscina en Seseña y La Sagra](/blog/legalizar-vivienda-sesena-castilla-la-mancha/): plazos de cinco y ocho años, expediente y costes.
 - [Ley 7/2026 de Castilla-La Mancha: vivienda protegida en suelo terciario](/blog/ley-7-2026-vivienda-protegida-castilla-la-mancha/): qué parcelas pueden acogerse y qué tienen que decidir los ayuntamientos antes de marzo de 2027.
 - [Construir una casa en Seseña o Illescas](/blog/construir-casa-sesena-illescas/): solar, proyecto, licencia, plazos e impuestos.
+- [Casa modular en Seseña e Illescas](/blog/casa-modular-sesena-illescas/): qué trámites necesita, cuánto cuesta de verdad y cuánto tarda.
 - [Convertir un local o una nave en vivienda en Castilla-La Mancha](/blog/convertir-local-nave-vivienda-castilla-la-mancha/): qué se puede y cómo se tramita.
 - [Misma calle, dos leyes: Valdemoro y Seseña](/blog/valdemoro-sesena-misma-calle-dos-leyes/): qué cambia en una obra a cada lado de la frontera.
 - [Obras con declaración responsable en Castilla-La Mancha](/blog/declaracion-responsable-obras-castilla-la-mancha/): qué obras no necesitan licencia y cómo se presentan.

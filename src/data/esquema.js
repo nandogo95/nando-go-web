@@ -47,7 +47,7 @@ export function articulo({ titulo, descripcion, fecha, actualizado, lang, url, i
     author: {
       '@type': 'Person',
       name: estudio.nombre,
-      jobTitle: { en: 'Architect', it: 'Architetto' }[lang] ?? 'Arquitecto',
+      jobTitle: { en: 'Architect', it: 'Architetto', tr: 'Mimar' }[lang] ?? 'Arquitecto',
       url: `${WEB}/#team`,
     },
     publisher: {

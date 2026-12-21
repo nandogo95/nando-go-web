@@ -28,7 +28,7 @@ for (const x of siguientes(mismas, mismas.length)) {
 ---
 {elegidas.length > 0 && (
   <nav class="relacionadas" aria-labelledby="titulo-relacionadas">
-    <h2 id="titulo-relacionadas" class="relacionadas-titulo">{{ en: 'Keep reading', it: 'Continua a leggere' }[lang] ?? 'Sigue leyendo'}</h2>
+    <h2 id="titulo-relacionadas" class="relacionadas-titulo">{{ en: 'Keep reading', it: 'Continua a leggere', tr: 'Okumaya devam edin' }[lang] ?? 'Sigue leyendo'}</h2>
     <ul>
       {elegidas.map((x) => (
         <li><a href={`/blog/${x.id}/`}>{x.data.tituloCorto ?? x.data.titulo}</a></li>

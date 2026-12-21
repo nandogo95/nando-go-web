@@ -37,7 +37,7 @@ const blog = defineCollection({
       lugar: z.string(),            // qué ciudad o país sale
       fuente: z.string().default('Pexels'),
     })).optional(),
-    lang: z.enum(['es', 'en', 'it']).default('es'),
+    lang: z.enum(['es', 'en', 'it', 'tr']).default('es'),
     // La misma entrada en el otro idioma (su nombre de archivo): Google enseña a cada
     // lector la versión de su idioma. Hay que ponerlo en las dos.
     traduccion: z.string().optional(),

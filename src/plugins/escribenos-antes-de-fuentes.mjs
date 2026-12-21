@@ -1,5 +1,5 @@
 // Pone el recuadro «Escríbenos» (src/data/escribenos.js) en cada entrada del blog,
-// justo antes del título «Fuentes», «Sources» o «Fonti». Si la entrada no tiene ese título,
+// justo antes del título «Fuentes», «Sources», «Fonti» o «Kaynaklar». Si la entrada no tiene ese título,
 // lo pone al final del texto. Solo actúa en src/content/blog/.
 //
 // Es una integración de Astro que añade un plugin al procesador de Markdown.
@@ -7,7 +7,7 @@ import { basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { htmlEscribenos } from '../data/escribenos.js';
 
-const TITULOS_FUENTES = new Set(['fuentes', 'sources', 'fonti']);
+const TITULOS_FUENTES = new Set(['fuentes', 'sources', 'fonti', 'kaynaklar']);
 const NOMBRE = 'escribenos-antes-de-fuentes';
 
 // Se crea uno nuevo para cada archivo .md.
