@@ -20,7 +20,7 @@ const personas = equipo.map((p) => ({
         {p.imagen
           ? <Image src={p.imagen} alt={p.nombre} widths={[400, 800]} sizes="(max-width: 800px) 45vw, 30vw" class="persona-foto" />
           : <div class="persona-foto persona-provisional" role="img" aria-label={`${p.nombre} (photo coming soon)`}><span>{p.iniciales}</span></div>}
-        <p class="persona-nombre">{p.nombre}</p>
+        <p class="persona-nombre">{p.pagina ? <a href={p.pagina}>{p.nombre}</a> : p.nombre}</p>
         <p class="persona-cargo" lang="en">{p.cargo}</p>
       </li>
     ))}

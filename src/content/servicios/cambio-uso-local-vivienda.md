@@ -8,6 +8,13 @@ resumen: 'Viabilidad, proyecto y licencia para convertir un local en vivienda.'
 orden: 3
 proyectos: ['oficina-en-amparo']
 cta: 'Pide tu estudio de viabilidad'
+guias:
+  - 'cambio-uso-local-vivienda-madrid'
+  - 'convertir-oficina-en-vivienda-madrid'
+  - 'convertir-edificio-industrial-en-viviendas-madrid'
+  - 'dividir-piso-en-dos-madrid'
+  - 'zonas-regeneracion-urbana-madrid'
+  - 'convertir-local-nave-vivienda-castilla-la-mancha'
 ---
 
 Convertir un local en vivienda puede ser una gran operación o un problema caro, y la diferencia está en lo que se comprueba antes de comprar o de empezar la obra. Por eso empezamos por un estudio de viabilidad.

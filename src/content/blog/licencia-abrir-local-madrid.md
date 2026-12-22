@@ -2,7 +2,7 @@
 titulo: 'Licencia para abrir un local en Madrid en 2027: declaración responsable, licencia y qué cambia con la ley LIDER'
 tituloCorto: 'Licencia para abrir un local'
 tituloSeo: 'Licencia para abrir un local en Madrid'
-descripcion: 'Qué trámite necesitas para abrir un local en Madrid: declaración responsable o licencia, plazos reales del Ayuntamiento, qué mirar antes de alquilar y la ley LIDER.'
+descripcion: 'Qué necesitas para abrir un local en Madrid: declaración responsable o licencia, plazos reales del Ayuntamiento, qué mirar antes de alquilar y la ley LIDER.'
 fecha: 2026-12-09T11:30:00Z
 categoria: 'Normativa'
 lang: es

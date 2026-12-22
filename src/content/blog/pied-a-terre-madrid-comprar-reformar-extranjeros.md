@@ -6,6 +6,7 @@ descripcion: 'Guía para extranjeros: NIE, arras, notaría, impuestos y reforma 
 fecha: 2026-11-25
 categoria: 'Reformas'
 lang: es
+traduccion: 'pied-a-terre-madrid-guide'
 ---
 
 ## Un pied-à-terre en Madrid: tu casa en la ciudad del momento

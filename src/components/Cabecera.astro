@@ -7,12 +7,13 @@ const ruta = Astro.url.pathname;
 // Menú: HOME / PROJECTS a la izquierda del logo, TEAM / CONTACT a la derecha.
 // Cada enlace lleva a su sección de la portada. En la portada, el activo cambia
 // según la sección por la que vas (script de abajo); en las demás páginas,
-// las de proyecto marcan PROJECTS.
+// las de proyecto marcan PROJECTS y la del autor, TEAM.
 // Las páginas del blog marcan CONTACT, que es donde cuelga BLOG en el menú.
 const esBlog = ruta.startsWith('/blog/');
 const esServicio = ruta.startsWith('/servicios/');
-const esProyecto = !inicio && !esBlog && !esServicio && ruta !== '/404/';
-const activo = inicio ? 'home' : esProyecto ? 'projects' : esBlog ? 'contact' : '';
+const esAutor = ruta === '/fernando-gonzalez-piris/';
+const esProyecto = !inicio && !esBlog && !esServicio && !esAutor && ruta !== '/404/';
+const activo = inicio ? 'home' : esProyecto ? 'projects' : esBlog ? 'contact' : esAutor ? 'team' : '';
 const izquierda = [['home', 'Home', '/'], ['projects', 'Projects', '/#projects']];
 const derecha = [['team', 'Team', '/#team'], ['contact', 'Contact', '/#contact']];
 ---

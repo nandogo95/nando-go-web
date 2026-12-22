@@ -38,6 +38,11 @@ const blog = defineCollection({
       fuente: z.string().default('Pexels'),
     })).optional(),
     lang: z.enum(['es', 'en', 'it', 'tr']).default('es'),
+    // La misma entrada en el otro idioma (su nombre de archivo): Google enseña a cada
+    // lector la versión de su idioma. Hay que ponerlo en las dos.
+    traduccion: z.string().optional(),
+    // Fecha de la última revisión del contenido, si se actualiza la entrada.
+    actualizado: z.coerce.date().optional(),
     borrador: z.boolean().default(false),
   }),
 });
@@ -53,6 +58,7 @@ const blog = defineCollection({
 //   orden: 2
 //   proyectos: ['house-in-bale']   (proyectos que salen debajo, por su dirección)
 //   cta: 'Texto del botón de contacto'
+//   guias: ['precio-reforma-integral-piso-madrid']   (entradas del blog que salen en «Guías», por su dirección)
 const servicios = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/servicios' }),
   schema: z.object({
@@ -65,6 +71,7 @@ const servicios = defineCollection({
     orden: z.number(),
     proyectos: z.array(z.string()).default([]),
     cta: z.string().default('Cuéntanos tu proyecto'),
+    guias: z.array(z.string()).default([]),
   }),
 });
 

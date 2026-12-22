@@ -1,0 +1,66 @@
+---
+// Página del autor: nando-go.com/fernando-gonzalez-piris/
+// Quién firma los artículos del blog. Los artículos enlazan aquí desde su cabecera y
+// los datos para Google (src/data/esquema.js) la dan como página del autor.
+// Textos sacados del portfolio del estudio (página «El estudio»).
+import { Image } from 'astro:assets';
+import Base from '../layouts/Base.astro';
+import foto from '../assets/equipo/fernando-gonzalez-piris.jpg';
+import { estudio } from '../data/estudio.js';
+import { proyectos } from '../data/proyectos.js';
+import { listaServicios } from '../data/servicios.js';
+import { entradasBlog, fechaCorta } from '../data/blog.js';
+import { migas, persona, PAGINA_AUTOR } from '../data/esquema.js';
+
+const servicios = await listaServicios();
+const ultimas = (await entradasBlog()).slice(0, 8);
+const imagen = new URL(foto.src, Astro.site).href;
+const datos = [persona({ imagen }), migas([[estudio.nombre, PAGINA_AUTOR]])];
+---
+<Base
+  title="Fernando González Piris, arquitecto en Madrid · NANDO-GO"
+  description="Fernando González Piris, arquitecto y fundador de NANDO-GO, estudio de arquitectura e interiorismo en Madrid. Sus proyectos, servicios y artículos."
+  image={foto.src}
+  lang="es"
+  datos={datos}
+>
+  <article class="entrada autor">
+    <header class="entrada-cabecera">
+      <p class="entrada-meta"><a href="/#team" lang="en">Team</a><span>Arquitecto y fundador</span></p>
+      <h1>{estudio.nombre}</h1>
+    </header>
+
+    <Image src={foto} alt={estudio.nombre} widths={[360, 720]} sizes="360px" class="autor-foto" loading="eager" />
+
+    <div class="entrada-texto">
+      <p>Arquitecto y fundador de NANDO-GO, un estudio de arquitectura e interiorismo con sede en Madrid que fundó en 2024.</p>
+      <p>Entendemos la arquitectura como una misión cultural: mejorar el entorno en el que vivimos. Por eso la sostenibilidad, el origen responsable de los materiales y la adaptabilidad futura forman parte de cada encargo, y buscamos unir soluciones prácticas y técnicas con un diseño propio.</p>
+      <p>Fernando firma los artículos del <a href="/blog/">blog del estudio</a>, donde explica la normativa, los precios y los trámites que afectan a quien va a reformar, cambiar el uso de un local o construir una casa.</p>
+
+      <h2>Qué hace el estudio</h2>
+      <ul>
+        {servicios.map((s) => <li><a href={`/servicios/${s.id}/`}>{s.data.nombre}</a></li>)}
+      </ul>
+
+      <h2>Dónde trabaja</h2>
+      <p>En Madrid y en los pueblos del norte de Toledo que lindan con la Comunidad de Madrid, sobre todo en Seseña. El estudio ha construido en Madrid, Barcelona y Croacia, y atiende en español, inglés, italiano y turco.</p>
+
+      <h2>Proyectos</h2>
+      <ul>
+        {proyectos.map((p) => <li><a href={`/${p.slug}/`}>{p.titulo}</a></li>)}
+      </ul>
+
+      <h2>Últimos artículos</h2>
+      <ul>
+        {ultimas.map((e) => (
+          <li lang={e.data.lang === 'es' ? undefined : e.data.lang}>
+            <a href={`/blog/${e.id}/`}>{e.data.tituloCorto ?? e.data.titulo}</a> <span class="autor-fecha">{fechaCorta(e.data.fecha)}</span>
+          </li>
+        ))}
+      </ul>
+      <p><a href="/blog/">Todos los artículos →</a></p>
+
+      <p class="entrada-cta"><a href="/#contact">Cuéntanos tu proyecto</a></p>
+    </div>
+  </article>
+</Base>

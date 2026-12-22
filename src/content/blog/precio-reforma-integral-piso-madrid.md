@@ -2,7 +2,7 @@
 titulo: 'Cuánto cuesta una reforma integral en Madrid en 2027 y qué dispara el presupuesto'
 tituloCorto: 'Precio de una reforma integral'
 tituloSeo: 'Precio de una reforma integral en Madrid en 2027'
-descripcion: 'Cuánto cuesta una reforma integral de un piso en Madrid en 2027: precio por m² según calidades, qué incluye, qué no y qué hace subir el presupuesto.'
+descripcion: 'Cuánto cuesta una reforma integral en Madrid en 2027: de 700 a 1.300 €/m² según calidades. Qué incluye, qué no y qué hace subir el presupuesto.'
 fecha: 2026-11-26T17:00:00Z
 categoria: 'Reformas'
 lang: es

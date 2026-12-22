@@ -2,7 +2,7 @@
 titulo: 'Árboles en la parcela: cómo construir tu casa en Torrelodones sin talar de más'
 tituloCorto: 'Árboles y obra en tu parcela de Torrelodones'
 tituloSeo: 'Árboles y obra en tu parcela de Torrelodones'
-descripcion: 'Qué árboles protege la ley en Torrelodones, cuándo se puede talar o trasplantar para construir, cuántos hay que reponer, qué cambia con la ley LIDER y las multas.'
+descripcion: 'Qué árboles protege la ley en Torrelodones, cuándo se pueden talar o trasplantar para construir, cuántos hay que reponer y qué cambia con la ley LIDER.'
 fecha: 2026-12-14T12:15:00Z
 categoria: 'Normativa'
 portada: ../../assets/proyectos/house-in-bale/08.jpg

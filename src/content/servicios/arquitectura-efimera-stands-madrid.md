@@ -8,6 +8,9 @@ resumen: 'Stands, pabellones y escenarios para marcas, ferias y eventos.'
 orden: 1
 proyectos: ['scrapworld-house', 'chivas-scrapworld-barcelona-pavilion']
 cta: 'Cuéntanos tu evento'
+guias:
+  - 'arquitectura-efimera-madrid'
+  - 'trade-fair-stand-design-madrid'
 ---
 
 Diseñamos arquitectura efímera para marcas, ferias y eventos: stands, pabellones y escenarios que se montan en pocos días y tienen que funcionar desde el primer minuto. Un espacio temporal es la forma más directa de que el público entienda una marca con el cuerpo, no solo con la vista.

@@ -8,6 +8,11 @@ resumen: 'Oficinas, estudios y locales con mobiliario a medida.'
 orden: 4
 proyectos: ['oficina-en-amparo']
 cta: 'Cuéntanos tu espacio'
+guias:
+  - 'reforma-oficinas-madrid'
+  - 'licencia-abrir-local-madrid'
+  - 'estudio-interiorismo-madrid'
+  - 'tendencias-interiorismo'
 ---
 
 Diseñamos y reformamos oficinas, estudios y locales en Madrid. Nos interesan especialmente los espacios pequeños y difíciles, donde cada metro tiene que trabajar y el diseño se nota en el día a día de quien los usa.
