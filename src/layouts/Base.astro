@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
+import Anuncios from '../components/Anuncios.astro';
 import logo from '../assets/logo.png';
 import { estudio } from '../data/proyectos.js';
 
@@ -53,5 +54,7 @@ const og = new URL(image ?? logo.src, Astro.site);
       <slot />
     </main>
     <Pie inicio={inicio} />
+    {/* Google Ads y aviso de cookies: no sale nada mientras no haya ID (src/data/anuncios.js) */}
+    <Anuncios lang={lang} />
   </body>
 </html>

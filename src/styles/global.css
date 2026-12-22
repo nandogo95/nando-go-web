@@ -567,6 +567,32 @@ main { max-width: var(--ancho); margin: 0 auto; padding: 0 var(--margen); }
 .pie-logo { margin: 24px auto 12px; width: 90px; }
 .pie-legal { font-size: 12px; }
 
+/* Aviso de cookies: solo sale con Google Ads activo (src/components/Anuncios.astro).
+   Los dos botones pesan igual: aceptar no es más fácil que rechazar. */
+.aviso-cookies {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 10px 24px;
+  padding: 14px var(--margen);
+  background: #fff; border-top: 1px solid var(--texto);
+  font-size: 13px; line-height: 1.45;
+}
+.aviso-cookies[hidden] { display: none; }
+.aviso-cookies p { margin: 0; }
+.aviso-cookies a { color: var(--azul); }
+.aviso-cookies-botones { display: flex; gap: 10px; }
+.aviso-cookies button, .boton-cookies {
+  padding: 9px 18px;
+  border: 1px solid var(--texto);
+  background: #fff;
+  color: var(--texto);
+  font: inherit;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  cursor: pointer;
+}
+.aviso-cookies button:hover, .boton-cookies:hover { background: var(--texto); color: #fff; }
+
 @media (max-width: 800px) {
   .carrusel-foto { flex-basis: 100%; }
   .proyecto-cuerpo { grid-template-columns: 1fr; }

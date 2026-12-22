@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import logo from '../assets/logo.png';
 import { estudio } from '../data/proyectos.js';
+import { anunciosActivos } from '../data/anuncios.js';
 // En la portada los datos de contacto ya están en la sección CONTACT,
 // así que el pie solo lleva redes, logo y copyright.
 const { inicio = false } = Astro.props;
@@ -22,5 +23,5 @@ const año = new Date().getFullYear();
     {estudio.linkedin && <li><a href={estudio.linkedin} target="_blank" rel="me noopener">LinkedIn</a></li>}
   </ul>
   <Image src={logo} alt="NANDO-GO" width={90} class="pie-logo" />
-  <p class="pie-legal">© {año} NANDO-GO · All rights reserved</p>
+  <p class="pie-legal">© {año} NANDO-GO · All rights reserved{anunciosActivos && <> · <a href="/cookies/" lang="es">Cookies</a></>}</p>
 </footer>
