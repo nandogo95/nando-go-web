@@ -100,6 +100,10 @@ No siempre se puede hacer así. Depende de dónde estén los muros de carga, de 
 
 Los techos altos son el mejor activo de muchos pisos de Chamberí. Permiten esconder instalaciones en falsos techos solo donde hace falta, como en baños y pasillos, sin perder altura en las estancias principales. También permiten altillos de almacenaje, puertas altas y carpinterías que acompañan la proporción de las ventanas. Bajar todos los techos para pasar el aire acondicionado es la forma más rápida de que un piso de Chamberí parezca uno cualquiera.
 
+![Comedor y salón de un piso de techos altos, con los balcones al fondo, falso techo solo en el perímetro, luz indirecta y muebles bajos a medida](../../assets/blog/renders-estudio/jose-abascal-salon.jpg)
+
+<p class="pie-foto">Piso en la calle José Abascal, en Chamberí: falso techo solo en el perímetro y luz indirecta, sin perder altura en el centro de la estancia. Render del estudio para una reforma integral.</p>
+
 ### Confort de hoy en una finca de hace un siglo
 
 Las fincas del Ensanche se construyeron sin aislamiento, con ventanas de madera de vidrio sencillo y calefacción, si la había, de carbón. Hoy, muchos de sus pisos son fríos en invierno y calurosos en verano, sobre todo los últimos y los que dan al norte o a patios.

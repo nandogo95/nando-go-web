@@ -18,6 +18,43 @@ function fotosDe(slug) {
 
 const lista = [
   {
+    slug: 'casa-calle-tajo-sesena',
+    carpeta: 'casa-calle-tajo-sesena',
+    titulo: 'Casa en Calle Tajo',
+    numero: '005',
+    año: '2026',
+    tituloSeo: 'Casa en Calle Tajo, obra nueva en Seseña',
+    descripcion: 'Vivienda entre medianeras de 49 m² útiles en el casco antiguo de Seseña (Toledo): patio, terraza, fachadas de piedra arenisca y vigas de madera vistas.',
+    alts: [
+      'Patio delantero de grava y fachada principal de la casa, con piedra arenisca y un gran hueco acristalado (render)',
+      'Salón bajo las vigas de madera vistas, con un sofá azul y un ventanal abierto al pueblo (render)',
+      'Fachada trasera con la terraza elevada y su escalera, entre muros blancos (render)',
+      'Cocina lineal con muebles blancos y de madera, y el comedor al fondo (render)',
+      'Dormitorio bajo las vigas de madera, con cama de matrimonio y mesa de trabajo junto a la ventana (render)',
+      'Baño con ducha de obra y mampara, paredes de piedra clara y mueble de lavabo de madera (render)',
+      'Vista aérea de la casa entre medianeras: patio delantero, cubierta de teja inclinada y terraza trasera (render)',
+    ],
+    en: [
+      'A terraced single-family house on an empty plot in the old town of Seseña, Toledo. There are caves beneath the plot, which shape the foundations.',
+      'The house is compact: living room, kitchen, a bedroom with a walk-in wardrobe, bathroom and entrance hall in 49 m² of usable floor area, with a front patio and a rear terrace. The facades are clad in sandstone and, inside, exposed timber beams run under the pitched roof, with a skylight.',
+    ],
+    es: [
+      'Una vivienda unifamiliar entre medianeras en una parcela vacía del casco antiguo de Seseña. Bajo la parcela hay cuevas, que condicionan la cimentación.',
+      'La casa es compacta: salón, cocina, un dormitorio con vestidor, baño y recibidor en 49 m² útiles, con un patio delantero y una terraza trasera. Fachadas de piedra arenisca y, dentro, vigas de madera vistas bajo la cubierta inclinada, con un lucernario.',
+    ],
+    datos: [
+      ['Year', '2026'],
+      ['Location', 'Seseña, Toledo'],
+      ['Type', 'New-build terraced house'],
+      ['Status', 'Execution project'],
+      ['Plot', '153.66 m²'],
+      ['Area', '49 m² usable'],
+      ['Images', 'Studio renders'],
+    ],
+    mapa: 'Seseña, Toledo',
+    servicio: 'obra-nueva-vivienda-madrid',
+  },
+  {
     slug: 'oficina-en-amparo',
     carpeta: 'oficina-en-amparo',
     titulo: 'Oficina en Amparo',

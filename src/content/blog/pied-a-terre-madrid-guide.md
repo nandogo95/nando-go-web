@@ -190,6 +190,10 @@ We explain how this works for overseas owners in our guide on [working with an E
 - **Comfortable all year.** Many old buildings have no insulation. Insulating from the inside and replacing windows makes a big difference in winter and summer.
 - **Flexible for the future.** A versatile design makes it easier to rent or sell later, always within the rules.
 
+![Dining and living area of a flat in a classic Madrid building, with the balconies beyond, low built-in furniture and indirect lighting](../../assets/blog/renders-estudio/jose-abascal-salon.jpg)
+
+<p class="pie-foto">Flat on José Abascal, Madrid: dining and living area with the balconies beyond, in an early 20th-century building. Studio render for a full renovation.</p>
+
 ## Nando-Go: from the flat you find to the space you didn't expect
 
 At Nando-Go we work with international buyers from the search to the handover of their renovated flat. The studio, led by architect Fernando González Piris, works closely with real estate partners in Madrid to find homes with potential: flats that, because of their location, light or structure, can become something exceptional.

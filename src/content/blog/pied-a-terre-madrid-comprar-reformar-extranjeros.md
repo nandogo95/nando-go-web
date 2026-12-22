@@ -177,6 +177,10 @@ El orden importa. Muchos compradores extranjeros cometen el error de comprar pri
 - **Un lugar para tus cosas.** Arte, libros, objetos de viaje. Un pied-à-terre es más tuyo cuanto más refleja quién eres.
 - **Flexible para el futuro.** Un diseño versátil facilita alquilarlo por temporadas o venderlo más adelante, siempre dentro de la normativa municipal.
 
+![Comedor y salón de un piso en un edificio clásico de Madrid, con los balcones al fondo, muebles bajos a medida y luz indirecta](../../assets/blog/renders-estudio/jose-abascal-salon.jpg)
+
+<p class="pie-foto">Piso en José Abascal, Madrid: comedor y salón con los balcones al fondo, muebles a medida y luz indirecta. Render del estudio para una reforma integral.</p>
+
 ## Nando-Go: del piso encontrado al espacio que no esperabas
 
 En Nando-Go acompañamos a compradores extranjeros desde la búsqueda hasta la entrega de llaves de su piso reformado. El estudio, dirigido por el arquitecto Fernando González Piris, trabaja codo con codo con partners de real estate en Madrid para encontrar viviendas con potencial: pisos que, por ubicación, luz o estructura, pueden transformarse en algo excepcional.

@@ -38,6 +38,8 @@ Un solar urbano edificable tiene que tener acceso por una calle y servicios: agu
 
 El Código Técnico de la Edificación exige un **estudio geotécnico** para proyectar la cimentación ([CTE, DB SE-C](https://www.codigotecnico.org/pdf/Documentos/SE/DBSE-C.pdf)). El terreno puede cambiar mucho de una parcela a otra, y un suelo con arcillas expansivas o yesos encarece la cimentación, así que conviene encargarlo pronto, a ser posible antes de cerrar la compra. Con la topografía de la parcela, es la base del proyecto.
 
+En los cascos antiguos de La Sagra puede haber sorpresas bajo tierra. En la [Casa en Calle Tajo](/casa-calle-tajo-sesena/), que proyectamos en el casco antiguo de Seseña, bajo la parcela hay cuevas, y son ellas las que condicionan la cimentación.
+
 ### Cuántas viviendas caben
 
 Si piensas construir dos casas o dividir la parcela, mira la ordenanza con lupa. Muchas normas antiguas fijan una vivienda por parcela. La [Ley 7/2026](https://www.boe.es/ccaa/docm/2026/208/q37946-37966.pdf) introduce un criterio nuevo: el número máximo de viviendas de una parcela no puede superar su edificabilidad residencial dividida entre 100 m², y ese criterio se puede aplicar directamente cuando el plan limita las viviendas por parcela, manteniendo la parcela mínima, la ocupación, la altura y los retranqueos. Lo explicamos en nuestra guía sobre la [Ley 7/2026 de Castilla-La Mancha](/blog/ley-7-2026-vivienda-protegida-castilla-la-mancha/).
@@ -85,6 +87,10 @@ En esta fase se toman las decisiones que más pesan en cómo vivirás la casa: c
 ![Manos revisando planos de arquitectura sobre una mesa, con una calculadora y un lápiz](https://images.unsplash.com/photo-1608303588026-884930af2559?w=1400&q=80&auto=format&fit=crop)
 
 <p class="pie-foto">Foto: <a href="https://unsplash.com/photos/people-reviewing-architectural-blueprints-on-desk-3QzMBrvCeyQ">Pedro Miranda</a> / Unsplash</p>
+
+![Vista aérea de la Casa en Calle Tajo, entre medianeras, con el patio delantero, la cubierta de teja inclinada y la terraza trasera](../../assets/proyectos/casa-calle-tajo-sesena/07.jpg)
+
+<p class="pie-foto"><a href="/casa-calle-tajo-sesena/">Casa en Calle Tajo</a>, Seseña: una vivienda de 49 m² útiles entre medianeras, con patio delantero y terraza trasera. Render del estudio.</p>
 
 ## La licencia de obra en Castilla-La Mancha
 

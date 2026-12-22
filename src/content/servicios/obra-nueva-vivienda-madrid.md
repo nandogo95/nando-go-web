@@ -6,7 +6,7 @@ tituloSeo: 'Arquitecto para obra nueva en Madrid · NANDO-GO'
 descripcion: 'Arquitecto para obra nueva en Madrid: viviendas unifamiliares y pequeños edificios de nueva planta, desde el estudio del solar hasta la licencia y la obra.'
 resumen: 'Viviendas y edificios de nueva planta, desde el solar hasta la obra.'
 orden: 5
-proyectos: ['house-in-bale']
+proyectos: ['casa-calle-tajo-sesena', 'house-in-bale']
 cta: 'Cuéntanos tu solar'
 guias:
   - 'construir-casa-torrelodones'
@@ -31,6 +31,10 @@ Proyectar desde cero es la oportunidad de que una casa responda por completo a q
 ## Casas que gastan poco
 
 El Código Técnico exige que los edificios nuevos sean de consumo de energía casi nulo. Para nosotros no es un trámite sino parte del diseño: orientación, aislamiento, protección solar y ventilación se deciden desde el primer boceto, y las instalaciones llegan después para completar, no para corregir. Si dudas entre caldera y aerotermia, lo explicamos en el artículo sobre la [prohibición de las calderas de gas](/blog/prohibicion-calderas-gas-directiva-europea/).
+
+## Una casa en Seseña
+
+La [Casa en Calle Tajo](/casa-calle-tajo-sesena/) es una vivienda de nueva planta entre medianeras en el casco antiguo de Seseña, de 49 m² útiles. Bajo la parcela hay cuevas, que condicionan la cimentación, y la casa se abre a un patio delantero y a una terraza trasera, con vigas de madera vistas bajo la cubierta.
 
 ## Lo nuevo dentro de lo existente
 

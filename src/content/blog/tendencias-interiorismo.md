@@ -60,6 +60,10 @@ En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando G
 
 **Qué evitaríamos.** Elegir un material natural sin pensar en su mantenimiento. Una encimera de piedra porosa en una cocina de uso intenso o una madera sin tratar junto a la ducha dan problemas. El material tiene que encajar con el uso, no solo con la foto.
 
+![Cocina de madera con isla, encimera clara, lámpara de fibra natural y ventanal](../../assets/blog/renders-estudio/gil-de-ontanon-cocina.jpg)
+
+<p class="pie-foto">Casa en Gil de Ontañón, Madrid: cocina de madera con isla. Render del estudio para una reforma integral en proyecto.</p>
+
 ### 5. Colores cálidos: terracota, arena y mantequilla
 
 **Qué es.** La paleta de 2027 se calienta. Idealista menciona terracota, arena, amarillo mantequilla y azules suaves ([idealista](https://www.idealista.com/news/node/904465)), y Qué! habla de pintura mate en tonos caliza, arena o arcilla ([Qué!](https://www.que.es/2026/11/06/tendencias-decoracion-2027/)).
@@ -99,6 +103,10 @@ En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando G
 **Cómo lo aplicaríamos.** Un buen dormitorio principal no necesita ser grande, necesita estar bien resuelto: vestidor o armarios a medida, control de la luz, buen aislamiento acústico y, si el espacio lo permite, un baño integrado.
 
 **Qué evitaríamos.** Ganar metros para el dormitorio a costa de la zona de día, que es donde se hace la mayor parte de la vida en casa.
+
+![Dormitorio en tonos cálidos con cabecero de madera, lámparas de fibra natural y luz indirecta en el techo](../../assets/blog/renders-estudio/gil-de-ontanon-dormitorio.jpg)
+
+<p class="pie-foto">Casa en Gil de Ontañón, Madrid: dormitorio principal. Render del estudio para una reforma integral en proyecto.</p>
 
 ## Decoración u obra: cuánto te comprometes con cada tendencia
 

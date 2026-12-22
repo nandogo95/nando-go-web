@@ -131,6 +131,10 @@ Muchas de estas ideas están entre las [tendencias de interiorismo para 2027](/b
 
 En las fincas clásicas del centro, la cocina solía ser una pieza de servicio al fondo de la vivienda, junto al patio, lejos del salón, que daba a la calle. Abrirla no siempre es posible sin reorganizar la distribución entera, y a veces la mejor solución es trasladar la cocina a otro lugar.
 
+![Cocina y comedor abiertos al salón en un piso de una finca de principios del siglo XX, con mesa redonda y luz indirecta](../../assets/blog/renders-estudio/jose-abascal-cocina-abierta.jpg)
+
+<p class="pie-foto">Piso en José Abascal, Madrid, en un edificio de principios del siglo XX: cocina y comedor abiertos al salón. Render del estudio.</p>
+
 Además, estos edificios suelen tener muros de carga interiores, forjados de madera y elementos decorativos que conviene conservar. Lo desarrollamos en nuestra guía para [reformar un piso en una finca clásica de Madrid](/blog/reformar-piso-antiguo-finca-clasica-madrid/).
 
 Y si estás calculando el presupuesto de una obra completa que incluye cocina nueva, la tienes en nuestro artículo sobre el [precio de una reforma integral en Madrid](/blog/precio-reforma-integral-piso-madrid/).

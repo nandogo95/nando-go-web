@@ -147,6 +147,10 @@ Después de muchos proyectos, hay errores que vemos repetirse:
 
 En Nando-Go hacemos interiorismo de viviendas, y en una reforma lo proyectamos a la vez que la distribución y las instalaciones. En una vivienda, el interiorismo empieza por cómo vive cada familia. No es lo mismo un piso para una pareja que teletrabaja que para una familia con niños o para una persona mayor. En Madrid, además, el tipo de edificio condiciona mucho: una finca clásica con techos altos y suelos originales, un piso de los años sesenta con pasillo largo y terraza, una vivienda de obra nueva con planta abierta. Lo explicamos en nuestra guía de [tendencias de interiorismo para 2027](/blog/tendencias-interiorismo/), y si buscas color, en la de [Aqua Splash, el color Pantone de 2027](/blog/aqua-splash-color-pantone-decoracion/).
 
+![Entrada de una vivienda con escalera de madera y mamparas de vidrio translúcido con marco de madera](../../assets/blog/renders-estudio/gil-de-ontanon-entrada.jpg)
+
+<p class="pie-foto">Casa en Gil de Ontañón, Madrid: entrada y escalera. Render del estudio para una reforma integral en proyecto.</p>
+
 ### Oficinas
 
 Una oficina bien diseñada ayuda a trabajar mejor y cuenta quién eres a quien entra por la puerta. El interiorismo de oficinas tiene sus propias reglas: puestos de trabajo, salas de reunión, acústica, iluminación, almacenaje y, cada vez más, espacios para concentrarse y para encontrarse. Lo contamos en [reforma de oficinas en Madrid](/blog/reforma-oficinas-madrid/).
@@ -171,6 +175,9 @@ Los proyectos de un estudio dicen más que cualquier descripción. Estos son alg
 - **[House in Bale](/house-in-bale/), Croacia.** La reforma integral de una casa de piedra: se conserva el muro histórico y se inserta dentro una estructura de acero independiente.
 - **[Scrapworld House](/scrapworld-house/), Madrid.** Un stand efímero de 64 m² en el Pabellón de Cristal, inspirado en la casa unifamiliar americana.
 - **[Chivas / Scrapworld Barcelona Pavilion](/chivas-scrapworld-barcelona-pavilion/), Barcelona.** Un pabellón efímero para la Fira de Barcelona, inspirado en el vaso de whisky y la noche barcelonesa.
+- **Piso en José Abascal, Madrid.** La reforma integral de un piso de 72,5 m² en un edificio de principios del siglo XX: zona de día y zona de noche separadas, un aseo de cortesía y la cocina, los armarios y la cama a medida.
+- **Casa en Gil de Ontañón, Madrid.** La reforma integral, en proyecto, de una vivienda unifamiliar de cuatro plantas, del sótano abierto a una terraza al bajo cubierta, unidas por una escalera.
+- **[Casa en Calle Tajo](/casa-calle-tajo-sesena/), Seseña.** Una vivienda de obra nueva entre medianeras, de 49 m² útiles, con fachadas de piedra arenisca y vigas de madera vistas.
 
 Son proyectos muy distintos, pero comparten una forma de trabajar: una idea clara, materiales con carácter y mucho cuidado en el detalle.
 

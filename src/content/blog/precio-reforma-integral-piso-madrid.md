@@ -26,6 +26,10 @@ Las diferencias suelen venir de tres sitios:
 
 En esta guía te damos rangos con fuente, te explicamos qué incluye cada uno, qué suele quedar fuera y qué hace que un presupuesto se dispare en un piso de Madrid. En Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, empezamos cada reforma con un presupuesto detallado por partidas, porque es la única forma de comparar ofertas de verdad.
 
+![Comedor y salón de un piso con los balcones al fondo, muebles bajos a medida, falso techo perimetral con luz indirecta y suelo de madera oscura](../../assets/blog/renders-estudio/jose-abascal-salon.jpg)
+
+<p class="pie-foto">Piso en José Abascal, Madrid: comedor y salón, con los balcones al fondo, en la reforma integral de un piso de 72,5 m². Render del estudio.</p>
+
 ## Precios orientativos según superficie y calidades
 
 Esta tabla aplica los rangos por metro cuadrado de idealista a tres tamaños de piso habituales en Madrid:
@@ -115,6 +119,12 @@ Además de las calidades, hay factores propios de los pisos de Madrid que pueden
 - **Tirar tabiques.** Abrir espacios es una de las mejores inversiones en un piso de Madrid, pero si el muro es de carga hace falta cálculo y refuerzo estructural.
 - **Climatización y eficiencia.** Cambiar a aerotermia, poner suelo radiante o aislar muros suben el presupuesto inicial, aunque pueden abrir la puerta a deducciones fiscales y bajar las facturas.
 - **Carpinterías exteriores.** Las ventanas están entre las partidas más caras, sobre todo en pisos con balcones y huecos grandes.
+
+En un piso de 72,5 m² de la calle José Abascal, por ejemplo, la propuesta separa la zona de día de la de noche, añade un aseo de cortesía y abre la cocina y el comedor al salón. Son decisiones de distribución, y pesan en el presupuesto tanto como las calidades.
+
+![Cocina y comedor abiertos al salón en un piso, con mesa redonda, estanterías a medida y luz indirecta en el techo](../../assets/blog/renders-estudio/jose-abascal-cocina-abierta.jpg)
+
+<p class="pie-foto">Piso en José Abascal, Madrid: cocina y comedor abiertos al salón. Render del estudio.</p>
 
 ### La logística de la obra
 
