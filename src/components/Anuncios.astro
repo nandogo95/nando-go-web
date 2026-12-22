@@ -1,0 +1,90 @@
+---
+// Etiqueta de Google Ads, conversiones y aviso de cookies. Configuración y
+// explicación en src/data/anuncios.js. Mientras no haya ID, no sale nada.
+import { anuncios, anunciosActivos, textosAviso } from '../data/anuncios.js';
+
+const { lang = 'es' } = Astro.props;
+const t = textosAviso[lang] ?? textosAviso.en;
+---
+{anunciosActivos && (
+  <>
+    <div id="aviso-cookies" class="aviso-cookies" role="region" aria-label={t.etiqueta} lang={lang} hidden>
+      <p>{t.texto} <a href="/cookies/">{t.mas}</a></p>
+      <p class="aviso-cookies-botones">
+        <button type="button" data-cookies="si">{t.aceptar}</button>
+        <button type="button" data-cookies="no">{t.rechazar}</button>
+      </p>
+    </div>
+    <script is:inline define:vars={{ config: anuncios }}>
+      (function () {
+        var CLAVE = 'nando-go-cookies';
+        var aviso = document.getElementById('aviso-cookies');
+        var cargada = false;
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { window.dataLayer.push(arguments); }
+        window.gtag = gtag;
+        // Modo de consentimiento: todo denegado hasta que el visitante acepte.
+        gtag('consent', 'default', {
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied',
+          analytics_storage: 'denied',
+        });
+
+        function eleccion() {
+          try { return localStorage.getItem(CLAVE); } catch (e) { return null; }
+        }
+        function guardar(valor) {
+          try { localStorage.setItem(CLAVE, valor); } catch (e) {}
+        }
+
+        // La etiqueta de Google solo se carga después de «Aceptar».
+        function cargar() {
+          gtag('consent', 'update', { ad_storage: 'granted', ad_user_data: 'granted' });
+          if (cargada) return;
+          cargada = true;
+          var s = document.createElement('script');
+          s.async = true;
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(config.id);
+          document.head.appendChild(s);
+          gtag('js', new Date());
+          gtag('config', config.id, { allow_ad_personalization_signals: false });
+        }
+
+        function medir(tipo) {
+          var etiqueta = config.conversiones[tipo];
+          if (cargada && eleccion() === 'si' && etiqueta) {
+            gtag('event', 'conversion', { send_to: config.id + '/' + etiqueta });
+          }
+        }
+
+        if (eleccion() === 'si') cargar();
+        else if (!eleccion()) aviso.hidden = false;
+
+        aviso.addEventListener('click', function (ev) {
+          var boton = ev.target.closest('[data-cookies]');
+          if (!boton) return;
+          var valor = boton.getAttribute('data-cookies');
+          guardar(valor);
+          aviso.hidden = true;
+          if (valor === 'si') cargar();
+          else if (cargada) gtag('consent', 'update', { ad_storage: 'denied', ad_user_data: 'denied' });
+        });
+
+        document.addEventListener('click', function (ev) {
+          var enlace = ev.target.closest && ev.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+          if (enlace) medir(enlace.getAttribute('href').indexOf('tel:') === 0 ? 'telefono' : 'correo');
+          // Botón «Cambiar mi elección» de /cookies/
+          if (ev.target.closest && ev.target.closest('[data-cookies-cambiar]')) {
+            aviso.hidden = false;
+            aviso.querySelector('button').focus();
+          }
+        });
+
+        // Lo lanza src/components/Escribenos.astro cuando el formulario se ha enviado.
+        document.addEventListener('escribenos:enviado', function () { medir('formulario'); });
+      })();
+    </script>
+  </>
+)}

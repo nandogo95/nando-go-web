@@ -1,0 +1,40 @@
+---
+// Política de cookies: nando-go.com/cookies/
+// El texto cambia según esté activo Google Ads (src/data/anuncios.js). No va en el
+// mapa del sitio: es una página legal, no una página para buscar en Google.
+import Base from '../layouts/Base.astro';
+import { anunciosActivos } from '../data/anuncios.js';
+import { estudio } from '../data/proyectos.js';
+---
+<Base title="Política de cookies · NANDO-GO" description="Qué cookies usa la web de NANDO-GO, para qué sirven y cómo cambiar tu elección." lang="es">
+  <article class="entrada">
+    <header class="entrada-cabecera">
+      <p class="entrada-meta"><span>Legal</span></p>
+      <h1>Política de cookies</h1>
+    </header>
+    <div class="entrada-texto">
+      {anunciosActivos ? (
+        <>
+          <p>Una cookie es un pequeño archivo que una web guarda en tu navegador. Esta web solo usa cookies si las aceptas en el aviso que sale al entrar.</p>
+          <h2>Qué cookies usamos</h2>
+          <p>Si pulsas «Aceptar», la web carga la etiqueta de Google Ads, de Google Ireland Limited. La usamos para saber si has llegado por uno de nuestros anuncios y para contar cuántos contactos llegan desde ellos: mensajes del formulario y clics en el teléfono o en el correo. Hemos desactivado la personalización de anuncios.</p>
+          <p>La etiqueta guarda cookies de Google cuyo nombre empieza por <code>_gcl_</code>, que duran 90 días. Google explica cómo las usa en <a href="https://policies.google.com/technologies/cookies?hl=es" rel="noopener">Cómo utiliza Google las cookies</a>.</p>
+          <h2>Si rechazas</h2>
+          <p>La web funciona igual y no carga nada de Google.</p>
+          <h2>Tu elección</h2>
+          <p>Guardamos tu respuesta al aviso en tu navegador, para no volver a preguntarte. No se envía a nadie. Puedes cambiarla cuando quieras:</p>
+          <p><button type="button" class="boton-cookies" data-cookies-cambiar>Cambiar mi elección</button></p>
+          <p>También puedes borrar las cookies desde los ajustes de tu navegador.</p>
+        </>
+      ) : (
+        <>
+          <p>Esta web no usa cookies ni herramientas de medición.</p>
+        </>
+      )}
+      <h2>El formulario «Escríbenos»</h2>
+      <p>El formulario envía tu mensaje a nuestro correo a través del servicio FormSubmit y no guarda cookies en tu navegador.</p>
+      <h2>Responsable</h2>
+      <p>{estudio.nombre} (NANDO-GO), {estudio.direccion}. Para cualquier duda, escribe a <a href={`mailto:${estudio.email}`}>{estudio.email}</a>.</p>
+    </div>
+  </article>
+</Base>

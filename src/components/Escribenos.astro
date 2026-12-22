@@ -1,12 +1,27 @@
 ---
-// Envío del recuadro «Escríbenos» de las entradas del blog sin salir de la página.
-// El recuadro (textos, campos) está en src/data/escribenos.js y lo coloca antes de
-// las Fuentes src/plugins/escribenos-antes-de-fuentes.mjs.
+// Envío del recuadro «Escríbenos» del blog y de los servicios sin salir de la página.
+// El recuadro (textos, campos) está en src/data/escribenos.js. En el blog lo coloca
+// antes de las Fuentes src/plugins/escribenos-antes-de-fuentes.mjs.
 ---
 <script>
   // Envía el formulario sin salir de la página. Sin JavaScript, el formulario
   // también funciona: se envía desde la página de FormSubmit.
   const abierta = Date.now();
+
+  // De dónde llega el visitante, para el campo «Origen» del correo. Solo lee la
+  // dirección de la página y la página anterior; no guarda nada en el navegador.
+  function origen(): string {
+    const q = new URLSearchParams(location.search);
+    if (q.has('gclid') || q.has('gbraid') || q.has('wbraid')) return 'Anuncio de Google';
+    const fuente = q.get('utm_source');
+    if (/^(cpc|ppc|paid)/i.test(q.get('utm_medium') ?? '')) return `Anuncio (${fuente ?? 'sin fuente'})`;
+    if (fuente) return `Campaña: ${fuente}`;
+    try {
+      const anterior = document.referrer ? new URL(document.referrer) : null;
+      if (anterior && anterior.host !== location.host) return `Enlace desde ${anterior.host}`;
+    } catch {}
+    return 'Sin anuncio (directo o desde otra página de la web)';
+  }
 
   for (const form of document.querySelectorAll<HTMLFormElement>('.escribenos-form')) {
     const estado = form.querySelector<HTMLElement>('.escribenos-estado')!;
@@ -38,7 +53,8 @@
         return;
       }
       delete datos._honey;
-      datos['Artículo'] = location.origin + location.pathname;
+      datos['Página'] = location.origin + location.pathname;
+      datos['Origen'] = origen();
 
       boton.disabled = true;
       estado.textContent = form.dataset.enviando ?? '';
@@ -47,12 +63,14 @@
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
           body: JSON.stringify({ ...datos, _replyto: datos.email }),
-          // Todas las entradas cuentan como un único formulario de nando-go.com.
+          // Todas las páginas cuentan como un único formulario de nando-go.com.
           referrerPolicy: 'origin',
         });
         const json = await respuesta.json().catch(() => ({}));
         if (respuesta.ok && String(json.success) === 'true') {
           enviado();
+          // Conversión de Google Ads, si está activa (src/components/Anuncios.astro).
+          document.dispatchEvent(new CustomEvent('escribenos:enviado'));
         } else {
           console.warn('FormSubmit:', json.message ?? respuesta.status);
           fallo();
