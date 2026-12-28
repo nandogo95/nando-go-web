@@ -10,7 +10,7 @@ lang: es
 
 ## ¿Todavía puedo desgravar la reforma de mi casa?
 
-**Actualización del 13 de diciembre de 2026: últimos días.** A mediados de diciembre no hay ninguna prórroga aprobada de las deducciones del 20 % y del 40 %, así que, con el texto vigente, terminan el 31 de diciembre. Una nueva ampliación necesitaría una norma con rango de ley ([Portal Prestaciones](https://portalprestaciones.es/deduccion-irpf-obras-eficiencia-energetica-vivienda/)). Si tu obra no puede terminarse y certificarse antes de fin de año, revisa abajo qué hacer en cada caso, y si vas a cambiar las ventanas, mira también el [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/) de la Comunidad de Madrid, que acepta facturas desde el 9 de diciembre de 2026.
+**Actualización del 28 de diciembre de 2026: no hay prórroga.** Los reales decretos-leyes que el Gobierno aprobó el 21 de diciembre, publicados en el BOE del día 22, no amplían las deducciones del 20 % y del 40 % ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia); [La Moncloa](https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx)). Terminan el 31 de diciembre de 2026: la obra tiene que estar acabada y pagada, y el certificado energético de después, expedido antes del 1 de enero de 2027. La del 60 % para obras de todo el edificio sigue durante 2027. Si tu obra no llega a tiempo, revisa abajo qué hacer en cada caso, y si vas a cambiar las ventanas, mira también el [Plan Renove de Ventanas](/blog/plan-renove-ventanas-madrid/) de la Comunidad de Madrid, que acepta facturas desde el 9 de diciembre de 2026.
 
 Sí, pero el reloj corre. Las deducciones del 20% y del 40% en el IRPF por obras que mejoran la eficiencia energética de una vivienda solo cubren las obras realizadas hasta el **31 de diciembre de 2026**, y el certificado energético que lo acredita tiene que estar expedido antes del **1 de enero de 2027**. La tercera deducción, la del 60% para obras en edificios residenciales, tiene un año más: llega hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
 
@@ -146,7 +146,7 @@ Sé realista. Con unas pocas semanas por delante, solo tiene sentido intentar ll
 Si tu obra es para 2027, todavía hay opciones:
 
 - **La deducción del 60% sigue viva hasta el 31 de diciembre de 2027.** Si vives en un edificio que necesita una rehabilitación energética, 2027 es el año para planteársela a la comunidad.
-- **Las deducciones del 20% y del 40% se han prorrogado varias veces**, pero no hay ninguna garantía de que vuelva a ocurrir. No bases el presupuesto de tu obra en una prórroga que no existe.
+- **Las deducciones del 20% y del 40% no se han prorrogado para 2027.** Se ampliaron varias veces en años anteriores, pero esta vez el Gobierno cerró el año sin hacerlo ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)). No bases el presupuesto de tu obra en una prórroga que no existe.
 - **Encarga ya el certificado de partida.** Vale durante dos años a efectos de la deducción y te sirve para diseñar la obra con datos, haya o no deducción.
 
 ## Siete errores que hacen perder la deducción
@@ -206,20 +206,22 @@ Entonces entra en juego la deducción del 60%. Cada propietario deduce lo pagado
 
 ### ¿Qué pasa si mi obra termina en enero de 2027?
 
-Con las normas actuales, ya no tendría derecho a la deducción del 20% ni a la del 40%. Solo quedaría la del 60%, si se trata de una obra en el edificio.
+No tendría derecho a la deducción del 20% ni a la del 40%, porque no se han prorrogado. Lo mismo pasa si la obra termina en diciembre pero el certificado de después se expide en enero ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)). Solo quedaría la del 60%, si se trata de una obra en el edificio.
 
 ## ¿Quieres saber si tu reforma puede desgravar? Empecemos por el certificado
 
 Las deducciones por eficiencia energética premian a quien planifica. La obra que desgrava no es necesariamente la más cara, sino la que se ha pensado con el certificado delante desde el primer día.
 
-Si estás reformando, acabas de terminar o tienes una obra en la cabeza, cuéntanos en qué punto estás. En Nando-Go, el estudio del arquitecto Fernando González Piris, revisamos tu caso, emitimos los certificados y planteamos la reforma para que tu casa sea más eficiente sin renunciar a un espacio rompedor.
+Si estás reformando, acabas de terminar o tienes una obra en la cabeza, cuéntanos en qué punto estás. En Nando-Go, el estudio del arquitecto Fernando González Piris, revisamos tu caso y planteamos la reforma para que tu casa sea más eficiente sin renunciar a un espacio rompedor.
 
 Y si la obra va más allá de las ventanas o la calefacción, aquí tienes cómo planteamos una [reforma integral en Madrid](/servicios/reforma-integral-pisos-madrid/).
 
-<p class="entrada-cta"><a href="/#contact">Pide a Nando-Go tu certificado energético y una revisión de tu reforma</a></p>
+<p class="entrada-cta"><a href="/#contact">Pide a Nando-Go una revisión de tu reforma</a></p>
 
 ### Fuentes
 
+- [Últimos días para las deducciones por obras de eficiencia energética](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia), OCU, 23 de diciembre de 2026
+- [Rueda de prensa del Consejo de Ministros del 21 de diciembre de 2026](https://www.lamoncloa.gob.es/consejodeministros/resumenes/paginas/2026/211226-rueda-prensa-ministros.aspx), La Moncloa
 - [Principales novedades tributarias introducidas por el Real Decreto-ley 7/2026](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html), Agencia Tributaria, actualizado el 20 de noviembre de 2026
 - [Cuadro resumen de las deducciones por obras de mejora de la eficiencia energética de viviendas](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-obras-mejora-eficiencia-energetica-viviendas/cuadro-resumen-deducciones-obras-eficiencia-viviendas.html), Agencia Tributaria, Manual práctico de Renta 2025
 - [Deducción por obras para la reducción de la demanda de calefacción y refrigeración](https://sede.agenciatributaria.gob.es/Sede/eu_es/irpf/campana-renta/deducciones-eficiencia-energetica/deduccion-obras-reduccion-demanda-calefaccion-refrigeracion.html), Agencia Tributaria
