@@ -4,6 +4,7 @@ tituloCorto: 'Precio de reformar la cocina'
 tituloSeo: 'Precio de reformar la cocina en Madrid'
 descripcion: 'Cuánto cuesta reformar una cocina en Madrid, partida por partida: muebles, encimera, instalaciones, IVA y trámites. Y qué hace que el presupuesto se dispare.'
 fecha: 2026-12-09T10:30:00Z
+actualizado: 2027-01-04
 categoria: 'Reformas'
 lang: es
 ---
@@ -167,7 +168,7 @@ Esta última condición es la que más afecta a una cocina. La Agencia Tributari
 
 Según la OCU, la reforma de su caso práctico aumentaría el valor del piso entre un 4 % y un 6 %, hasta unos 260.000 a 265.000 euros, y los electrodomésticos y la ventana nuevos ahorrarían entre 300 y 450 euros al año en energía ([OCU](https://www.ocu.org/fincas-y-casas/gestion/urbanismo-y-construccion/analisis/2026/08/obra-en-cocina)). Es decir, una cocina bien hecha recupera buena parte de lo que cuesta, pero no todo.
 
-Si la reforma mejora la eficiencia energética del piso, revisa también la deducción en el IRPF por obras de eficiencia energética, que tiene plazos muy concretos: te lo contamos en [qué hacer antes del 31 de diciembre](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
+Si la reforma mejora la eficiencia energética del piso, ten en cuenta que las deducciones del 20 % y del 40 % en el IRPF para obras en la vivienda terminaron el 31 de diciembre de 2026 y no se han prorrogado. Te contamos qué queda en 2027 en [la deducción del IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
 ![Cocina con isla central de mármol y taburetes](https://images.unsplash.com/photo-1653427603096-54342daac941?w=1400&q=80&auto=format&fit=crop)
 

@@ -23,7 +23,7 @@ Madrid es una de las grandes capitales europeas de ferias y congresos, y enero e
 
 Las cifras de la edición de 2026 dan una idea de la escala: más de 10.000 empresas de 161 países y unos 255.000 asistentes, según IFEMA ([IFEMA](https://www.ifema.es/fitur/noticias/lanzamiento-2027)). En una feria así, el stand compite con cientos de stands a la vez. Diseñarlo bien no es un capricho estético: es la diferencia entre ser visto o no.
 
-Si tu empresa va a estar en FITUR y todavía no tiene diseño, el margen ya es corto. Un stand con diseño propio necesita semanas de proyecto y de fabricación en taller antes de los pocos días de montaje que permite el recinto. Y después de FITUR llegan muchas otras ferias, presentaciones de producto, eventos de marca y festivales a lo largo del año.
+Si tu empresa va a estar en FITUR y todavía no tiene diseño, el margen ya es corto. Un stand con diseño propio necesita semanas de proyecto y de fabricación en taller antes de los pocos días de montaje que permite el recinto. Y después de FITUR llegan muchas otras ferias, presentaciones de producto, eventos de marca y festivales a lo largo del año. Si tu equipo trabaja en inglés, tienes el calendario de ferias de IFEMA y las normas de los stands en [Trade fair stand design in Madrid](/blog/trade-fair-stand-design-madrid/).
 
 ## Qué es exactamente la arquitectura efímera
 

@@ -2,8 +2,9 @@
 titulo: 'Nueva Ley del Suelo de Madrid (ley LIDER): qué cambia si vas a reformar, construir o cambiar el uso'
 tituloCorto: 'Nueva Ley del Suelo de Madrid'
 tituloSeo: 'Nueva Ley del Suelo de Madrid: qué cambia'
-descripcion: 'La ley LIDER sustituye a la Ley del Suelo de 2001. Qué cambia en licencias, declaración responsable, planeamiento y suelo, y cuándo entra en vigor.'
+descripcion: 'La ley LIDER sustituye a la Ley del Suelo de 2001 desde el 4 de enero de 2027. Qué cambia en licencias, declaración responsable, planeamiento y suelo.'
 fecha: 2026-12-04T12:00:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 portada: ../../assets/proyectos/oficina-en-amparo/02.jpg
 portadaAlt: 'Fachada de un local reformado por Nando-Go en la calle del Amparo, Madrid'
@@ -16,9 +17,9 @@ El 19 de noviembre de 2026, la Asamblea de Madrid aprobó la ley LIDER, la nueva
 
 Es la norma que decide cómo se hacen los planes urbanísticos, qué se puede construir en cada suelo y qué permiso necesita cada obra. Por eso interesa a quien quiere construir una casa o comprar un solar, a quien piensa convertir un local en vivienda y, aunque menos, a quien solo quiere reformar su piso.
 
-Hay mucho ruido alrededor de esta ley. Se ha dicho que acabará con los planes generales, que permitirá urbanizar casi cualquier terreno o que eliminará las licencias. Ninguna de esas frases es exacta. En esta guía te contamos, con fuentes, qué se sabe del texto aprobado, cuándo entra en vigor, qué cambia según tu caso y qué queda todavía por saber.
+Hay mucho ruido alrededor de esta ley. Se ha dicho que acabará con los planes generales, que permitirá urbanizar casi cualquier terreno o que eliminará las licencias. Ninguna de esas frases es exacta. En esta guía te contamos, con fuentes, qué dice el texto aprobado, desde cuándo se aplica, qué cambia según tu caso y qué queda todavía por saber.
 
-La fecha clave es el 4 de enero de 2027, cuando la ley entra en vigor. Hasta entonces se sigue aplicando la Ley del Suelo de 2001.
+La fecha clave es el 4 de enero de 2027: ese día entró en vigor. Lo que se presentó hasta el 3 de enero sigue con la Ley del Suelo de 2001.
 
 ![Vista de los tejados de Madrid al atardecer desde la Gran Vía, con el edificio Telefónica al fondo](https://images.unsplash.com/photo-1612694882907-80f21c0e2bb7?w=1400&q=80&auto=format&fit=crop)
 
@@ -40,7 +41,7 @@ En resumen, la ley toca cinco grandes bloques:
 - **Las obras**: la declaración responsable queda como régimen general, con nuevas figuras como las licencias por fases.
 - **La ciudad existente**: un régimen nuevo de regeneración urbana para barrios degradados y una forma más ágil de proteger edificios.
 
-## Cuándo entra en vigor la nueva Ley del Suelo de Madrid
+## Cuándo entró en vigor la nueva Ley del Suelo de Madrid
 
 El anteproyecto salió a audiencia pública en marzo de 2026 ([Comunidad de Madrid](https://www.comunidad.madrid/transparencia/sites/default/files/02-anteproyecto_ley_lider_sometido_audiencia_06.03.2026.pdf)). El Gobierno regional aprobó el proyecto de ley el 22 de julio ([Última Hora](https://www.ultimahora.es/noticias/comunidades/2026/07/22/2675209/comunidad-aprueba-proyecto-nueva-ley-del-suelo-para-reducir-tramites-facilitar-construccion-vivienda.html)), y la Asamblea empezó a debatirlo el 1 de octubre con una enmienda a la totalidad de Más Madrid, que no prosperó ([El Salto](https://www.elsaltodiario.com/comunidad-madrid/plena-acampada-vivienda-madrid-protesta-una-ley-del-suelo-la-burbuja-inmobiliaria)).
 
@@ -48,15 +49,15 @@ El anteproyecto salió a audiencia pública en marzo de 2026 ([Comunidad de Madr
 
 <p class="pie-foto">Esquema: Nando-Go, a partir de <a href="https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region">Garrigues</a> y de la prensa citada en las fuentes.</p>
 
-El Pleno la aprobó el 19 de noviembre y el texto aprobado se publicó en el Boletín Oficial de la Asamblea de Madrid n.º 184, del 26 de noviembre. La publicación oficial llegó el 4 de diciembre, en el BOCM n.º 291, con el nombre de Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región ([BOCM](https://www.bocm.es/bocm-20261204-1)). La ley entra en vigor al mes de esa publicación, es decir, el 4 de enero de 2027 ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
+El Pleno la aprobó el 19 de noviembre y el texto aprobado se publicó en el Boletín Oficial de la Asamblea de Madrid n.º 184, del 26 de noviembre. La publicación oficial llegó el 4 de diciembre, en el BOCM n.º 291, con el nombre de Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región ([BOCM](https://www.bocm.es/bocm-20261204-1)). La ley entró en vigor al mes de esa publicación, el 4 de enero de 2027 ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 ¿Qué significa eso en la práctica?
 
-- **Hasta el 3 de enero de 2027 sigue aplicándose la Ley del Suelo de 2001.** Las licencias y declaraciones responsables que presentes antes se tramitan con la ley actual.
-- **Hay un mes de margen** entre la publicación en el BOCM y la entrada en vigor.
+- **Lo presentado hasta el 3 de enero de 2027 sigue con la Ley del Suelo de 2001.** Las licencias y declaraciones responsables presentadas antes se tramitan con la ley anterior, aunque quien pidió una licencia puede solicitar que se le apliquen las nuevas medidas ([Ley 10/2026, DT 5.ª](https://www.iberley.es/legislacion/disposicion-transitoria-5-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)).
+- **Hubo un mes de margen** entre la publicación en el BOCM y la entrada en vigor.
 - **La ley se aplica de forma directa** desde ese día, sin esperar a que cada ayuntamiento adapte su planeamiento. El planeamiento ya aprobado sigue vigente, y los planes que estén en tramitación podrán seguir con la ley anterior o pasarse a la nueva ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
-Este último punto es importante: que la ley entre en vigor no cambia de un día para otro lo que se puede hacer en tu parcela o en tu local. Eso lo sigue diciendo el plan urbanístico de tu municipio, que solo cambiará cuando el ayuntamiento lo revise.
+Este último punto es importante: que la ley haya entrado en vigor no cambia de un día para otro lo que se puede hacer en tu parcela o en tu local. Eso lo sigue diciendo el plan urbanístico de tu municipio, que solo cambiará cuando el ayuntamiento lo revise.
 
 ![Tabla de qué ley se aplica hasta el 3 de enero de 2027 y desde el 4 de enero de 2027, para licencias y declaraciones nuevas, planes aprobados, planes en tramitación y suelos con ordenación pormenorizada](../../assets/blog/nueva-ley-suelo-madrid-lider/diagrama-que-ley-se-aplica.svg)
 
@@ -187,12 +188,12 @@ La posibilidad de proteger un edificio sin modificar todo el plan puede hacer qu
 
 ## Lo que todavía hay que ver
 
-Con la ley ya publicada, la duda no es qué dice, sino cómo se aplicará. Estos son los puntos que vigilamos:
+Con la ley ya en vigor, la duda no es qué dice, sino cómo se aplica. Estos son los puntos que vigilamos:
 
-- **La lista de obras sujetas a licencia** y el contenido mínimo de la declaración responsable, que hay que leer en el texto publicado.
-- **Los plazos de resolución** de las licencias y qué ocurre si el ayuntamiento no contesta.
+- **Cómo encaja cada obra en la lista de actos sujetos a licencia** del [artículo 195](https://www.iberley.es/legislacion/articulo-195-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region) y qué documentos pide cada ayuntamiento con la declaración responsable.
+- **Si los ayuntamientos cumplen el plazo de tres meses** para resolver las licencias. Si no contestan a tiempo, la solicitud se entiende denegada ([artículo 197](https://www.iberley.es/legislacion/articulo-197-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)).
 - **Cómo se regulan los cambios de uso** y qué margen tendrán los ayuntamientos.
-- **Cómo lo aplicará el Ayuntamiento de Madrid**, que tendrá que adaptar sus ordenanzas y sus procedimientos.
+- **Cómo lo aplica el Ayuntamiento de Madrid**, que tiene que adaptar sus ordenanzas y sus procedimientos.
 - **Si habrá recursos ante el Tribunal Constitucional.** Law&Trends apunta que la mayor participación de agentes privados y urbanizadores podría dar lugar a recursos de inconstitucionalidad ([Law&Trends](https://www.lawandtrends.com/noticias/administrativo/madrid-aprueba-nueva-ley-del-suelo-que-cambia-el-urbanismo-en-la-comunidad-1.html)).
 
 ## Las críticas a la ley
@@ -217,15 +218,15 @@ Es la nueva ley del suelo de la Comunidad de Madrid: la Ley 10/2026, de 30 de no
 
 ### ¿Cuándo entra en vigor la nueva Ley del Suelo de Madrid?
 
-El 4 de enero de 2027. Se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre de 2026 y entra en vigor al mes de su publicación. Hasta entonces se aplica la Ley del Suelo de 2001.
+Entró en vigor el 4 de enero de 2027, al mes de su publicación en el Boletín Oficial de la Comunidad de Madrid, el 4 de diciembre de 2026. Lo presentado hasta el 3 de enero sigue con la Ley del Suelo de 2001.
 
 ### ¿Sigue haciendo falta licencia para reformar un piso?
 
 Para la mayoría de las reformas interiores, no: basta con una declaración responsable, como ya ocurre desde 2020, y la ley LIDER la mantiene como régimen general. Las obras que tocan estructura con proyecto, fachada, uso o edificios protegidos son las que suelen necesitar licencia.
 
-### ¿Qué pasa si presento ahora mi licencia o mi declaración responsable?
+### ¿Qué pasa con la licencia o la declaración responsable que presenté antes del 4 de enero?
 
-Hasta el 3 de enero de 2027, se tramita con la ley actual. Para los expedientes que sigan abiertos el 4 de enero, hay que mirar las disposiciones transitorias de la ley. Lo que sí se sabe es que los planes urbanísticos en tramitación podrán elegir entre seguir con la ley anterior o pasarse a la nueva.
+Se tramita con la ley de 2001. Si pediste una licencia, puedes solicitar que se te apliquen las nuevas medidas de intervención ([Ley 10/2026, DT 5.ª](https://www.iberley.es/legislacion/disposicion-transitoria-5-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)). Lo que presentes desde el 4 de enero va con la ley LIDER. Los planes urbanísticos en tramitación pueden elegir entre seguir con la ley anterior o pasarse a la nueva.
 
 ### ¿Qué es la licencia esencial?
 

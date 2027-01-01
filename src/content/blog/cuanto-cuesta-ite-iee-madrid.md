@@ -4,13 +4,14 @@ tituloCorto: 'Precio de la ITE y el IEE'
 tituloSeo: 'Cuánto cuesta la ITE y el IEE en Madrid'
 descripcion: 'Precio orientativo de la ITE y del IEE en Madrid, qué incluye cada uno, qué lo encarece, quién paga y cómo comparar presupuestos antes de la junta.'
 fecha: 2026-12-21T12:10:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
 
 ## La pregunta que llega a todas las juntas
 
-Cada invierno, cuando el Ayuntamiento de Madrid publica la lista de edificios que tienen que pasar la Inspección Técnica de Edificios, la misma pregunta llega a cientos de juntas de propietarios: ¿cuánto nos va a costar? Este año hay una segunda pregunta. Con la ley LIDER, que entra en vigor el 4 de enero de 2027, el Informe de Evaluación del Edificio pasa a ser el instrumento único para acreditar el estado de conservación, y muchas comunidades no saben si encargar la ITE, el IEE o las dos cosas.
+Cada invierno, cuando el Ayuntamiento de Madrid publica la lista de edificios que tienen que pasar la Inspección Técnica de Edificios, la misma pregunta llega a cientos de juntas de propietarios: ¿cuánto nos va a costar? Este año hay una segunda pregunta. Con la ley LIDER, en vigor desde el 4 de enero de 2027, el Informe de Evaluación del Edificio pasa a ser el instrumento único para acreditar el estado de conservación, y muchas comunidades no saben si encargar la ITE, el IEE o las dos cosas.
 
 En esta guía damos precios orientativos con su fuente, explicamos qué incluye cada informe y qué lo encarece, cómo comparar presupuestos para que no te comparen cosas distintas y qué pasa con el coste si la inspección sale desfavorable. Está escrita por Nando-Go, un estudio de arquitectura de Madrid que redacta y firma la ITE y el IEE, y que también proyecta las obras cuando la inspección encuentra algo.
 

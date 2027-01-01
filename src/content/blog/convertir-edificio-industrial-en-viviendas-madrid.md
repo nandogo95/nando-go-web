@@ -4,6 +4,7 @@ tituloCorto: 'Edificio industrial a viviendas'
 tituloSeo: 'Convertir una nave en viviendas en Madrid'
 descripcion: 'Cuándo se puede pasar un edificio industrial o una nave a viviendas en Madrid: norma zonal 9, plan especial, edificabilidad, requisitos y pasos.'
 fecha: 2026-12-18T10:45:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -121,7 +122,7 @@ Un edificio industrial bien elegido puede dar viviendas muy especiales. Pero tam
 1. **Consulta urbanística de la parcela.** Norma zonal, grado, protección del edificio, planes que le afecten y edificabilidad. Si hay dudas de interpretación, el Ayuntamiento tiene un procedimiento de consultas urbanísticas.
 2. **Estudio de viabilidad.** Cuántas viviendas caben de verdad cumpliendo las condiciones de vivienda exterior, luz, ventilación, accesibilidad y aparcamiento; qué hay que demoler o vaciar; y cuánto cuesta la obra.
 3. **Plan especial, si hace falta.** Si el edificio supera la edificabilidad, se redacta y tramita el plan: aprobación inicial, información pública y aprobación definitiva.
-4. **Proyecto y licencia.** Con el planeamiento resuelto, el proyecto de ejecución y la licencia de obras. La nueva ley del suelo de la Comunidad, que entra en vigor el 4 de enero de 2027, cambia varias reglas de los títulos habilitantes; lo explicamos en nuestra guía de la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
+4. **Proyecto y licencia.** Con el planeamiento resuelto, el proyecto de ejecución y la licencia de obras. La nueva ley del suelo de la Comunidad, en vigor desde el 4 de enero de 2027, cambia varias reglas de los títulos habilitantes; lo explicamos en nuestra guía de la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
 5. **Obra.** Con la dirección facultativa que exige una obra de este tamaño.
 6. **Primera ocupación** y, después, la división horizontal y las escrituras de cada vivienda.
 

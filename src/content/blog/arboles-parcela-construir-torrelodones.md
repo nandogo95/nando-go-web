@@ -4,6 +4,7 @@ tituloCorto: 'Árboles y obra en tu parcela de Torrelodones'
 tituloSeo: 'Árboles y obra en tu parcela de Torrelodones'
 descripcion: 'Qué árboles protege la ley en Torrelodones, cuándo se pueden talar o trasplantar para construir, cuántos hay que reponer y qué cambia con la ley LIDER.'
 fecha: 2026-12-14T12:15:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 portada: ../../assets/proyectos/house-in-bale/08.jpg
 portadaAlt: 'Planta primera de House in Bale, proyecto de Nando-Go'
@@ -99,7 +100,7 @@ La Ley 8/2005 clasifica las infracciones en tres niveles ([artículos 11 y 12](h
 
 ## Qué cambia con la ley LIDER
 
-La nueva ley del suelo de la Comunidad de Madrid, que entra en vigor el 4 de enero de 2027, toca el arbolado en dos puntos.
+La nueva ley del suelo de la Comunidad de Madrid, en vigor desde el 4 de enero de 2027, toca el arbolado en dos puntos.
 
 ### La tala y el trasplante necesitan licencia
 

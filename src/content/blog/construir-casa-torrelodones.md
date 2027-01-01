@@ -4,6 +4,7 @@ tituloCorto: 'Construir una casa en Torrelodones'
 tituloSeo: 'Construir una casa en Torrelodones'
 descripcion: 'Cómo construir una casa en Torrelodones: parcela, normas, proyecto, licencia de obra mayor, plazos con la ley LIDER, ICIO y primera ocupación, paso a paso.'
 fecha: 2026-12-14T13:00:00Z
+actualizado: 2027-01-04
 categoria: 'Arquitectura'
 portada: ../../assets/proyectos/house-in-bale/05.jpg
 portadaAlt: 'Fachada de piedra con la puerta y la ventana originales en House in Bale, proyecto de Nando-Go'
@@ -14,7 +15,7 @@ lang: es
 
 Torrelodones es uno de los municipios más buscados por quien quiere una casa con parcela cerca de Madrid. Está a unos 29 kilómetros al noroeste de la capital, entre la sierra de Guadarrama y el monte de El Pardo, tiene 21,95 km² ([Wikipedia](https://en.wikipedia.org/wiki/Torrelodones)) y 25.324 habitantes según el padrón a 1 de enero de 2025 ([INE, vía City Population](https://www.citypopulation.de/en/spain/madrid/madrid/28152__torrelodones/)). Buena parte de sus barrios, de Los Peñascales a Las Marías o El Gasco, son urbanizaciones de chalets en parcelas grandes, rodeadas de encinas y granito.
 
-Construir allí no es como construir en un solar cualquiera. Torrelodones tiene sus propias normas urbanísticas, de 1997, un plan general nuevo que lleva años en tramitación, más de la mitad de su término dentro de dos parques regionales y un arbolado que la ley protege. Y, desde el **4 de enero de 2027**, la licencia de obras se regirá por la nueva ley del suelo de la Comunidad de Madrid, la ley LIDER.
+Construir allí no es como construir en un solar cualquiera. Torrelodones tiene sus propias normas urbanísticas, de 1997, un plan general nuevo que lleva años en tramitación, más de la mitad de su término dentro de dos parques regionales y un arbolado que la ley protege. Y, desde el **4 de enero de 2027**, la licencia de obras se rige por la nueva ley del suelo de la Comunidad de Madrid, la ley LIDER.
 
 En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas de obra nueva. En esta guía te contamos, paso a paso, cómo se construye una casa en Torrelodones: qué mirar antes de comprar la parcela, cómo es el proyecto, cómo se pide la licencia de obra mayor, cuánto tarda, qué impuestos se pagan y cómo termina todo con la primera ocupación. Cada dato lleva su fuente.
 
@@ -108,7 +109,7 @@ Hasta el 3 de enero de 2027 rige la Ley 9/2001 del Suelo de la Comunidad de Madr
 
 Con la ley LIDER, la declaración responsable es la regla general y la licencia queda para una lista cerrada de actos. En esa lista están los **actos de edificación que requieren proyecto** según la normativa de edificación, como una vivienda nueva, y también las casas prefabricadas, los movimientos de tierras y la tala de árboles ([artículo 195](https://www.iberley.es/legislacion/articulo-195-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)).
 
-Si ya has pedido la licencia antes del 4 de enero, la disposición transitoria quinta permite que se te apliquen las nuevas medidas de intervención **si lo solicitas** ([Ley 10/2026, DT 5.ª](https://www.iberley.es/legislacion/disposicion-transitoria-5-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)). Si no, el expediente sigue con las reglas anteriores.
+Si pediste la licencia antes del 4 de enero, la disposición transitoria quinta permite que se te apliquen las nuevas medidas de intervención **si lo solicitas** ([Ley 10/2026, DT 5.ª](https://www.iberley.es/legislacion/disposicion-transitoria-5-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region)). Si no, el expediente sigue con las reglas anteriores.
 
 ![Lo que establece la ley LIDER para construir una vivienda nueva desde el 4 de enero de 2027: licencia, plazo de tres meses, silencio negativo, requerimientos, licencia esencial, plazos de obra, primera ocupación y expedientes ya presentados](../../assets/blog/construir-casa-torrelodones/diagrama-ley-lider.svg)
 
@@ -235,7 +236,7 @@ Quedan los trámites de cierre:
 
 ### ¿Necesito licencia para construir una casa en Torrelodones?
 
-Sí. La vivienda de nueva planta requiere proyecto y, por tanto, licencia urbanística municipal, tanto con la ley de 2001 como con la ley LIDER, que entra en vigor el 4 de enero de 2027.
+Sí. La vivienda de nueva planta requiere proyecto y, por tanto, licencia urbanística municipal, tanto con la ley de 2001 como con la ley LIDER, en vigor desde el 4 de enero de 2027.
 
 ### ¿Cuánto tarda la licencia de obra mayor?
 

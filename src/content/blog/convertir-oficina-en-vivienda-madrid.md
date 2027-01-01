@@ -4,6 +4,7 @@ tituloCorto: 'De oficina a vivienda'
 tituloSeo: 'Convertir oficina en vivienda en Madrid: guía'
 descripcion: 'Qué oficinas, hoteles y parcelas dotacionales pueden pasar a vivienda protegida en alquiler en Madrid: condiciones, plazos, números y cómo empezar.'
 fecha: 2026-12-13T22:40:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -150,7 +151,7 @@ El mismo Pleno del 8 de octubre aprobó un segundo plan, distinto, que va en sen
 
 Si tu idea es convertir una oficina o un local en una vivienda libre, para vivir o para vender, este régimen no te sirve. Tendrás que ir por el cambio de uso ordinario, que depende de lo que permita el Plan General en esa parcela y del tipo de edificio. Lo explicamos en la guía del [cambio de uso de local a vivienda](/blog/cambio-uso-local-vivienda-madrid/).
 
-Además, el 4 de enero de 2027 entra en vigor la Ley 10/2026, la nueva ley del suelo de la Comunidad de Madrid, que cambia la forma de tramitar las licencias y generaliza la declaración responsable. Lo contamos en nuestra guía de la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
+Además, desde el 4 de enero de 2027 está en vigor la Ley 10/2026, la nueva ley del suelo de la Comunidad de Madrid, que cambia la forma de tramitar las licencias y generaliza la declaración responsable. Lo contamos en nuestra guía de la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
 
 ![Vista aérea de bloques de viviendas en Madrid](https://images.pexels.com/photos/15473331/pexels-photo-15473331.jpeg?auto=compress&cs=tinysrgb&w=1400)
 

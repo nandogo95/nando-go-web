@@ -4,6 +4,7 @@ tituloCorto: 'Plan Renove de Ventanas 2027'
 tituloSeo: 'Plan Renove Ventanas Madrid 2027: cómo pedirlo'
 descripcion: 'El Plan Renove de Ventanas da 120 € por m² de vidrio en Madrid. Quién puede pedirlo, requisitos, plazo desde el 13 de enero y cómo encajarlo en tu reforma.'
 fecha: 2026-12-13T22:30:00Z
+actualizado: 2027-01-04
 categoria: 'Ayudas'
 lang: es
 ---
@@ -120,9 +121,9 @@ Las fechas de esta convocatoria son tres ([BOCM n.º 295](https://www.bocm.es/bo
 
 ¿Cuánto puede durar el dinero? Una cuenta orientativa: si la ayuda media se parece a la de 2025, unos 900 euros por vivienda, los 3,24 millones de euros de la convocatoria alcanzarían para unas 3.600 viviendas. En una región con millones de viviendas y muchas ventanas antiguas, no es descabellado pensar que el presupuesto se agote antes de agosto. Por eso tiene sentido hacer la obra este invierno y presentar la solicitud en cuanto se abra el plazo.
 
-### Y si cambias las ventanas antes de fin de año
+### Si cambiaste las ventanas antes de fin de año
 
-Hay una segunda ventaja en el calendario. Las deducciones del 20 % y del 40 % en el IRPF por obras de eficiencia energética en la vivienda terminan el 31 de diciembre de 2026, y a mediados de diciembre no hay ninguna prórroga aprobada ([Portal Prestaciones](https://portalprestaciones.es/deduccion-irpf-obras-eficiencia-energetica-vivienda/)). Cambiar las ventanas puede dar derecho a la del 20 % si la obra reduce al menos un 7 % la demanda de calefacción y refrigeración, y se acredita con un certificado energético de antes de la obra y otro de después, expedido antes del 1 de enero de 2027.
+Las deducciones del 20 % y del 40 % en el IRPF por obras de eficiencia energética en la vivienda terminaron el 31 de diciembre de 2026 y no se han prorrogado ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)). Si cambiaste las ventanas en diciembre, todavía puedes aprovecharlas en la Renta de 2026. Cambiar las ventanas puede dar derecho a la del 20 % si la obra reduce al menos un 7 % la demanda de calefacción y refrigeración, y se acredita con un certificado energético de antes de la obra y otro de después, expedido antes del 1 de enero de 2027.
 
 Con pocos días por delante, solo es realista si ya tienes el certificado de partida y la instalación cerrada. Y recuerda que la subvención se resta de lo que se puede deducir. Lo explicamos con detalle en nuestra guía sobre la [deducción en la Renta por obras de eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
@@ -177,7 +178,7 @@ Si tu comunidad no tiene modelo, proponerlo en la próxima junta es la mejor for
 
 En la ciudad de Madrid, las obras exteriores que no necesitan el procedimiento de licencia se tramitan, en general, con declaración responsable. La modificación puntual de huecos también va por declaración responsable si no supone una variación esencial ni necesita un proyecto completo. En cambio, una variación esencial de la composición de la fachada requiere licencia, igual que las intervenciones que afectan a elementos protegidos en edificios catalogados. En los edificios protegidos y en el centro histórico, además, la documentación tiene que indicar el tipo de carpintería: materiales, colores, despieces y cierres ([Ayuntamiento de Madrid, Instrucción 1/2020](https://www.madrid.es/UnidadesDescentralizadas/UrbanismoyVivienda/Urbanismo/TR%C3%81MITES/Ficheros/INSTRUCCION%201_2020%20APLICACION%20LEY%20SUELO%201_20.pdf)).
 
-A partir del 4 de enero de 2027 entra en vigor la Ley 10/2026 del suelo de la Comunidad de Madrid, que mantiene la declaración responsable como régimen general. Lo contamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/), y el trámite de una reforma de piso, en [la licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/).
+Desde el 4 de enero de 2027 está en vigor la Ley 10/2026 del suelo de la Comunidad de Madrid, que mantiene la declaración responsable como régimen general. Lo contamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/), y el trámite de una reforma de piso, en [la licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/).
 
 ### Si el edificio está protegido
 
@@ -261,7 +262,7 @@ En la convocatoria anterior, no: los cerramientos nuevos de terrazas, balcones y
 
 ### ¿Es compatible con la deducción del IRPF?
 
-Puede serlo, pero la subvención se resta de la base de la deducción, y las deducciones del 20 % y del 40 % solo cubren obras hechas hasta el 31 de diciembre de 2026, con el certificado posterior expedido antes del 1 de enero de 2027.
+Puede serlo, pero la subvención se resta de la base de la deducción, y las deducciones del 20 % y del 40 % solo cubren obras hechas hasta el 31 de diciembre de 2026, con el certificado posterior expedido antes del 1 de enero de 2027. No se han prorrogado, así que una obra de 2027 ya no tiene esa deducción.
 
 ## ¿Vas a cambiar las ventanas este invierno?
 

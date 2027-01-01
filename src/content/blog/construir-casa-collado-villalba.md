@@ -4,6 +4,7 @@ tituloCorto: 'Construir una casa en Collado Villalba'
 tituloSeo: 'Construir una casa en Collado Villalba'
 descripcion: 'Guía para construir una casa en Collado Villalba: plan general de 2001, ordenanza unifamiliar, Fontenebro, casco antiguo, licencia LIDER, ICIO e IBI.'
 fecha: 2026-12-21T10:30:00Z
+actualizado: 2027-01-04
 categoria: 'Arquitectura'
 portada: ../../assets/proyectos/house-in-bale/03.jpg
 portadaAlt: 'Estancia con techo de vigas, muros de piedra y el baño en negro al fondo en House in Bale, proyecto de Nando-Go'
@@ -16,7 +17,7 @@ Collado Villalba es el municipio más grande de la sierra de Guadarrama. Tiene 6
 
 A diferencia de otros municipios de la zona, Villalba no es solo un pueblo de chalets. Tiene un centro urbano con edificios de pisos, barrios de vivienda unifamiliar, urbanizaciones de parcela grande como el Dominio de Fontenebro y un casco antiguo protegido. Por eso, construir una casa aquí exige saber muy bien en qué pieza de la ciudad está tu parcela: las reglas cambian mucho de una a otra.
 
-En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas y pequeños edificios de nueva planta. En esta guía te contamos cómo se construye una casa en Collado Villalba: qué dice su plan general, cómo funciona la ordenanza unifamiliar, qué pasa en el casco antiguo y en las urbanizaciones, cómo es la licencia con la nueva ley del suelo, que entra en vigor el 4 de enero de 2027, y qué impuestos se pagan.
+En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas y pequeños edificios de nueva planta. En esta guía te contamos cómo se construye una casa en Collado Villalba: qué dice su plan general, cómo funciona la ordenanza unifamiliar, qué pasa en el casco antiguo y en las urbanizaciones, cómo es la licencia con la nueva ley del suelo, en vigor desde el 4 de enero de 2027, y qué impuestos se pagan.
 
 ![Árboles en la ladera de la sierra de Guadarrama, en Cercedilla, bajo un cielo azul](https://images.unsplash.com/photo-1602918057021-92526743ce9a?w=1400&q=80&auto=format&fit=crop)
 

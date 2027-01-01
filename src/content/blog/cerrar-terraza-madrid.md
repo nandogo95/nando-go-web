@@ -4,6 +4,7 @@ tituloCorto: 'Cerrar la terraza'
 tituloSeo: 'Cerrar la terraza en Madrid: permisos y precio'
 descripcion: 'Qué hace falta para cerrar una terraza en Madrid: voto de la comunidad, proyecto conjunto de fachada, cuánto cuesta cada sistema y errores que evitar.'
 fecha: 2026-12-09T13:30:00Z
+actualizado: 2027-01-04
 categoria: 'Reformas'
 lang: es
 ---
@@ -42,7 +43,7 @@ En la ciudad de Madrid, el acristalamiento de terrazas existentes se tramita med
 
 La lógica es la misma que la de la comunidad: no se autoriza una terraza suelta, sino una solución para toda la fachada. Una consulta urbanística de 2018 lo explica bien: una vez aprobado ese proyecto conjunto, los vecinos que después quieren acristalar su terraza siguiendo el modelo pueden tramitarlo de forma más sencilla ([Ayuntamiento de Madrid, consulta urbanística 22/18](https://transparencia.madrid.es/UnidadesDescentralizadas/UDCUrbanismo/Consultas%20Urbanisticas/2018/Ficheros/CU_22-18.pdf)). Esa consulta se escribió con la ordenanza anterior, así que el trámite concreto de cada vecino hay que confirmarlo hoy con la normativa vigente.
 
-Desde el 4 de enero de 2027, la nueva ley del suelo de la Comunidad de Madrid, la Ley 10/2026, generaliza la declaración responsable ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)), y el Ayuntamiento tendrá que adaptar su ordenanza. Lo que no va a cambiar es el fondo: la fachada se trata como un conjunto. Lo contamos en el artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/), y los trámites de obra en general, en la guía sobre la [licencia de obras para reformar un piso](/blog/licencia-obras-reforma-piso-madrid/).
+Desde el 4 de enero de 2027, la nueva ley del suelo de la Comunidad de Madrid, la Ley 10/2026, generaliza la declaración responsable ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)), y el Ayuntamiento tiene que adaptar su ordenanza. Lo que no va a cambiar es el fondo: la fachada se trata como un conjunto. Lo contamos en el artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/), y los trámites de obra en general, en la guía sobre la [licencia de obras para reformar un piso](/blog/licencia-obras-reforma-piso-madrid/).
 
 ![Fachada de un edificio alto de viviendas con muchos balcones en Madrid](https://images.unsplash.com/photo-1671682915351-ea647be31939?w=1400&q=80&auto=format&fit=crop)
 

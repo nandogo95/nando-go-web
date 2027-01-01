@@ -4,6 +4,7 @@ tituloCorto: 'Cuánto tarda una reforma'
 tituloSeo: 'Cuánto tarda una reforma integral en Madrid'
 descripcion: 'Cuánto tarda una reforma integral de un piso en Madrid: fases, trámites, orden de los gremios, qué la retrasa y cuándo empezar para entrar en verano.'
 fecha: 2026-12-09T11:00:00Z
+actualizado: 2027-01-04
 categoria: 'Reformas'
 lang: es
 ---
@@ -85,7 +86,7 @@ El Ayuntamiento aplica desde junio de 2022 su Ordenanza de Licencias y Declaraci
 
 ### Qué cambia con la ley LIDER desde el 4 de enero
 
-La nueva Ley del Suelo de Madrid, la Ley 10/2026, entra en vigor el 4 de enero de 2027. Según Garrigues, mantiene la declaración responsable como régimen general e introduce dos herramientas que pueden acortar los calendarios en las obras con licencia: las licencias por fases y la licencia esencial, que permite empezar la parte de la obra ya autorizada mientras se tramita el resto ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Para una reforma de piso normal, el cambio es pequeño. Lo explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/) y en la de [licencia de obras para reformar un piso](/blog/licencia-obras-reforma-piso-madrid/).
+La nueva Ley del Suelo de Madrid, la Ley 10/2026, está en vigor desde el 4 de enero de 2027. Según Garrigues, mantiene la declaración responsable como régimen general e introduce dos herramientas que pueden acortar los calendarios en las obras con licencia: las licencias por fases y la licencia esencial, que permite empezar la parte de la obra ya autorizada mientras se tramita el resto ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Para una reforma de piso normal, el cambio es pequeño. Lo explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/) y en la de [licencia de obras para reformar un piso](/blog/licencia-obras-reforma-piso-madrid/).
 
 ### No te olvides de la comunidad
 

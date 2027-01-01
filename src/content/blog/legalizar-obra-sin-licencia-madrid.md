@@ -4,6 +4,7 @@ tituloCorto: 'Legalizar una obra sin licencia'
 tituloSeo: 'Legalizar una obra sin licencia en Madrid'
 descripcion: 'Cómo legalizar en Madrid una obra hecha sin licencia: qué se puede legalizar, el plazo de seis años, los pasos y la rebaja del 80 % de la ley LIDER.'
 fecha: 2026-12-14T12:00:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -12,7 +13,7 @@ lang: es
 
 Una terraza cerrada hace veinte años, una buhardilla convertida en dormitorio, un local que lleva una década funcionando como vivienda o un piso al que alguien quitó un muro de carga. En Madrid hay muchas obras así. Casi nunca dan problemas mientras nadie las mira, y casi siempre los dan en el peor momento: al vender, al pedir una hipoteca, al heredar o cuando un vecino denuncia.
 
-La buena noticia es que muchas se pueden legalizar. La mala, que el tiempo no las legaliza solas: pasado el plazo, el Ayuntamiento ya no puede ordenar el derribo, pero la obra sigue sin ser legal. En esta guía explicamos qué se puede legalizar, cuánto tiempo tiene el Ayuntamiento para actuar, cómo es el trámite y qué cambia con la Ley 10/2026 del Suelo de la Comunidad de Madrid, la ley LIDER, que entra en vigor el 4 de enero de 2027.
+La buena noticia es que muchas se pueden legalizar. La mala, que el tiempo no las legaliza solas: pasado el plazo, el Ayuntamiento ya no puede ordenar el derribo, pero la obra sigue sin ser legal. En esta guía explicamos qué se puede legalizar, cuánto tiempo tiene el Ayuntamiento para actuar, cómo es el trámite y qué cambia con la Ley 10/2026 del Suelo de la Comunidad de Madrid, la ley LIDER, en vigor desde el 4 de enero de 2027.
 
 ![Calle de Madrid con edificios de viviendas clásicos y balcones](https://images.unsplash.com/photo-1673322662968-f4b870e6ca6a?w=1400&q=80&auto=format&fit=crop)
 
@@ -53,7 +54,7 @@ Cada caso es distinto, pero en Madrid vemos patrones claros:
 
 En la Comunidad de Madrid, el Ayuntamiento tiene **seis años** desde que se terminó la obra para restablecer la legalidad, es decir, para exigir que se legalice o que se derribe. En el suelo no urbanizable de protección el plazo es de **quince años**. Hasta diciembre de 2024 era de cuatro años: la Ley 7/2024 lo amplió ([Garrigues](https://www.garrigues.com/es_ES/noticia/comunidad-madrid-aprueba-nueva-ley-busca-desarrollo-equilibrado-medio-ambiente-ordenacion)).
 
-La ley LIDER, que sustituye a la Ley del Suelo de 2001 a partir del 4 de enero, mantiene esos plazos: seis años con carácter general y quince en suelo rural protegido ([Urbanismo y Arquitectura](https://urbanismoyarquitectura.com/blog-arquitectura/legalizar-obra-sin-licencia-madrid/)).
+La ley LIDER, que sustituye a la Ley del Suelo de 2001 desde el 4 de enero de 2027, mantiene esos plazos: seis años con carácter general y quince en suelo rural protegido ([Urbanismo y Arquitectura](https://urbanismoyarquitectura.com/blog-arquitectura/legalizar-obra-sin-licencia-madrid/)).
 
 Hay obras que **no tienen plazo**: las hechas en zonas verdes o espacios libres que el planeamiento califica como tales. Ahí el Ayuntamiento puede actuar siempre ([El Derecho](https://elderecho.com/las-medidas-de-proteccion-de-la-legalidad-urbanistica-en-la-comunidad-de-madrid-sobre-obras-construcciones-y-usos-terminados-y-sin-licencia-o-contraviniendo-esta-analisis-legal-y-jurisprudencial)).
 
@@ -160,7 +161,7 @@ La rebaja no se suma a otras reducciones generales. Y la propia ley dedica un ar
 
 ## Qué cambia con la ley LIDER
 
-La Ley 10/2026 se publicó en el Boletín de la Comunidad de Madrid el 4 de diciembre y entra en vigor el 4 de enero de 2027. Para quien tiene una obra sin licencia, lo importante es esto:
+La Ley 10/2026 se publicó en el Boletín de la Comunidad de Madrid el 4 de diciembre y está en vigor desde el 4 de enero de 2027. Para quien tiene una obra sin licencia, lo importante es esto:
 
 - **Los plazos no cambian**: seis años, quince en suelo rural protegido y sin plazo en zonas verdes.
 - **La rebaja del 80 %** premia restaurar la legalidad pronto.

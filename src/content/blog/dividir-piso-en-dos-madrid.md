@@ -4,6 +4,7 @@ tituloCorto: 'Dividir un piso en dos'
 tituloSeo: 'Dividir un piso en dos en Madrid: requisitos'
 descripcion: 'Qué hace falta para dividir un piso en dos viviendas en Madrid: metros mínimos, vivienda exterior, voto de la comunidad, licencia, escritura y Registro.'
 fecha: 2026-12-09T13:00:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -163,7 +164,7 @@ Si vas a comprar un piso grande con la idea de dividirlo, no des por hecho que s
 
 ## Qué cambia con la nueva ley del suelo
 
-La nueva ley del suelo de la Comunidad de Madrid, la Ley 10/2026, entra en vigor el 4 de enero de 2027 y generaliza la declaración responsable, con licencias por fases y una licencia esencial ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). El anteproyecto incluía además una licencia para las divisiones horizontales que creen más viviendas que las que resultan de la licencia de obras. Lo explicamos en nuestro artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Para quien quiera dividir un piso, el mensaje es el mismo de siempre: la división tiene que estar respaldada por un proyecto y un título municipal antes de pasar por el notario.
+La nueva ley del suelo de la Comunidad de Madrid, la Ley 10/2026, está en vigor desde el 4 de enero de 2027 y generaliza la declaración responsable, con licencias por fases y una licencia esencial ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). El anteproyecto incluía además una licencia para las divisiones horizontales que creen más viviendas que las que resultan de la licencia de obras. Lo explicamos en nuestro artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Para quien quiera dividir un piso, el mensaje es el mismo de siempre: la división tiene que estar respaldada por un proyecto y un título municipal antes de pasar por el notario.
 
 ## Cinco errores que vemos a menudo
 
