@@ -4,6 +4,7 @@ tituloCorto: 'Aislar un piso antiguo por dentro'
 tituloSeo: 'Aislar un piso antiguo por dentro en Madrid'
 descripcion: 'Cómo aislar un piso antiguo de Madrid sin tocar la fachada: trasdosados, ventanas, cajas de persiana y puentes térmicos, y cuándo compensa hacerlo.'
 fecha: 2026-11-30T09:30:00Z
+actualizado: 2027-01-04
 categoria: 'Reformas'
 lang: es
 ---
@@ -136,7 +137,7 @@ Si estás pensando en cambiar la caldera, lo explicamos en nuestro artículo sob
 
 ### Las deducciones fiscales
 
-Las obras que mejoran la eficiencia energética de la vivienda pueden dar derecho a una deducción en el IRPF, siempre que se acredite la mejora con certificados energéticos antes y después de la obra. Para las obras en la vivienda, el plazo que contamos en nuestro artículo sobre la [deducción en el IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/) termina el 31 de diciembre de 2026. Con tan poco margen, solo tiene sentido intentarlo con obras muy pequeñas y muy bien preparadas. Para una reforma de aislamiento completa, lo sensato es planificarla con calma.
+Las obras que mejoran la eficiencia energética de la vivienda pueden dar derecho a una deducción en el IRPF, siempre que se acredite la mejora con certificados energéticos antes y después de la obra. Para las obras en la vivienda, el plazo que contamos en nuestro artículo sobre la [deducción en el IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/) terminó el 31 de diciembre de 2026 y no se ha prorrogado ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)). Para aislar tu piso en 2027 ya no hay deducción del 20 % ni del 40 %. La del 60 % sigue durante 2027, pero solo para obras en todo el edificio, como aislar la fachada desde la comunidad.
 
 ## Ruido de la calle y ruido de los vecinos
 

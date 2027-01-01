@@ -4,6 +4,7 @@ tituloCorto: 'Construir una casa en Hoyo de Manzanares'
 tituloSeo: 'Construir una casa en Hoyo de Manzanares'
 descripcion: 'Cómo construir una casa en Hoyo de Manzanares: parque regional, normas de 1985, qué cabe en la parcela, granito, árboles, licencia LIDER, ICIO e IBI.'
 fecha: 2026-12-21T10:15:00Z
+actualizado: 2027-01-04
 categoria: 'Arquitectura'
 portada: ../../assets/proyectos/house-in-bale/02.jpg
 portadaAlt: 'Escalera de caracol de acero verde contra el muro de piedra original en House in Bale, proyecto de Nando-Go'
@@ -16,7 +17,7 @@ Hoyo de Manzanares es un caso único en la sierra de Madrid: **todo su término 
 
 Quien busca casa en Hoyo suele buscar exactamente eso: parcelas grandes, encinas, granito, vistas a la sierra y un pueblo tranquilo cerca de Madrid. Además del casco, el municipio tiene urbanizaciones como la Ciudad Residencial La Berzosa, el Parque de Las Colinas o la colonia de El Berzalejo ([Wikipedia](https://es.wikipedia.org/wiki/Hoyo_de_Manzanares)).
 
-Construir aquí tiene reglas propias. El parque regional, unas normas subsidiarias de 1985, una ordenanza de 2022 para dividir parcelas, el riesgo de incendio forestal y la nueva ley del suelo de la Comunidad de Madrid, que entra en vigor el 4 de enero de 2027. En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas de obra nueva. En esta guía te contamos cómo se construye una casa en Hoyo de Manzanares, con las cifras de sus ordenanzas y la fuente de cada dato.
+Construir aquí tiene reglas propias. El parque regional, unas normas subsidiarias de 1985, una ordenanza de 2022 para dividir parcelas, el riesgo de incendio forestal y la nueva ley del suelo de la Comunidad de Madrid, en vigor desde el 4 de enero de 2027. En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas de obra nueva. En esta guía te contamos cómo se construye una casa en Hoyo de Manzanares, con las cifras de sus ordenanzas y la fuente de cada dato.
 
 ![Pinar sobre las rocas de La Pedriza bajo un cielo azul](https://images.unsplash.com/photo-1593364573010-b8ab20f81956?w=1400&q=80&auto=format&fit=crop)
 

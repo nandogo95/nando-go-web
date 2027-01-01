@@ -4,6 +4,7 @@ tituloCorto: 'Arquitecto en Seseña y el norte de Toledo'
 tituloSeo: 'Arquitecto en Seseña, Illescas y norte de Toledo'
 descripcion: 'Arquitecto con muchos proyectos en Seseña: legalizaciones, cambios de uso y obra nueva en Seseña, Illescas y La Sagra, con la ley de Castilla-La Mancha.'
 fecha: 2026-12-05T21:30:00Z
+actualizado: 2027-01-04
 categoria: 'Norte de Toledo'
 portada: ../../assets/blog/arquitecto-sesena-norte-toledo/portada.jpg
 portadaAlt: 'Portada: Seseña, Illescas y el norte de Toledo. Legalizaciones, cambios de uso y obra nueva, con Nando-Go'
@@ -81,7 +82,7 @@ Las obras en edificios de suelo urbano consolidado que no necesitan proyecto ni 
 
 ## Misma calle, dos leyes
 
-En el lado de Toledo manda el [texto refundido de la Ley de Ordenación del Territorio y de la Actividad Urbanística de Castilla-La Mancha](https://www.boe.es/buscar/pdf/2023/DOCM-q-2023-90063-consolidado.pdf) (Decreto Legislativo 1/2023), con los cambios de la Ley 7/2026. En el de Madrid, la Ley del Suelo de 2001, que la ley LIDER va a sustituir, como contamos en [qué cambia con la nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Plazos, trámites y lo que se puede legalizar no coinciden, así que conviene no dar por buena la experiencia de un vecino del otro lado.
+En el lado de Toledo manda el [texto refundido de la Ley de Ordenación del Territorio y de la Actividad Urbanística de Castilla-La Mancha](https://www.boe.es/buscar/pdf/2023/DOCM-q-2023-90063-consolidado.pdf) (Decreto Legislativo 1/2023), con los cambios de la Ley 7/2026. En el de Madrid, la ley LIDER, que sustituyó a la Ley del Suelo de 2001 el 4 de enero de 2027, como contamos en [qué cambia con la nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Plazos, trámites y lo que se puede legalizar no coinciden, así que conviene no dar por buena la experiencia de un vecino del otro lado.
 
 Y dentro de Toledo, cada pueblo tiene su planeamiento. Seseña, por ejemplo, publica sus [normas subsidiarias y el plano de clasificación del suelo](https://ayto-sesena.org/ordenanzas-municipales/) en la web municipal.
 

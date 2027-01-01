@@ -4,6 +4,7 @@ tituloCorto: 'Buying in Madrid in 2027'
 tituloSeo: 'Buying a home in Madrid in 2027: what changes'
 descripcion: 'What changes in 2027 if you buy a home in Madrid: prices, the new LIDER planning law, building reports, taxes, rental rules and renovation permits.'
 fecha: 2026-12-21T14:30:00Z
+actualizado: 2027-01-04
 categoria: 'Renovations'
 lang: en
 ---
@@ -12,7 +13,7 @@ lang: en
 
 Foreign buyers have never bought so many homes in Spain. In the third quarter of 2026 they signed 16.1% of all home purchases, a record, with British, Moroccan and Dutch buyers at the top of the list, according to the Spanish Land Registry ([Brains RE](https://brainsre.news/compradores-extranjeros-compran-16-1-vivienda-espana/)). In the Madrid region, foreign buyers bought 2,921 homes in the first half of the year, 7.5% of all purchases ([idealista](https://www.idealista.com/en/news/property-for-sale-in-spain/2026/09/27/915769-foreigners-are-buying-more-homes-than-ever-in-spain-at-a-time-of-lower-sales)).
 
-If you're one of them, or you're thinking of joining them in 2027, the rules are about to shift. A new planning law for the Madrid region comes into force on 4 January. The building inspection that every flat buyer should ask about is changing. Two tax deductions end, a window grant opens, and the city's property tax is set to fall slightly. Rental rules have already tightened, which matters if you're buying to let.
+If you're one of them, or you're thinking of joining them in 2027, the rules have just shifted. A new planning law for the Madrid region came into force on 4 January. The building inspection that every flat buyer should ask about is changing. Two tax deductions ended on 31 December, a window grant opens on 13 January, and the city's property tax is set to fall slightly. Rental rules have already tightened, which matters if you're buying to let.
 
 This guide sums up what changes in 2027, what stays the same and what to check before you sign. It's written by Nando-Go, the architecture and interior design studio of architect Fernando González Piris in central Madrid. We work in English, Spanish, Italian and Turkish, and we check flats for buyers before they commit.
 
@@ -50,7 +51,7 @@ The practical lesson: the gap between asking and registered prices is wide, so a
 
 ### A new planning law: LIDER
 
-Law 10/2026, known as the LIDER law, was published in the Official Bulletin of the Comunidad de Madrid on 4 December 2026 and comes into force on 4 January 2027. It replaces the Madrid region's 2001 land law and reorganises planning, land management and the control of building works ([Law&Trends](https://www.lawandtrends.com/noticias/urbanismo/la-ley-lider-establece-un-nuevo-marco-urbanistico-para-la-comunidad-de-madrid-1.html)).
+Law 10/2026, known as the LIDER law, was published in the Official Bulletin of the Comunidad de Madrid on 4 December 2026 and came into force on 4 January 2027. It replaces the Madrid region's 2001 land law and reorganises planning, land management and the control of building works ([Law&Trends](https://www.lawandtrends.com/noticias/urbanismo/la-ley-lider-establece-un-nuevo-marco-urbanistico-para-la-comunidad-de-madrid-1.html)).
 
 For most flat buyers, the day-to-day effect is limited. Interior renovations in Madrid will still usually start with a *declaración responsable*, a statement filed with the council that lets work begin straight away, while larger works need a licence. There's a transition rule: applications filed up to 3 January follow the old law, and those filed from 4 January follow the new one. We explain the details in Spanish in [the new Madrid land law](/blog/nueva-ley-suelo-madrid-lider/).
 
@@ -62,7 +63,7 @@ Why it matters when you buy: a building with an unfavourable report, or with wor
 
 ### Tax deductions: two end, one continues
 
-Spain's income tax offered three deductions for energy improvements. The 20% and 40% deductions for work in your own home end on 31 December 2026. The 60% deduction for renovating whole residential buildings continues until 31 December 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
+Spain's income tax offered three deductions for energy improvements. The 20% and 40% deductions for work in your own home ended on 31 December 2026 and were not extended ([OCU, in Spanish](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)). The 60% deduction for renovating whole residential buildings continues until 31 December 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
 
 A key point for foreign buyers: these are deductions from Spanish income tax (IRPF), so they help only Spanish tax residents. If you live abroad and pay non-resident tax, they don't apply to you.
 
@@ -158,7 +159,7 @@ The Building Evaluation Report. It checks a building's state of conservation, ac
 
 ### Can I deduct my renovation from my taxes?
 
-Only if you're a Spanish tax resident. The 20% and 40% deductions end on 31 December 2026; the 60% deduction for whole-building renovations continues through 2027.
+Only if you're a Spanish tax resident. The 20% and 40% deductions ended on 31 December 2026; the 60% deduction for whole-building renovations continues through 2027.
 
 ### Can I still get residence by buying a home?
 

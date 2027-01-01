@@ -4,6 +4,7 @@ tituloCorto: 'Valdemoro y Seseña: misma calle, dos leyes'
 tituloSeo: 'Valdemoro y Seseña: misma calle, dos leyes'
 descripcion: 'Obras en Valdemoro y en Seseña: licencia o declaración responsable, plazos para legalizar, leyes nuevas y vivienda protegida en Madrid y Castilla-La Mancha.'
 fecha: 2026-12-05T21:40:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 portada: ../../assets/proyectos/house-in-bale/01.jpg
 portadaAlt: 'Escalera de caracol verde junto a una chimenea suspendida en House in Bale, proyecto de Nando-Go'
@@ -24,7 +25,7 @@ En Nando-Go trabajamos desde nuestro estudio de Madrid y hemos hecho muchos proy
 
 ## Qué ley se aplica a cada lado
 
-En **Valdemoro**, como en el resto de la Comunidad de Madrid, se aplica hoy la Ley 9/2001 del Suelo, profundamente reformada en 2020 por la Ley 1/2020, que sustituyó la mayoría de las licencias por declaraciones responsables. Esa ley tiene los días contados: la nueva **Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región**, la ley LIDER, se publicó en el BOCM el 4 de diciembre y entra en vigor el **4 de enero de 2027** ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
+En **Valdemoro**, como en el resto de la Comunidad de Madrid, se aplicó hasta el 3 de enero de 2027 la Ley 9/2001 del Suelo, profundamente reformada en 2020 por la Ley 1/2020, que sustituyó la mayoría de las licencias por declaraciones responsables. Desde el **4 de enero de 2027** rige la nueva **Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región**, la ley LIDER, publicada en el BOCM el 4 de diciembre, que mantiene la declaración responsable como régimen general ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 En **Seseña**, como en el resto de Castilla-La Mancha, se aplica el texto refundido de la Ley de Ordenación del Territorio y de la Actividad Urbanística, el TRLOTAU ([Decreto Legislativo 1/2023](https://www.boe.es/buscar/pdf/2023/DOCM-q-2023-90063-consolidado.pdf)), con la última reforma de la [Ley 7/2026, de 23 de octubre](https://www.boe.es/ccaa/docm/2026/208/q37946-37966.pdf), que entró en vigor el 18 de noviembre de 2026, veinte días después de su publicación.
 
@@ -88,7 +89,7 @@ Esta es la diferencia que más pesa al comprar o vender una casa con obras sin p
 
 En los dos lados, pasado el plazo la obra **no se vuelve legal**: queda en una situación asimilada a fuera de ordenación, que limita las obras que se pueden hacer después. Y en Madrid, cualquier obra de consolidación, reforma o aumento de volumen sobre lo ilegal reabre el plazo. Lo explicamos para el lado de Toledo en [cómo legalizar una obra en Seseña y Castilla-La Mancha](/blog/legalizar-vivienda-sesena-castilla-la-mancha/).
 
-La ley LIDER sustituye a la Ley del Suelo de 2001 desde el 4 de enero de 2027. Cuando analicemos su texto con detalle revisaremos si cambia este plazo.
+La ley LIDER, que sustituye a la Ley del Suelo de 2001 desde el 4 de enero de 2027, mantiene estos plazos ([Urbanismo y Arquitectura](https://urbanismoyarquitectura.com/blog-arquitectura/legalizar-obra-sin-licencia-madrid/)).
 
 ## Lo que es igual a los dos lados: la casa nueva
 
@@ -140,7 +141,7 @@ Es la revisión que hacemos antes de que firmes las arras, como explicamos en [r
 - **Contar cuatro años en Castilla-La Mancha.** Son cinco, y ocho para lo construido de nuevo en suelo rústico.
 - **Creer que pasado el plazo la obra es legal.** A los dos lados queda fuera de ordenación.
 - **Confundir las leyes de vivienda protegida.** Madrid exige alquiler; Castilla-La Mancha, un límite del 20 % de lo construido.
-- **Olvidar que Madrid estrena ley.** La ley LIDER entra en vigor el 4 de enero de 2027.
+- **Olvidar que Madrid estrena ley.** La ley LIDER está en vigor desde el 4 de enero de 2027, y la lista de obras que necesitan licencia es la de su [artículo 195](https://www.iberley.es/legislacion/articulo-195-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region).
 
 ## Preguntas frecuentes
 
@@ -166,7 +167,7 @@ En Madrid, en general, sí. En Castilla-La Mancha la ley pide presentarla al men
 
 ### ¿Cuándo entra en vigor la ley LIDER de Madrid?
 
-El 4 de enero de 2027. Se publicó en el BOCM el 4 de diciembre de 2026 como Ley 10/2026, de 30 de noviembre.
+Entró en vigor el 4 de enero de 2027. Se publicó en el BOCM el 4 de diciembre de 2026 como Ley 10/2026, de 30 de noviembre.
 
 ### ¿Un arquitecto de Madrid puede hacer mi proyecto en Seseña?
 
@@ -196,4 +197,4 @@ Todo lo que hacemos en Toledo está en nuestra página de [arquitecto en Seseña
 - [Solicitud de declaración responsable de obras](https://ayto-sesena.org/documentos/descargas/Solicitud%20de%20Declaraci%C3%B3n%20Responsable%20Obras.pdf), Ayuntamiento de Seseña
 - [Ordenanza fiscal del ICIO](https://ayto-sesena.org/documentos/ordenanzas/ordenanza-ICIO-2022.pdf), [ordenanza de vallado de solares](https://ayto-sesena.org/documentos/ordenanzas/vallado_solares.pdf) y [normas subsidiarias](https://ayto-sesena.org/ordenanzas-municipales/), Ayuntamiento de Seseña
 
-Este artículo es informativo y resume la normativa vigente a 5 de diciembre de 2026. La ley LIDER de Madrid entra en vigor el 4 de enero de 2027 y revisaremos este artículo cuando la analicemos con detalle. No sustituye la lectura de los textos oficiales ni el estudio de cada caso por un técnico.
+Este artículo es informativo, resume la normativa vigente a 5 de diciembre de 2026 y no sustituye la lectura de los textos oficiales ni el estudio de cada caso por un técnico. Desde el 4 de enero de 2027 rige en Madrid la ley LIDER: las comparaciones del lado de Madrid parten de la Ley 1/2020, así que antes de empezar una obra en Valdemoro comprueba con tu técnico si cambia de trámite.

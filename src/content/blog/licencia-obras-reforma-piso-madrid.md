@@ -4,6 +4,7 @@ tituloCorto: 'Licencia para reformar un piso'
 tituloSeo: 'Licencia de obras para reformar un piso en Madrid'
 descripcion: 'Qué obras de un piso en Madrid necesitan licencia, cuáles declaración responsable y cuáles ningún trámite: tabla por tipo de obra y errores a evitar.'
 fecha: 2026-11-30T09:10:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -30,9 +31,9 @@ El Ayuntamiento de Madrid explicó cómo aplica esa ley en su [Instrucción 1/20
 
 ### ¿Cambia algo la ley LIDER?
 
-La Asamblea de Madrid aprobó el 19 de noviembre de 2026 la ley LIDER, pensada para impulsar la construcción de vivienda y reforzar la autonomía de los ayuntamientos ([Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)). Se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre de 2026 como Ley 10/2026, de 30 de noviembre ([BOCM](https://www.bocm.es/bocm-20261204-1)), y sustituirá a la Ley del Suelo de 2001 el 4 de enero de 2027. Hasta entonces, se aplica todo lo que explicamos aquí.
+La Asamblea de Madrid aprobó el 19 de noviembre de 2026 la ley LIDER, pensada para impulsar la construcción de vivienda y reforzar la autonomía de los ayuntamientos ([Demócrata](https://www.democrata.es/comunidad-de-madrid/la-asamblea-da-luz-verde-a-la-ley-lider-para-impulsar-vivienda-y-reforzar-la-autonomia-municipal/)). Se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre de 2026 como Ley 10/2026, de 30 de noviembre ([BOCM](https://www.bocm.es/bocm-20261204-1)), y desde el 4 de enero de 2027 sustituye a la Ley del Suelo de 2001. Lo que presentaste hasta el 3 de enero sigue con la ley anterior; lo que presentes ahora, con la nueva.
 
-Para las reformas de pisos, el cambio será pequeño: según el análisis de Garrigues, la ley mantiene la declaración responsable como régimen general y deja la licencia para los casos que ella misma prevé ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Las novedades, como las licencias por fases o la licencia esencial, las explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Si vas a empezar una obra a partir de enero, revisa con tu técnico la lista de obras sujetas a licencia del texto publicado.
+Para las reformas de pisos, el cambio es pequeño: según el análisis de Garrigues, la ley mantiene la declaración responsable como régimen general y deja la licencia para los casos que ella misma prevé ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)). Las novedades, como las licencias por fases o la licencia esencial, las explicamos en nuestra guía sobre la [nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/). Si vas a empezar una obra ahora, revisa con tu técnico la lista de obras sujetas a licencia del [artículo 195](https://www.iberley.es/legislacion/articulo-195-ley-10-2026-30-noviembre-madrid-impulso-desarrollo-equilibrado-region).
 
 ## ¿Qué es una declaración responsable?
 
@@ -191,7 +192,7 @@ En general, la obra necesitará licencia, salvo las obras de conservación que n
 
 ### ¿La ley LIDER cambia los permisos de obra en los pisos?
 
-Poco, por lo que se sabe del texto aprobado: mantiene la declaración responsable como régimen general y la licencia para los casos que la ley prevé. Es la Ley 10/2026, que entra en vigor el 4 de enero de 2027. Hasta entonces se aplica la ley actual.
+Poco: mantiene la declaración responsable como régimen general y la licencia para los casos que la ley prevé. Es la Ley 10/2026, en vigor desde el 4 de enero de 2027; lo presentado antes de esa fecha sigue con la ley de 2001.
 
 ## ¿No sabes qué trámite necesita tu reforma? Empecemos por ahí
 

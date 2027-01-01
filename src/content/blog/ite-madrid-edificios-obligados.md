@@ -4,6 +4,7 @@ tituloCorto: 'ITE en Madrid 2027'
 tituloSeo: 'ITE en Madrid 2027: edificios obligados y plazos'
 descripcion: 'Qué edificios de Madrid deben pasar la ITE en 2027, qué revisa la inspección, qué pasa si sale desfavorable y cómo cambia con el IEE de la ley LIDER.'
 fecha: 2026-12-14T12:30:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -12,7 +13,7 @@ lang: es
 
 Cada otoño, el Ayuntamiento de Madrid publica la lista de edificios que tienen que pasar la Inspección Técnica de Edificios (ITE) el año siguiente. La de 2027 salió en el Boletín Oficial de la Comunidad de Madrid el 29 de octubre de 2026 ([BOCM n.º 260](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/29/BOCM-20261029-69.PDF)). Hasta aquí, nada nuevo.
 
-Lo nuevo es lo que pasa dos meses después. El 4 de enero de 2027 entra en vigor la Ley 10/2026 del Suelo de la Comunidad de Madrid, la ley LIDER, y con ella el **Informe de Evaluación del Edificio (IEE)** pasa a ser el único documento que acredita el estado de conservación de un edificio. La ITE no desaparece de un día para otro, pero 2027 será un año de transición, y conviene que las comunidades de propietarios lo sepan antes de encargar nada.
+Lo nuevo es lo que pasa dos meses después. Desde el 4 de enero de 2027 está en vigor la Ley 10/2026 del Suelo de la Comunidad de Madrid, la ley LIDER, y con ella el **Informe de Evaluación del Edificio (IEE)** pasa a ser el único documento que acredita el estado de conservación de un edificio. La ITE no desaparece de un día para otro, pero 2027 será un año de transición, y conviene que las comunidades de propietarios lo sepan antes de encargar nada.
 
 ![Edificio de viviendas en Madrid con fachada roja y blanca y balcones](https://images.unsplash.com/photo-1717667178075-e1f61ec85290?w=1400&q=80&auto=format&fit=crop)
 

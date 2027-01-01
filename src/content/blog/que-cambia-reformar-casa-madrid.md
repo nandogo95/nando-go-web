@@ -4,15 +4,16 @@ tituloCorto: 'Reformar en 2027: qué cambia'
 tituloSeo: 'Qué cambia en 2027 si vas a reformar en Madrid'
 descripcion: 'Deducciones del IRPF, ley LIDER, IEE, IBI, Plan Renove y Plan Estatal: el calendario de 2027 para quien reforma en Madrid y qué conviene tener listo.'
 fecha: 2026-12-21T12:00:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
 
 ## Un cambio de año con muchas fechas juntas
 
-Si estás pensando en reformar tu casa en Madrid en los próximos meses, el cambio de año trae más novedades de lo habitual. En apenas dos semanas se acaban dos deducciones fiscales, entra en vigor una ley del suelo nueva, el Informe de Evaluación del Edificio empieza a sustituir a la ITE, se abre el Plan Renove de Ventanas y el dinero del Plan Estatal de Vivienda para Madrid ya tiene convenio firmado.
+Si estás pensando en reformar tu casa en Madrid en los próximos meses, el cambio de año trae más novedades de lo habitual. En dos semanas han terminado dos deducciones fiscales y ha entrado en vigor una ley del suelo nueva. Además, el Informe de Evaluación del Edificio empieza a sustituir a la ITE, el 13 de enero se abre el Plan Renove de Ventanas y el dinero del Plan Estatal de Vivienda para Madrid ya tiene convenio firmado.
 
-Ninguno de estos cambios, por sí solo, transforma la forma de reformar un piso. Pero juntos cambian el calendario: qué conviene terminar antes del 31 de diciembre, qué conviene esperar a enero y qué papeles hay que tener preparados para no perder una ayuda.
+Ninguno de estos cambios, por sí solo, transforma la forma de reformar un piso. Pero juntos cambian el calendario: qué se quedó en 2026, qué empieza en enero y qué papeles hay que tener preparados para no perder una ayuda.
 
 En esta guía lo ordenamos fecha a fecha, con las fuentes oficiales, y al final te decimos qué tener listo según tu caso. La ha escrito Nando-Go, el estudio de arquitectura e interiorismo del arquitecto Fernando González Piris, en el centro de Madrid, que proyecta reformas y tramita licencias y declaraciones responsables en la ciudad.
 
@@ -24,8 +25,8 @@ En esta guía lo ordenamos fecha a fecha, con las fuentes oficiales, y al final 
 
 Estas son las fechas que conviene apuntar:
 
-- **31 de diciembre de 2026**: último día para las obras que quieran acogerse a las deducciones del 20 % y del 40 % en el IRPF.
-- **4 de enero de 2027**: entra en vigor la Ley 10/2026, la ley LIDER, que sustituye a la Ley del Suelo de 2001.
+- **31 de diciembre de 2026**: último día para las obras de las deducciones del 20 % y del 40 % en el IRPF, que no se han prorrogado.
+- **4 de enero de 2027**: entró en vigor la Ley 10/2026, la ley LIDER, que sustituye a la Ley del Suelo de 2001.
 - **13 de enero de 2027**: se abren las solicitudes del Plan Renove de Ventanas de la Comunidad de Madrid.
 - **A lo largo de 2027**: convocatorias de la Comunidad con cargo al convenio del Plan Estatal y del Ayuntamiento (Plan Rehabilita y Plan Adapta).
 - **31 de agosto de 2027**: fin del plazo del Plan Renove de Ventanas, si no se agota antes el dinero.
@@ -37,11 +38,11 @@ Estas son las fechas que conviene apuntar:
 
 Vamos una por una.
 
-## 31 de diciembre: se acaban las deducciones del 20 % y del 40 %
+## 31 de diciembre: terminaron las deducciones del 20 % y del 40 %
 
-Desde 2021, quien mejora la eficiencia energética de su vivienda puede deducirse parte de la obra en la declaración de la Renta. Hay tres deducciones, y dos de ellas terminan este año. Según la Agencia Tributaria, las del 20 % y del 40 % solo cubren las obras realizadas hasta el 31 de diciembre de 2026, con el certificado energético posterior expedido antes del 1 de enero de 2027. La del 60 %, para obras en edificios residenciales, sigue hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
+Desde 2021, el IRPF permite deducir parte de las obras que mejoran la eficiencia energética de la vivienda. Había tres deducciones, y dos de ellas terminaron con 2026. Según la Agencia Tributaria, las del 20 % y del 40 % solo cubren las obras realizadas hasta el 31 de diciembre de 2026, con el certificado energético posterior expedido antes del 1 de enero de 2027. La del 60 %, para obras en edificios residenciales, sigue hasta el 31 de diciembre de 2027 ([Agencia Tributaria](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html)).
 
-A mediados de diciembre no hay ninguna prórroga aprobada para las dos primeras, y la prensa especializada da por hecho que se acaban ([Escogecasa](https://blog.escogecasa.es/deducciones-por-eficiencia-energetica-que-acaba-en-2026-y-que-aprovechar-en-2027/)).
+No se han prorrogado: los reales decretos-leyes que el Gobierno aprobó el 21 de diciembre no las amplían ([OCU](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia)).
 
 | | Qué hay que conseguir | Ahorro máximo | Obras hasta |
 |---|---|---|---|
@@ -57,13 +58,13 @@ Fuente: [cuadro resumen de la Agencia Tributaria](https://sede.agenciatributaria
 
 ### Qué significa en la práctica
 
-Si tu obra está terminada o a punto de terminar, lo urgente es el **certificado energético posterior**: sin él, expedido antes del 1 de enero, no hay deducción del 20 % o del 40 %. Si la obra no va a estar terminada el 31 de diciembre, lo realista es dar por perdidas esas dos deducciones y mirar las ayudas de 2027.
+Si tu obra terminó en 2026 y tienes el **certificado energético posterior** expedido antes del 1 de enero de 2027, puedes aplicar la deducción del 20 % o del 40 % en la Renta de 2026. Si no, esas dos deducciones ya no están, y lo que queda es mirar las ayudas de 2027.
 
 Si vives en un edificio cuya comunidad está pensando en aislar la fachada, cambiar la cubierta o renovar la calefacción central, la deducción del 60 % sigue viva un año más. Tiene un límite de 5.000 € al año y 15.000 € en total por propietario, y exige una mejora del 30 % en el consumo de energía primaria no renovable o la letra A o B. Lo explicamos con detalle en [la deducción del IRPF por eficiencia energética](/blog/deduccion-irpf-eficiencia-energetica-vivienda/).
 
-## 4 de enero: entra en vigor la ley LIDER
+## 4 de enero: entró en vigor la ley LIDER
 
-La Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región, conocida como ley LIDER, se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre y entra en vigor el 4 de enero de 2027. Sustituye a la Ley del Suelo de 2001 y reordena el planeamiento, la gestión del suelo y el control de las obras ([Law&Trends](https://www.lawandtrends.com/noticias/urbanismo/la-ley-lider-establece-un-nuevo-marco-urbanistico-para-la-comunidad-de-madrid-1.html)).
+La Ley 10/2026, de 30 de noviembre, de Impulso y Desarrollo Equilibrado de la Región, conocida como ley LIDER, se publicó en el Boletín Oficial de la Comunidad de Madrid el 4 de diciembre y está en vigor desde el 4 de enero de 2027. Sustituye a la Ley del Suelo de 2001 y reordena el planeamiento, la gestión del suelo y el control de las obras ([Law&Trends](https://www.lawandtrends.com/noticias/urbanismo/la-ley-lider-establece-un-nuevo-marco-urbanistico-para-la-comunidad-de-madrid-1.html)).
 
 Para quien reforma un piso, el cambio es menor de lo que se ha dicho:
 
@@ -72,7 +73,7 @@ Para quien reforma un piso, el cambio es menor de lo que se ha dicho:
 - **Las entidades colaboradoras** acreditadas podrán intervenir, si el interesado lo pide, en el control de licencias y declaraciones responsables.
 - **El Informe de Evaluación del Edificio** pasa a ser el instrumento único para acreditar el estado de conservación de los edificios.
 
-Hay una regla de transición que conviene conocer: lo que presentes hasta el 3 de enero se tramita con la ley de 2001; lo que presentes desde el 4 de enero, con la nueva. Si tu obra empieza en enero, revisa con tu técnico la lista de obras sujetas a licencia de la nueva ley, por si alguna cambia de camino. Lo contamos todo en [la nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/) y, para el trámite de un piso, en [licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/).
+Hay una regla de transición que conviene conocer: lo presentado hasta el 3 de enero se tramita con la ley de 2001; lo que presentes desde el 4 de enero, con la nueva. Si tu obra empieza ahora, revisa con tu técnico la lista de obras sujetas a licencia de la nueva ley, por si alguna cambia de camino. Lo contamos todo en [la nueva Ley del Suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/) y, para el trámite de un piso, en [licencia de obras para reformar un piso en Madrid](/blog/licencia-obras-reforma-piso-madrid/).
 
 ![Fachada de un edificio de viviendas de Madrid con balcones y ventanas](https://images.unsplash.com/photo-1658922185367-88ced54b6561?w=1400&q=80&auto=format&fit=crop)
 
@@ -151,7 +152,7 @@ Ninguno obliga a nada en una reforma que empieces en enero, pero sí conviene te
 ### Si vas a reformar tu piso
 
 1. **Encarga el proyecto ahora** si quieres empezar en primavera. Entre proyecto, presupuestos y trámite, una reforma integral necesita varias semanas antes de la primera demolición. Lo explicamos en [cuánto tarda una reforma integral en Madrid](/blog/cuanto-tarda-reforma-integral-piso-madrid/).
-2. **Pide el certificado energético antes de la obra** si la reforma mejora la eficiencia: aunque las deducciones del 20 % y del 40 % se acaben, muchas ayudas lo piden.
+2. **Pide el certificado energético antes de la obra** si la reforma mejora la eficiencia: aunque las deducciones del 20 % y del 40 % ya no estén, muchas ayudas lo piden.
 3. **Si cambias las ventanas**, prepara la solicitud del Plan Renove para el 13 de enero.
 4. **Si la obra toca estructura, fachada o un edificio protegido**, revisa con tu técnico si el trámite cambia con la nueva ley.
 
@@ -182,7 +183,7 @@ Una visita técnica antes de firmar las arras te dice qué reforma admite el pis
 
 ### ¿Todavía puedo desgravar una reforma hecha en 2026?
 
-Sí, si la obra está terminada el 31 de diciembre de 2026, cumple los requisitos y tienes el certificado energético posterior expedido antes del 1 de enero de 2027. Para obras de 2027, solo queda la deducción del 60 % en edificios de viviendas.
+Sí, si la obra terminó a más tardar el 31 de diciembre de 2026, cumple los requisitos y el certificado energético posterior se expidió antes del 1 de enero de 2027. Se aplica en la Renta de 2026. Para obras de 2027, solo queda la deducción del 60 % en edificios de viviendas.
 
 ### ¿La ley LIDER cambia el permiso para reformar un piso?
 
@@ -217,6 +218,7 @@ Aquí tienes cómo trabajamos la [reforma integral de pisos en Madrid](/servicio
 - [Principales novedades tributarias introducidas por el Real Decreto-ley 7/2026](https://sede.agenciatributaria.gob.es/Sede/irpf/novedades-impuesto/novedades-normativa-2026/principales-novedades-tributarias-introducidas-real-marzo.html), Agencia Tributaria
 - [Cuadro resumen de las deducciones por obras de mejora de la eficiencia energética de viviendas](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025/c16-deducciones-generales-cuota/deducciones-obras-mejora-eficiencia-energetica-viviendas/cuadro-resumen-deducciones-obras-eficiencia-viviendas.html), Agencia Tributaria
 - [Deducciones por eficiencia energética: qué acaba en 2026 y qué aprovechar en 2027](https://blog.escogecasa.es/deducciones-por-eficiencia-energetica-que-acaba-en-2026-y-que-aprovechar-en-2027/), Escogecasa, 4 de diciembre de 2026
+- [Últimos días para las deducciones por obras de eficiencia energética](https://www.ocu.org/fincas-y-casas/gestion/fiscalidad/analisis/2026/12/ultimos-dias-deducciones-eficiencia), OCU, 23 de diciembre de 2026
 - [La ley LIDER establece un nuevo marco urbanístico para la Comunidad de Madrid](https://www.lawandtrends.com/noticias/urbanismo/la-ley-lider-establece-un-nuevo-marco-urbanistico-para-la-comunidad-de-madrid-1.html), Law&Trends, 10 de diciembre de 2026
 - [Anuncio del padrón de edificios obligados a la ITE en 2027](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/10/29/BOCM-20261029-69.PDF), BOCM n.º 260, 29 de octubre de 2026
 - [Inspecciones obligatorias de edificios en Madrid](https://fincasaldia.es/inspecciones-obligatorias/madrid/madrid/), Fincas al Día

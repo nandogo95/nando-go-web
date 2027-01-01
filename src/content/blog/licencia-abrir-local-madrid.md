@@ -4,6 +4,7 @@ tituloCorto: 'Licencia para abrir un local'
 tituloSeo: 'Licencia para abrir un local en Madrid'
 descripcion: 'Qué necesitas para abrir un local en Madrid: declaración responsable o licencia, plazos reales del Ayuntamiento, qué mirar antes de alquilar y la ley LIDER.'
 fecha: 2026-12-09T11:30:00Z
+actualizado: 2027-01-04
 categoria: 'Normativa'
 lang: es
 ---
@@ -12,7 +13,7 @@ lang: es
 
 La mayoría de los problemas con un local no aparecen al pedir la licencia, sino antes: al firmar un alquiler de un local en el que la actividad que quieres no cabe, o en el que hacerla posible cuesta mucho más de lo previsto. Una chimenea que no puede subir a la cubierta, una entrada con escalón en un edificio protegido o una zona donde no se admiten más bares pueden convertir un buen local en un mal negocio.
 
-En esta guía explicamos qué trámite necesita un local en la ciudad de Madrid, cuánto tarda el Ayuntamiento según sus propios compromisos, qué hay que comprobar antes de firmar y qué cambia con la ley LIDER, que entra en vigor el 4 de enero de 2027. Es una guía general: cada actividad y cada local tienen su caso, y conviene revisarlo con un técnico antes de comprometerse.
+En esta guía explicamos qué trámite necesita un local en la ciudad de Madrid, cuánto tarda el Ayuntamiento según sus propios compromisos, qué hay que comprobar antes de firmar y qué cambia con la ley LIDER, en vigor desde el 4 de enero de 2027. Es una guía general: cada actividad y cada local tienen su caso, y conviene revisarlo con un técnico antes de comprometerse.
 
 ![Dos personas pasan en bicicleta junto al Mercado de San Miguel, en Madrid](https://images.unsplash.com/photo-1786355153940-b3550db677ea?w=1400&q=80&auto=format&fit=crop)
 
@@ -103,7 +104,7 @@ Si alguna de estas preguntas te deja dudas, pide una visita técnica antes de fi
 
 ## Qué cambia con la ley LIDER
 
-La nueva Ley del Suelo de Madrid, la Ley 10/2026, entra en vigor el 4 de enero de 2027. Según el análisis de Garrigues, mantiene la declaración responsable como régimen general de intervención urbanística, deja la licencia para los casos que la propia ley prevé e introduce las licencias por fases y la licencia esencial, que permite empezar la parte de la obra ya autorizada mientras se tramita el resto ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
+La nueva Ley del Suelo de Madrid, la Ley 10/2026, está en vigor desde el 4 de enero de 2027. Según el análisis de Garrigues, mantiene la declaración responsable como régimen general de intervención urbanística, deja la licencia para los casos que la propia ley prevé e introduce las licencias por fases y la licencia esencial, que permite empezar la parte de la obra ya autorizada mientras se tramita el resto ([Garrigues](https://www.garrigues.com/es_ES/noticia/madrid-aprueba-ley-lider-marco-unico-ordenacion-territorio-urbanismo-region)).
 
 ![Comparación de lo que cambia y lo que sigue igual para un local con la ley LIDER desde el 4 de enero de 2027](../../assets/blog/licencia-abrir-local-madrid/diagrama-ley-lider.svg)
 

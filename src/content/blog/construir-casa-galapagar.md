@@ -4,6 +4,7 @@ tituloCorto: 'Construir una casa en Galapagar'
 tituloSeo: 'Construir una casa en Galapagar'
 descripcion: 'Guía para construir una casa en Galapagar: qué normas rigen sin plan general, qué cabe en tu parcela, parques regionales, árboles, licencia LIDER e IBI.'
 fecha: 2026-12-21T10:00:00Z
+actualizado: 2027-01-04
 categoria: 'Arquitectura'
 portada: ../../assets/proyectos/house-in-bale/01.jpg
 portadaAlt: 'Escalera de acero verde y chimenea colgante negra junto al muro de piedra en House in Bale, proyecto de Nando-Go'
@@ -16,7 +17,7 @@ Galapagar es uno de los municipios de la sierra noroeste de Madrid donde más ge
 
 Lo que hace distinto construir en Galapagar no es el paisaje ni la distancia a Madrid. Es su urbanismo. Galapagar **nunca ha aprobado un plan general en democracia**: sigue rigiéndose por unas normas subsidiarias de 1976, retocadas en 1989, completadas con decenas de modificaciones puntuales, y cerca del 30 % de su población vive en urbanizaciones dispersas por el monte ([Aquí Madrid, 7 de septiembre de 2026](https://aqui.madrid/galapagar-el-municipio-que-nunca-tuvo-plan)).
 
-Eso no impide construir. Pero obliga a hacer bien los deberes antes de comprar: saber qué norma rige exactamente tu parcela, si la urbanización está terminada, si estás dentro de un parque regional y qué árboles hay. En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas de obra nueva. En esta guía te contamos, con fuentes, cómo se construye una casa en Galapagar desde la parcela hasta la primera ocupación, con la nueva ley del suelo que entra en vigor el 4 de enero de 2027.
+Eso no impide construir. Pero obliga a hacer bien los deberes antes de comprar: saber qué norma rige exactamente tu parcela, si la urbanización está terminada, si estás dentro de un parque regional y qué árboles hay. En Nando-Go somos un estudio de arquitectura de Madrid y proyectamos viviendas de obra nueva. En esta guía te contamos, con fuentes, cómo se construye una casa en Galapagar desde la parcela hasta la primera ocupación, con la nueva ley del suelo, en vigor desde el 4 de enero de 2027.
 
 ![Ladera arbolada en Navacerrada, en la sierra de Guadarrama, bajo un cielo con nubes](https://images.unsplash.com/photo-1614208543510-d1a414f58f34?w=1400&q=80&auto=format&fit=crop)
 
@@ -139,7 +140,7 @@ Y es en esta fase donde se decide cómo vivirás la casa: cómo se orienta al so
 
 ## La licencia de obra con la ley LIDER
 
-Una vivienda de nueva planta necesita **licencia urbanística**, no basta una declaración responsable. Desde el **4 de enero de 2027**, la licencia se regirá por la nueva ley del suelo de la Comunidad de Madrid, la [Ley 10/2026, de Impulso y Desarrollo Equilibrado de la Región](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/04/BOCM-20261204-1.PDF), conocida como ley LIDER. La contamos entera en nuestro artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
+Una vivienda de nueva planta necesita **licencia urbanística**, no basta una declaración responsable. Desde el **4 de enero de 2027**, la licencia se rige por la nueva ley del suelo de la Comunidad de Madrid, la [Ley 10/2026, de Impulso y Desarrollo Equilibrado de la Región](https://www.bocm.es/boletin/CM_Orden_BOCM/2026/12/04/BOCM-20261204-1.PDF), conocida como ley LIDER. La contamos entera en nuestro artículo sobre la [nueva ley del suelo de Madrid](/blog/nueva-ley-suelo-madrid-lider/).
 
 Lo esencial para quien construye en Galapagar:
 
@@ -219,7 +220,7 @@ En las parcelas con ordenanzas como la U-3, no: exige cubierta inclinada entre 2
 
 ### ¿Cuánto tarda la licencia de obra en Galapagar?
 
-Con la ley LIDER, que entra en vigor el 4 de enero de 2027, el Ayuntamiento tiene tres meses para resolver desde que la solicitud entra en el registro. Si no contesta, la licencia se entiende denegada.
+Con la ley LIDER, en vigor desde el 4 de enero de 2027, el Ayuntamiento tiene tres meses para resolver desde que la solicitud entra en el registro. Si no contesta, la licencia se entiende denegada.
 
 ### ¿Cuánto IBI se paga en Galapagar?
 
